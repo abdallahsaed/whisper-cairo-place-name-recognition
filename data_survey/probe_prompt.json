@@ -1,0 +1,1235 @@
+[
+{
+"mode": "translate_prompt",
+"utt": "I01-C03-R03_003842-004118",
+"split": "train",
+"place": "Cairo",
+"hit": true,
+"out": " Okay, are you originally from Cairo or from ...",
+"ref": "Okay أنت منين اصلا؟ من القاهرة ولا من ..؟"
+},
+{
+"mode": "translate_prompt",
+"utt": "I01-C03-R03_043631-043907",
+"split": "train",
+"place": "Aswan",
+"hit": true,
+"out": " And there are a lot of activities in Aswan.",
+"ref": "أكتر حاجة عملت فيها activities كانت أسوان"
+},
+{
+"mode": "translate_prompt",
+"utt": "I01-C03-R17_022578-024504",
+"split": "train",
+"place": "Cairo",
+"hit": true,
+"out": " I always go to the weekends, because my parents don't know me, I'm alone here in Cairo.  So either I have an Arabian, I always go to the Nadi.  Or I go out with my friends, for example, at the end of the term.",
+"ref": "دايما يعني بيبقى في ال+weekends قرايبي لإن والدي و والدتي مش قاعدين معايا هنا، انا قاعد هنا في القاهرة لوحدي، فيا اما عند قرايبي، ده دايما، نادرا احيانا بروح النادي، يا اما بخرج مع صحابي ده مثلا مرة اخر كل term تقريبا"
+},
+{
+"mode": "translate_prompt",
+"utt": "I01-C03-R29_002751-003107",
+"split": "train",
+"place": "Cairo",
+"hit": false,
+"out": " Ok, I'm going to show you what I'm going to do.",
+"ref": "[HES] okay أنت يعني مصري و كنت مولود في القاهرة؟"
+},
+{
+"mode": "translate_prompt",
+"utt": "I01-C03-R30_002378-002517",
+"split": "train",
+"place": "Cairo",
+"hit": true,
+"out": " Cairo.",
+"ref": "في القاهرة okay"
+},
+{
+"mode": "translate_prompt",
+"utt": "I02-C03-R18_048191-048743",
+"split": "train",
+"place": "Luxor",
+"hit": false,
+"out": " I traveled to Egypt even, I visited Aswan, Dahab.",
+"ref": "طيب [HES] سافرتي جوا مصر في حتة؟ زورتي مثلا الأقصر و أسوان، دهب؟"
+},
+{
+"mode": "translate_prompt",
+"utt": "I02-C03-R18_048191-048743",
+"split": "train",
+"place": "Aswan",
+"hit": true,
+"out": " I traveled to Egypt even, I visited Aswan, Dahab.",
+"ref": "طيب [HES] سافرتي جوا مصر في حتة؟ زورتي مثلا الأقصر و أسوان، دهب؟"
+},
+{
+"mode": "translate_prompt",
+"utt": "I02-C03-R31_044465-044770",
+"split": "train",
+"place": "Alexandria",
+"hit": true,
+"out": " I visited your place, I didn't write Alexandria.",
+"ref": "زورت حتة هناك، مكتبة الأسكندرية؟"
+},
+{
+"mode": "translate_prompt",
+"utt": "S02-C03-R02_001642-001793",
+"split": "train",
+"place": "Alexandria",
+"hit": false,
+"out": " Fisqandariya.",
+"ref": "في اسكندرية."
+},
+{
+"mode": "translate_prompt",
+"utt": "S05-C03-R05_001912-003005",
+"split": "train",
+"place": "Cairo",
+"hit": true,
+"out": " I was living in Fayyum, and during my first year, I moved to Cairo to study in the local bank.",
+"ref": "تمام انا كنت عايش فى الفيوم لغاية فترة كده في أولى ثانوى اتنقلت روحت القاهرة عشان كنت بتمرن في نادى البنك الأهلى و .. كسباحة يعنى"
+},
+{
+"mode": "translate_prompt",
+"utt": "S05-C03-R05_001912-003005",
+"split": "train",
+"place": "Fayoum",
+"hit": false,
+"out": " I was living in Fayyum, and during my first year, I moved to Cairo to study in the local bank.",
+"ref": "تمام انا كنت عايش فى الفيوم لغاية فترة كده في أولى ثانوى اتنقلت روحت القاهرة عشان كنت بتمرن في نادى البنك الأهلى و .. كسباحة يعنى"
+},
+{
+"mode": "translate_prompt",
+"utt": "S05-C03-R05_017250-017927",
+"split": "train",
+"place": "Shubra",
+"hit": false,
+"out": " I'm going back to the bus, because I'm staying in Shobra, so I'll be back at 8 pm.",
+"ref": "برجع برضه بال+bus و عشان أنا ساكن بعيد أنا ساكن في شبرا فالموضوع بيطول فبرجع لغاية الساعة تمانية مثلا أكون في البيت"
+},
+{
+"mode": "translate_prompt",
+"utt": "S05-C03-R05_032902-033238",
+"split": "train",
+"place": "Tagamoa",
+"hit": true,
+"out": " There are some vintages that are made in Tagamoa here or there.",
+"ref": "و في event#ات بتبقى بتتعمل في التجمع هنا او كده"
+},
+{
+"mode": "translate_prompt",
+"utt": "S05-C03-R05_060462-060673",
+"split": "train",
+"place": "Dokki",
+"hit": false,
+"out": " I was going to share the video with you, so you can watch it at home.",
+"ref": "كانت شركة في الدقي فشوية قريبة من بيتى"
+},
+{
+"mode": "translate_prompt",
+"utt": "S07-C03-R07_072600-073010",
+"split": "train",
+"place": "Cairo",
+"hit": true,
+"out": " This is what we're going to see here in Cairo.",
+"ref": "يعني هو ال ال يعني دي حاجة بنفتقدها هنا في Cairo أوي صراحة"
+},
+{
+"mode": "translate_prompt",
+"utt": "S09-C03-R09_001455-001706",
+"split": "train",
+"place": "Cairo",
+"hit": true,
+"out": " I'm in Cairo from Egypt.",
+"ref": "طيب هو أنا أتولدت في القاهرة هنا في مصر"
+},
+{
+"mode": "translate_prompt",
+"utt": "S09-C03-R09_060764-061062",
+"split": "train",
+"place": "Matrouh",
+"hit": false,
+"out": " Maybe a lot of people are waiting for this, but the flight is not going.",
+"ref": "[HES] ممكن ناس كتير تستغرب الكلام ده بس مرسي مطروح"
+},
+{
+"mode": "translate_prompt",
+"utt": "S10-C03-R10_001959-002161",
+"split": "train",
+"place": "Cairo",
+"hit": true,
+"out": " Al-Tawrat, Cairo, Aadi.",
+"ref": "إتولدت في القاهرة عادي"
+},
+{
+"mode": "translate_prompt",
+"utt": "S10-C03-R10_002161-003035",
+"split": "train",
+"place": "Nasr City",
+"hit": true,
+"out": " I was living in the Swiss part of the country.  I was very much isolated.  I went to the desert.  I didn't go to Nasr.  I went back to the desert.",
+"ref": "كنت عايش الأول في جسر السويس بعد كده عزلت كتير بقى روحت الرحاب و بعد كده روحت مدينة نصر بعد كده رجعت الرحاب تاني"
+},
+{
+"mode": "translate_prompt",
+"utt": "S10-C03-R10_002161-003035",
+"split": "train",
+"place": "Suez",
+"hit": false,
+"out": " I was living in the Swiss part of the country.  I was very much isolated.  I went to the desert.  I didn't go to Nasr.  I went back to the desert.",
+"ref": "كنت عايش الأول في جسر السويس بعد كده عزلت كتير بقى روحت الرحاب و بعد كده روحت مدينة نصر بعد كده رجعت الرحاب تاني"
+},
+{
+"mode": "translate_prompt",
+"utt": "S10-C03-R10_002161-003035",
+"split": "train",
+"place": "Rehab",
+"hit": false,
+"out": " I was living in the Swiss part of the country.  I was very much isolated.  I went to the desert.  I didn't go to Nasr.  I went back to the desert.",
+"ref": "كنت عايش الأول في جسر السويس بعد كده عزلت كتير بقى روحت الرحاب و بعد كده روحت مدينة نصر بعد كده رجعت الرحاب تاني"
+},
+{
+"mode": "translate_prompt",
+"utt": "S10-C03-R10_016812-017073",
+"split": "train",
+"place": "Cairo",
+"hit": false,
+"out": " So I decided to come in now.",
+"ref": "في اجامعة القاهرة لسه داخلها جديد يعني"
+},
+{
+"mode": "translate_prompt",
+"utt": "S12-C03-R12_001483-002079",
+"split": "train",
+"place": "Alexandria",
+"hit": true,
+"out": " I'm originally from Alexandria and I lived here until I was 4 years old.",
+"ref": "أنا أصلا من أسكندرية و قعدت هناك لحد ما كان عندى أربع سنين"
+},
+{
+"mode": "translate_prompt",
+"utt": "S12-C03-R12_002079-004152",
+"split": "train",
+"place": "Cairo",
+"hit": true,
+"out": " At first I was in French preschool, but when I came here, I was in Cairo.  I was not 13 years old, but the people knew me, but I was doing a new job.  I started up like this, so I didn't have time to be with them.  So I had to go to school to be English.",
+"ref": "في الأول كنت في pre-school Français بس لما جينا هنا أسكندرية .. لما جينا هنا القاهرة مامتى مابتعرفش Français بس papy اللى كان بيعرف بس هو كان يعني اتنقل شغل جديد و كده فكان بدئين يعني start up و كده فهو ماكنش عنده وقت يعني ان هو يكون معايا و كده فاضطريت أن أنا أخش بعد كده school تكون English يعني"
+},
+{
+"mode": "translate_prompt",
+"utt": "S12-C03-R12_002079-004152",
+"split": "train",
+"place": "Alexandria",
+"hit": false,
+"out": " At first I was in French preschool, but when I came here, I was in Cairo.  I was not 13 years old, but the people knew me, but I was doing a new job.  I started up like this, so I didn't have time to be with them.  So I had to go to school to be English.",
+"ref": "في الأول كنت في pre-school Français بس لما جينا هنا أسكندرية .. لما جينا هنا القاهرة مامتى مابتعرفش Français بس papy اللى كان بيعرف بس هو كان يعني اتنقل شغل جديد و كده فكان بدئين يعني start up و كده فهو ماكنش عنده وقت يعني ان هو يكون معايا و كده فاضطريت أن أنا أخش بعد كده school تكون English يعني"
+},
+{
+"mode": "translate_prompt",
+"utt": "S12-C03-R12_080805-081645",
+"split": "train",
+"place": "Siwa",
+"hit": true,
+"out": " I went with Nadi once and we were in the middle of the city, we went to Siwa and Mahdi Siwa.",
+"ref": "[HES] روحت مرة مع النادى و كنا يعني شباب ماكنش معانا حد كبير، روحنا سيوه، واحة سيوه"
+},
+{
+"mode": "translate_prompt",
+"utt": "S12-C03-R12_087237-088352",
+"split": "train",
+"place": "Luxor",
+"hit": false,
+"out": " The story of Aswan is also nice, because I like the story of Aswan.",
+"ref": "و الأقصر و أسوان برضه حلوة علشان أنا يعني بحب الحاجات الأثار و الحاجات دى يعني"
+},
+{
+"mode": "translate_prompt",
+"utt": "S12-C03-R12_087237-088352",
+"split": "train",
+"place": "Aswan",
+"hit": true,
+"out": " The story of Aswan is also nice, because I like the story of Aswan.",
+"ref": "و الأقصر و أسوان برضه حلوة علشان أنا يعني بحب الحاجات الأثار و الحاجات دى يعني"
+},
+{
+"mode": "translate_prompt",
+"utt": "S12-C03-R12_088352-088849",
+"split": "train",
+"place": "Hurghada",
+"hit": false,
+"out": " But the door is still open, the kitchen and the Sharm el Sheikh.",
+"ref": "بس الباقي بقي عادى يعني مثلا الغردقة و شرم الشيخ و الحاجات دى عادي"
+},
+{
+"mode": "translate_prompt",
+"utt": "S12-C03-R12_088352-088849",
+"split": "train",
+"place": "Sharm el Sheikh",
+"hit": true,
+"out": " But the door is still open, the kitchen and the Sharm el Sheikh.",
+"ref": "بس الباقي بقي عادى يعني مثلا الغردقة و شرم الشيخ و الحاجات دى عادي"
+},
+{
+"mode": "translate_prompt",
+"utt": "S14-C03-R14_001362-002309",
+"split": "train",
+"place": "Cairo",
+"hit": true,
+"out": " I was in Cairo for a while and I was in the first class.  In the beginning I was in a private school in Arabic and English.",
+"ref": "بص أنا اتولدت في القاهرة و دخلت الأول مدرسة .. في ابتدائي خالص, دخلت كنت .. كان مدرسة خاصة, كان فيها عربي و English"
+},
+{
+"mode": "translate_prompt",
+"utt": "S16-C03-R16_001407-001686",
+"split": "train",
+"place": "Alexandria",
+"hit": true,
+"out": " Oh, I was born in Alexandria.",
+"ref": "اه طبعا, أنا أول حاجة اتولدت في اسكندرية"
+},
+{
+"mode": "translate_prompt",
+"utt": "S16-C03-R16_003727-005081",
+"split": "train",
+"place": "Cairo",
+"hit": true,
+"out": " After I finished school, I went to Cairo,  I joined Cairo,  I majored in computer science as I did in NFC,  but I used computer engineering because there is no computer science in this university.",
+"ref": "[HES] بعد ما خلصت المدرسة، روحت القاهرة و دخلت جامعة في القاهرة و عملت majoring في Computer Science زي ما كان نفسي، بس طبعا كانت Computer Engineering عشان مافيش Computer Science في الجامعة دي"
+},
+{
+"mode": "translate_prompt",
+"utt": "S16-C03-R16_048008-049308",
+"split": "train",
+"place": "Cairo",
+"hit": true,
+"out": " It's a technique that I'm not good at, but when I was living in Alexandria,  I liked it the most when I came to Cairo and saw the Egyptian museum and the Persian texts.",
+"ref": "يعني هو technically انا مش .. مش .. مش أوي into جوا مصر، بس وقتها لما انا كنت عايش في اسكندرية، كان أكتر حاجة عاجبتني لما جيت القاهرة و شوفت المتحف المصري والآثار الفرعونية والكلام ده كله"
+},
+{
+"mode": "translate_prompt",
+"utt": "S16-C03-R16_048008-049308",
+"split": "train",
+"place": "Alexandria",
+"hit": true,
+"out": " It's a technique that I'm not good at, but when I was living in Alexandria,  I liked it the most when I came to Cairo and saw the Egyptian museum and the Persian texts.",
+"ref": "يعني هو technically انا مش .. مش .. مش أوي into جوا مصر، بس وقتها لما انا كنت عايش في اسكندرية، كان أكتر حاجة عاجبتني لما جيت القاهرة و شوفت المتحف المصري والآثار الفرعونية والكلام ده كله"
+},
+{
+"mode": "translate_prompt",
+"utt": "S16-C03-R16_049308-050374",
+"split": "train",
+"place": "Alexandria",
+"hit": true,
+"out": " As for Alexandria, we are in Sahelaya, we are used to the sea and even the north coast.  So it's a great thing.  Even the roots here are more into Romania, Greek and Greek.",
+"ref": "بالنسبالي كإسكندرية كمدينة ساحلية، اللي هو احنا متعودين ع البحر و even الساحل الشمالي و الكلام ده كله، فالحاجات دي عادية، و even الآثار هناك كانت more into Roman، حاجات رومانية و يونانية"
+},
+{
+"mode": "translate_prompt",
+"utt": "S17-C03-R17_001769-002127",
+"split": "train",
+"place": "Cairo",
+"hit": true,
+"out": " I'm from Cairo.",
+"ref": "[HES] انا اتولدت في القاهرة"
+},
+{
+"mode": "translate_prompt",
+"utt": "S17-C03-R17_002943-003172",
+"split": "train",
+"place": "Nasr City",
+"hit": true,
+"out": " And the second from Adith Nasr, Fahad Basra'id.",
+"ref": "انا ساكن في مدينة نصر، في عباس العقاد"
+},
+{
+"mode": "translate_prompt",
+"utt": "S17-C03-R17_036722-037185",
+"split": "train",
+"place": "Cairo",
+"hit": true,
+"out": " But the problem is that the aeronautical engineering is not available in Cairo.",
+"ref": "بس مشكلتنا ان aeronautical engineering مش موجودة غير في جامعة القاهرة بس"
+},
+{
+"mode": "translate_prompt",
+"utt": "S17-C03-R17_048640-048741",
+"split": "train",
+"place": "Sharm el Sheikh",
+"hit": true,
+"out": " Sharm el Sheikh.",
+"ref": "شرم الشيخ"
+},
+{
+"mode": "translate_prompt",
+"utt": "S23-C03-R23_055611-055947",
+"split": "train",
+"place": "Luxor",
+"hit": true,
+"out": " Luxor and Aswan.",
+"ref": "الاقصر واسوان رحت"
+},
+{
+"mode": "translate_prompt",
+"utt": "S23-C03-R23_055611-055947",
+"split": "train",
+"place": "Aswan",
+"hit": true,
+"out": " Luxor and Aswan.",
+"ref": "الاقصر واسوان رحت"
+},
+{
+"mode": "translate_prompt",
+"utt": "S23-C03-R23_056169-056484",
+"split": "train",
+"place": "Alexandria",
+"hit": true,
+"out": " Alexandria is the most famous city in the world.",
+"ref": "اسكندرية بقى و الحاجات ال .. المعروفة دي يعني"
+},
+{
+"mode": "translate_prompt",
+"utt": "S23-C03-R23_056796-057091",
+"split": "train",
+"place": "Cairo",
+"hit": true,
+"out": " But there aren't many in Cairo.",
+"ref": "بس مش كتير داخل القاهرة يعني"
+},
+{
+"mode": "translate_prompt",
+"utt": "S27-C03-R27_001767-001875",
+"split": "train",
+"place": "Alexandria",
+"hit": true,
+"out": " And I'm in Alexandria.",
+"ref": "أنا من أسكندرية"
+},
+{
+"mode": "translate_prompt",
+"utt": "S27-C03-R27_027776-028448",
+"split": "train",
+"place": "Cairo",
+"hit": true,
+"out": " I'm a weekend tourer, I'm going back to my family in Alexandria, not Cairo, so I'm going back to my family, most of the time.",
+"ref": "أنا weekends برجع لأهلي في أسكندرية, بما أني مش .. مش من القاهرة، فبرجع لأهلي أغلب الأسابيع"
+},
+{
+"mode": "translate_prompt",
+"utt": "S27-C03-R27_027776-028448",
+"split": "train",
+"place": "Alexandria",
+"hit": true,
+"out": " I'm a weekend tourer, I'm going back to my family in Alexandria, not Cairo, so I'm going back to my family, most of the time.",
+"ref": "أنا weekends برجع لأهلي في أسكندرية, بما أني مش .. مش من القاهرة، فبرجع لأهلي أغلب الأسابيع"
+},
+{
+"mode": "translate_prompt",
+"utt": "S27-C03-R27_052765-054119",
+"split": "train",
+"place": "Hurghada",
+"hit": false,
+"out": " I worked in the company Petrol in the desert in the mountains.  And it was strange that it was like...",
+"ref": "Okay ,أنا مرة عملت internship في .. في شركة بترول [HUM] في صحراء في الغردقة في الجبال و ده كان شىء غريب شوية لإن هو كان شبه camp"
+},
+{
+"mode": "translate_prompt",
+"utt": "S27-C03-R27_085164-087318",
+"split": "train",
+"place": "Cairo",
+"hit": true,
+"out": " My biggest turning point is that I decided to come to Cairo after I graduated from Alexandria.  I want to let my family and friends know everything about me, so I can come to school in Gamma.  I think that was a big decision and I will change every little thing after this decision.  And all the relationships I consider will change in the end.",
+"ref": "[HUM] أكبر turning point أني قررت ان انا أجي القاهرة بعد مانا طول عمري عايش في الاسكندرية و أن أنا أسيب أهلي و أصحابي و كل حاجة عشان خاطر أجي أدرس في جامعة I think أن ده قرار كبير و عموما حياتي أتغيرت بعد القرار ده يعني و كل العلاقات بتاعتي أتغيرت و شكل حياتي أتغير خالص بعد ده."
+},
+{
+"mode": "translate_prompt",
+"utt": "S27-C03-R27_085164-087318",
+"split": "train",
+"place": "Alexandria",
+"hit": true,
+"out": " My biggest turning point is that I decided to come to Cairo after I graduated from Alexandria.  I want to let my family and friends know everything about me, so I can come to school in Gamma.  I think that was a big decision and I will change every little thing after this decision.  And all the relationships I consider will change in the end.",
+"ref": "[HUM] أكبر turning point أني قررت ان انا أجي القاهرة بعد مانا طول عمري عايش في الاسكندرية و أن أنا أسيب أهلي و أصحابي و كل حاجة عشان خاطر أجي أدرس في جامعة I think أن ده قرار كبير و عموما حياتي أتغيرت بعد القرار ده يعني و كل العلاقات بتاعتي أتغيرت و شكل حياتي أتغير خالص بعد ده."
+},
+{
+"mode": "translate_prompt",
+"utt": "S39-C03-R39_001582-001892",
+"split": "train",
+"place": "Cairo",
+"hit": true,
+"out": " I'm from the city of Nasr, Cairo City.",
+"ref": "أنا من مدينة نصر .. القاهرة، مدينة نصر"
+},
+{
+"mode": "translate_prompt",
+"utt": "S39-C03-R39_001582-001892",
+"split": "train",
+"place": "Nasr City",
+"hit": true,
+"out": " I'm from the city of Nasr, Cairo City.",
+"ref": "أنا من مدينة نصر .. القاهرة، مدينة نصر"
+},
+{
+"mode": "translate_prompt",
+"utt": "S39-C03-R39_030200-031091",
+"split": "train",
+"place": "Gouna",
+"hit": true,
+"out": " It's not easy, it's my favorite.  Now, I have to travel to Gouna every year.  If I have to travel to Gouna every year, I have to travel for 4 years.",
+"ref": "بص هو بقى ال+favorite بالنسبالي دلوقتي لازم كل سنة الجونة يعني في في السنة كده لازم الجونة بنسافرها بقالنا مثلا أربع سنين"
+},
+{
+"mode": "translate_prompt",
+"utt": "S03-C03-R03_004118-004273",
+"split": "dev",
+"place": "Cairo",
+"hit": true,
+"out": " We are from Cairo.",
+"ref": "اه انا من القاهرة."
+},
+{
+"mode": "translate_prompt",
+"utt": "S03-C03-R03_041996-042994",
+"split": "dev",
+"place": "Alexandria",
+"hit": true,
+"out": " Last trip, I went to Egypt, Alexandria, and this is Alexandria.",
+"ref": "آخر سفرية سافرتها جوه مصر كانت [HES] اسكندرية ولا دهب؟ اسكندرية"
+},
+{
+"mode": "translate_prompt",
+"utt": "S03-C03-R03_042994-043088",
+"split": "dev",
+"place": "Alexandria",
+"hit": false,
+"out": " Askandri.",
+"ref": "اه اسكندرية"
+},
+{
+"mode": "translate_prompt",
+"utt": "S03-C03-R03_043984-044411",
+"split": "dev",
+"place": "Aswan",
+"hit": false,
+"out": " I think that's one of the most useful cities in the world.",
+"ref": "و يعني I think أسوان most beautiful city في مصر كلها"
+},
+{
+"mode": "translate_prompt",
+"utt": "S03-C03-R03_047837-048419",
+"split": "dev",
+"place": "Ain Shams",
+"hit": true,
+"out": " Maybe I didn't want to enter Ain Shams.",
+"ref": "[HES] ممكن أما كنت عاوز أخش عين شمس"
+},
+{
+"mode": "translate_prompt",
+"utt": "S03-C03-R03_048419-048737",
+"split": "dev",
+"place": "Ain Shams",
+"hit": true,
+"out": " Welcome to Ain Shams, you're here at Ain Shams.",
+"ref": "كان نفسي ادخل عين شمس .. هندسة عين شمس جدا"
+},
+{
+"mode": "translate_prompt",
+"utt": "S03-C03-R03_048737-049093",
+"split": "dev",
+"place": "Ain Shams",
+"hit": true,
+"out": " I'm going to go and get some dates with Ain Shams in Sarayama.",
+"ref": "و اضايقت ان انا ماجبتش مجموع عين شمس فى ثانوية عامة"
+},
+{
+"mode": "translate_prompt",
+"utt": "S06-C03-R06_001694-002001",
+"split": "dev",
+"place": "Cairo",
+"hit": false,
+"out": " Ok, so, I'm going to show you.",
+"ref": "Okay so أنا اتولدت في القاهرة."
+},
+{
+"mode": "translate_prompt",
+"utt": "S13-C03-R13_002157-003591",
+"split": "dev",
+"place": "Cairo",
+"hit": true,
+"out": " I'm from Maadi, but I'm from Cairo, I live in Egypt, but I'm from Saudi Arabia.  But since I came here, I've been working in Saudi Arabia.",
+"ref": "Okay انا .. اه انا من المعادي، بس انا اصلا من القاهرة يعني طول حياتي و عايش في مصر يعني طول حياتي, بس أنا اصلا مولود في السعودية, بس يعني اول ما اتولدت جيت على هنا عشان ببايا كان شغال في السعودية"
+},
+{
+"mode": "translate_prompt",
+"utt": "S13-C03-R13_002157-003591",
+"split": "dev",
+"place": "Maadi",
+"hit": true,
+"out": " I'm from Maadi, but I'm from Cairo, I live in Egypt, but I'm from Saudi Arabia.  But since I came here, I've been working in Saudi Arabia.",
+"ref": "Okay انا .. اه انا من المعادي، بس انا اصلا من القاهرة يعني طول حياتي و عايش في مصر يعني طول حياتي, بس أنا اصلا مولود في السعودية, بس يعني اول ما اتولدت جيت على هنا عشان ببايا كان شغال في السعودية"
+},
+{
+"mode": "translate_prompt",
+"utt": "S13-C03-R13_005749-006341",
+"split": "dev",
+"place": "Maadi",
+"hit": true,
+"out": " But then, I was a little girl in Maadi, and I went home.",
+"ref": "بس و بعديها .. اه كانت مدرسة صغيرة كدا في المعادي برضه جانب البيت يعني."
+},
+{
+"mode": "translate_prompt",
+"utt": "S20-C03-R20_050919-051301",
+"split": "dev",
+"place": "Luxor",
+"hit": true,
+"out": " I don't know why I'm not going to go to Luxor, Aswan.",
+"ref": "بصى هو أنا ماروحتش اللي هي المعابد اللي هو .. اللي هي الأقصر وأسوان"
+},
+{
+"mode": "translate_prompt",
+"utt": "S20-C03-R20_050919-051301",
+"split": "dev",
+"place": "Aswan",
+"hit": true,
+"out": " I don't know why I'm not going to go to Luxor, Aswan.",
+"ref": "بصى هو أنا ماروحتش اللي هي المعابد اللي هو .. اللي هي الأقصر وأسوان"
+},
+{
+"mode": "translate_prompt",
+"utt": "S20-C03-R20_051675-051883",
+"split": "dev",
+"place": "Matrouh",
+"hit": false,
+"out": " Who knows? Thank you.",
+"ref": "عارفة مين؟ اللي هي مرسى مطروح"
+},
+{
+"mode": "translate_prompt",
+"utt": "S20-C03-R20_083738-085016",
+"split": "dev",
+"place": "Ain Shams",
+"hit": true,
+"out": " Unfortunately, Al-Sun was coming to me in a second interview with the Ministry of Agriculture.  He wasn't ready to come, so he came to Ain Shams, where there are many more languages.  That's why we said, we're done.",
+"ref": "بس للأسف ألسن كان هايجيلى اللى هى فى محافظة تانية عشان التوزيع الجغرافى فمكانش هيجى فى اللى هى مثلا عين شمس اللى هى فيها لغات أكتر بكتير يعنى فعشان كده قولنا هندسة بقى وخلاص"
+},
+{
+"mode": "translate_prompt",
+"utt": "S21-C03-R21_001144-001642",
+"split": "dev",
+"place": "Cairo",
+"hit": true,
+"out": " Okay, I was the first to be here with the great Cairo.",
+"ref": "Okay طيب ماشي و كنت الأول خالص هنااصلا المعادي م القاهرة"
+},
+{
+"mode": "translate_prompt",
+"utt": "S21-C03-R21_001144-001642",
+"split": "dev",
+"place": "Maadi",
+"hit": false,
+"out": " Okay, I was the first to be here with the great Cairo.",
+"ref": "Okay طيب ماشي و كنت الأول خالص هنااصلا المعادي م القاهرة"
+},
+{
+"mode": "translate_prompt",
+"utt": "S21-C03-R21_073228-073916",
+"split": "dev",
+"place": "Sharm el Sheikh",
+"hit": false,
+"out": " Maybe Dahab is not a Sheikh.",
+"ref": "ممكن دهب و شرم الشيخ و كده"
+},
+{
+"mode": "translate_prompt",
+"utt": "S25-C03-R25_001223-001548",
+"split": "dev",
+"place": "Cairo",
+"hit": true,
+"out": " Okay, I'm born in Egypt, Cairo.",
+"ref": "Okay أنا مولود فى مصر فى القاهرة"
+},
+{
+"mode": "translate_prompt",
+"utt": "S25-C03-R25_063927-065447",
+"split": "dev",
+"place": "Cairo",
+"hit": false,
+"out": " For example, I was with my family in Luxor, Aswan, and I liked the history of the city.",
+"ref": "[HUM] يعنى فى مثلا من كذا سنة كنت روحت مع أهلى أقصر و أسوان و actually اللى عجبنى هناك كمية التاريخ اللى أحنا و أحنا هنا عايشين فى القاهرة نعتبر relatively بعيد عنه"
+},
+{
+"mode": "translate_prompt",
+"utt": "S25-C03-R25_063927-065447",
+"split": "dev",
+"place": "Aswan",
+"hit": true,
+"out": " For example, I was with my family in Luxor, Aswan, and I liked the history of the city.",
+"ref": "[HUM] يعنى فى مثلا من كذا سنة كنت روحت مع أهلى أقصر و أسوان و actually اللى عجبنى هناك كمية التاريخ اللى أحنا و أحنا هنا عايشين فى القاهرة نعتبر relatively بعيد عنه"
+},
+{
+"mode": "translate_prompt",
+"utt": "S25-C03-R25_067907-069053",
+"split": "dev",
+"place": "Sharm el Sheikh",
+"hit": true,
+"out": " It's a bit different from the old days, you can do the old style that most of the time you can do with your phone, or you can do it in a place like Dahab or Sharm el Sheikh or something like that.",
+"ref": "[HUM] حاجة مختلفة شوية عن الموضوع ده ممكن تبقى نوع السفر اللى غالبا بتعمله مع أصحابك اللى ممكن يبقى فى مكان زى دهب أو شرم الشيخ أو كده"
+},
+{
+"mode": "translate_prompt",
+"utt": "S28-C03-R28_001391-001688",
+"split": "dev",
+"place": "Cairo",
+"hit": false,
+"out": " I'm from Abbasia, Kuhra, Moulos.",
+"ref": "أنا من العباسية مولود في القاهرة"
+},
+{
+"mode": "translate_prompt",
+"utt": "S28-C03-R28_001391-001688",
+"split": "dev",
+"place": "Abbasiya",
+"hit": false,
+"out": " I'm from Abbasia, Kuhra, Moulos.",
+"ref": "أنا من العباسية مولود في القاهرة"
+},
+{
+"mode": "translate_prompt",
+"utt": "S29-C03-R29_003107-003351",
+"split": "dev",
+"place": "Cairo",
+"hit": false,
+"out": " Yes, I don't know what to say.",
+"ref": "اه مولود في القاهرة أه"
+},
+{
+"mode": "translate_prompt",
+"utt": "S31-C03-R31_042484-044465",
+"split": "dev",
+"place": "Cairo",
+"hit": true,
+"out": " I went to Alexandria before, so I was happy to be here.  There were many places like this, and even the streets were very different from here in Cairo.",
+"ref": "Okay يعني أنا قريب روحت أسكندرية, و أنا ماروحتش أسكندرية قبل كده, ف .. فيعني أنبسط أوي هناك و كمكان و كده و حتى كان يعني ال .. الشوارع و كده عجبتنى, مختلفة عن .. عن هنا في القاهرة أوي يعني"
+},
+{
+"mode": "translate_prompt",
+"utt": "S31-C03-R31_042484-044465",
+"split": "dev",
+"place": "Alexandria",
+"hit": true,
+"out": " I went to Alexandria before, so I was happy to be here.  There were many places like this, and even the streets were very different from here in Cairo.",
+"ref": "Okay يعني أنا قريب روحت أسكندرية, و أنا ماروحتش أسكندرية قبل كده, ف .. فيعني أنبسط أوي هناك و كمكان و كده و حتى كان يعني ال .. الشوارع و كده عجبتنى, مختلفة عن .. عن هنا في القاهرة أوي يعني"
+},
+{
+"mode": "translate_prompt",
+"utt": "S34-C03-R34_001255-001682",
+"split": "dev",
+"place": "Maadi",
+"hit": true,
+"out": " I was in Maadi's school.",
+"ref": "أنا كنت في مدرسة في المعادى"
+},
+{
+"mode": "translate_prompt",
+"utt": "S34-C03-R34_048694-050032",
+"split": "dev",
+"place": "Alexandria",
+"hit": false,
+"out": " I was traveling, I was playing in a well known team.  So I was playing, I was playing with a friend of mine, Saad Eskendria.  These are some of the nice things.",
+"ref": "أه كنت بسافر لما كنت بلعب زمان في فريق معروف يعنى، كنت ب .. بنلعب .. كنت .. كنت بروح معاهم ساعات أسكندرية، دي من الحاجات اللي كانت حلوة جدا يعني"
+},
+{
+"mode": "translate_prompt",
+"utt": "S34-C03-R34_050032-051388",
+"split": "dev",
+"place": "Alexandria",
+"hit": true,
+"out": " I was playing for 6 days and I was eating lunch.  I was doing good things and I was with my friends and we were having fun.  For me, this was my first time traveling in Alexandria.  It was a great experience. I saw the sea and all that.",
+"ref": "بنسافر أسكندرية كنا بنلعب مثلا ستة .. ستة أيام، كنا بنلعب كل يوم ماتش، فكانت دي من الحاجات اللي كانت كويسة و كنت ببقى مع أصحابي و نلف و كده،و كان بالنسبالي ده كانت تقريبا أول مرة أسافر أسكندرية في حياتى، فكانت it was an experience يعني أن أنا أشوف البحر و الكلام ده كله"
+},
+{
+"mode": "translate_prompt",
+"utt": "S37-C03-R37_001269-002178",
+"split": "dev",
+"place": "Maadi",
+"hit": true,
+"out": " I am Maadi, I am learning Arabic, I am learning English.",
+"ref": "Okay انا كنت .. كنت في المعادي تمام، مدرستي كانت لغات كنت بدرس بال+English"
+},
+{
+"mode": "translate_prompt",
+"utt": "S38-C03-R38_001510-001617",
+"split": "dev",
+"place": "Cairo",
+"hit": false,
+"out": " Do you want to go?",
+"ref": "أنا من القاهرة"
+},
+{
+"mode": "translate_prompt",
+"utt": "S38-C03-R38_001617-002350",
+"split": "dev",
+"place": "Cairo",
+"hit": true,
+"out": " I was born in Giza, but I lived my life in Cairo, in the city.",
+"ref": "[HES] مولود في الجيزة بس عيشت حياتي كلها في القاهرة، في المقطم"
+},
+{
+"mode": "translate_prompt",
+"utt": "S38-C03-R38_001617-002350",
+"split": "dev",
+"place": "Giza",
+"hit": true,
+"out": " I was born in Giza, but I lived my life in Cairo, in the city.",
+"ref": "[HES] مولود في الجيزة بس عيشت حياتي كلها في القاهرة، في المقطم"
+},
+{
+"mode": "translate_prompt",
+"utt": "S38-C03-R38_001617-002350",
+"split": "dev",
+"place": "Mokattam",
+"hit": false,
+"out": " I was born in Giza, but I lived my life in Cairo, in the city.",
+"ref": "[HES] مولود في الجيزة بس عيشت حياتي كلها في القاهرة، في المقطم"
+},
+{
+"mode": "translate_prompt",
+"utt": "S38-C03-R38_051062-051734",
+"split": "dev",
+"place": "Alexandria",
+"hit": false,
+"out": " It's a beautiful place, but I don't know where you are from.",
+"ref": "بسافر في مصر كتير هو، أنا لسه كنت من قريب في اسكندرية يعني ف [LAUGHTER]"
+},
+{
+"mode": "translate_prompt",
+"utt": "S38-C03-R38_051734-051951",
+"split": "dev",
+"place": "Alexandria",
+"hit": true,
+"out": " Oh, Alexandria? Okay.",
+"ref": "أحكي عن اسكندرية يعني؟ okay"
+},
+{
+"mode": "translate_prompt",
+"utt": "S38-C03-R38_053989-054860",
+"split": "dev",
+"place": "Alexandria",
+"hit": true,
+"out": " We had to walk in the coronavirus in Alexandria, and then we did it.",
+"ref": "[HES] وكان بعد كده قعدنا نتمشى في الكورنيش بتاع الأسكندرية و بعد كده عملنا ايه .. عملنا .. عملنا ايه؟"
+},
+{
+"mode": "translate_prompt",
+"utt": "S04-C03-R04_000953-001180",
+"split": "test",
+"place": "Cairo",
+"hit": false,
+"out": " Ok, I'm going to the toilet.",
+"ref": "Okay أنا اتولدت في القاهرة"
+},
+{
+"mode": "translate_prompt",
+"utt": "S04-C03-R04_041637-042273",
+"split": "test",
+"place": "Alexandria",
+"hit": true,
+"out": " I love going to the city, to the city of Aswan, and even to Alexandria.",
+"ref": "بحب اروح دهب و الاقصر و أسوان و حتت في مصر و أسكندرية مرسى مطروح مرسى علم الحاجات دي."
+},
+{
+"mode": "translate_prompt",
+"utt": "S04-C03-R04_041637-042273",
+"split": "test",
+"place": "Luxor",
+"hit": false,
+"out": " I love going to the city, to the city of Aswan, and even to Alexandria.",
+"ref": "بحب اروح دهب و الاقصر و أسوان و حتت في مصر و أسكندرية مرسى مطروح مرسى علم الحاجات دي."
+},
+{
+"mode": "translate_prompt",
+"utt": "S04-C03-R04_041637-042273",
+"split": "test",
+"place": "Aswan",
+"hit": true,
+"out": " I love going to the city, to the city of Aswan, and even to Alexandria.",
+"ref": "بحب اروح دهب و الاقصر و أسوان و حتت في مصر و أسكندرية مرسى مطروح مرسى علم الحاجات دي."
+},
+{
+"mode": "translate_prompt",
+"utt": "S04-C03-R04_041637-042273",
+"split": "test",
+"place": "Marsa Alam",
+"hit": false,
+"out": " I love going to the city, to the city of Aswan, and even to Alexandria.",
+"ref": "بحب اروح دهب و الاقصر و أسوان و حتت في مصر و أسكندرية مرسى مطروح مرسى علم الحاجات دي."
+},
+{
+"mode": "translate_prompt",
+"utt": "S04-C03-R04_041637-042273",
+"split": "test",
+"place": "Matrouh",
+"hit": false,
+"out": " I love going to the city, to the city of Aswan, and even to Alexandria.",
+"ref": "بحب اروح دهب و الاقصر و أسوان و حتت في مصر و أسكندرية مرسى مطروح مرسى علم الحاجات دي."
+},
+{
+"mode": "translate_prompt",
+"utt": "S04-C03-R04_042874-043007",
+"split": "test",
+"place": "Aswan",
+"hit": true,
+"out": " Aswan.",
+"ref": "أسوان"
+},
+{
+"mode": "translate_prompt",
+"utt": "S04-C03-R04_043104-043314",
+"split": "test",
+"place": "Aswan",
+"hit": true,
+"out": " Aswan, Venezuela, Marina, Torming.",
+"ref": "أسوان بالنسبالي مدينة charming"
+},
+{
+"mode": "translate_prompt",
+"utt": "S04-C03-R04_044008-045138",
+"split": "test",
+"place": "Nubia",
+"hit": false,
+"out": " You can go and see nature, the clouds and the natural things, and the people, the people, the people, and their homes.  For me, it was an experience.",
+"ref": "أن انت تروحي تشوفي الطبيعة بتاعة النيل و الحاجات الطبيعية أوي و الناس النوبين و النوبة و البيوت بتاعتهم بالنسبالي كانت experience تحفة."
+},
+{
+"mode": "translate_prompt",
+"utt": "S15-C03-R15_001897-002793",
+"split": "test",
+"place": "Cairo",
+"hit": true,
+"out": " I was born in Egypt, in Cairo, and I didn't know if I was national or international, but I was in French school.",
+"ref": "طيب أنا كنت اتولدت في مصر و في القاهرة و كنت .. مش عارفة دي تعتبر national ولا international ، بس انا كنت في مدرسة French"
+},
+{
+"mode": "translate_prompt",
+"utt": "S15-C03-R15_005423-006069",
+"split": "test",
+"place": "Ain Shams",
+"hit": true,
+"out": " He was either the founder of Ain Shams or another community.",
+"ref": "يا اما كان اختياري يا إما هندسة عين شمس و يا إما جامعة تانية يعني خاصة"
+},
+{
+"mode": "translate_prompt",
+"utt": "S15-C03-R15_006069-006315",
+"split": "test",
+"place": "Ain Shams",
+"hit": false,
+"out": " I went to Nasr City, Shams.",
+"ref": "روحت هندسة عين شمس"
+},
+{
+"mode": "translate_prompt",
+"utt": "S18-C03-R18_001035-001171",
+"split": "test",
+"place": "Cairo",
+"hit": false,
+"out": " Do you know who I am?",
+"ref": "أنا منين؟ انا من القاهرة"
+},
+{
+"mode": "translate_prompt",
+"utt": "S19-C03-R19_001628-002048",
+"split": "test",
+"place": "Tanta",
+"hit": true,
+"out": " I'm from Ftanta, my school is in Ftanta.",
+"ref": "Okay أنا اتولدت في .. في طنطا و مدرستي كانت في طنطا برضه"
+},
+{
+"mode": "translate_prompt",
+"utt": "S19-C03-R19_002719-003125",
+"split": "test",
+"place": "Cairo",
+"hit": true,
+"out": " I came here to Cairo for the whole year.",
+"ref": "[HES] جيت هنا القاهرة عشان الكلية"
+},
+{
+"mode": "translate_prompt",
+"utt": "S19-C03-R19_058333-058850",
+"split": "test",
+"place": "Luxor",
+"hit": false,
+"out": " One of the best gifts I've ever given you was the Ketnile Cruise, Osir and Aswan.",
+"ref": "هو أنا من أحلى السفريات اللي طلعتها كانت .. كانت nile cruise الأقصر و أسوان"
+},
+{
+"mode": "translate_prompt",
+"utt": "S19-C03-R19_058333-058850",
+"split": "test",
+"place": "Aswan",
+"hit": true,
+"out": " One of the best gifts I've ever given you was the Ketnile Cruise, Osir and Aswan.",
+"ref": "هو أنا من أحلى السفريات اللي طلعتها كانت .. كانت nile cruise الأقصر و أسوان"
+},
+{
+"mode": "translate_prompt",
+"utt": "S19-C03-R19_070328-072157",
+"split": "test",
+"place": "Cairo",
+"hit": false,
+"out": " Maybe this turning point was when I was a student, I decided to travel, not in my own country, but in my university.  Of course, it was a new experience for me, I live alone and I am very happy with all my money and life.",
+"ref": "هو يمكن ال+turning*point دي كانت لما ظروف تعليمي و كده ان قررت أن أنا هسافر يعني مش هبقى عايش في طنطا هبقى عايش في .. في القاهرة، طبعا كانت experience جديدة بالنسبالي أن انا ابقى عايش لوحدي و انا متحمل كل مصاريفي و حياتي و كده"
+},
+{
+"mode": "translate_prompt",
+"utt": "S19-C03-R19_070328-072157",
+"split": "test",
+"place": "Tanta",
+"hit": false,
+"out": " Maybe this turning point was when I was a student, I decided to travel, not in my own country, but in my university.  Of course, it was a new experience for me, I live alone and I am very happy with all my money and life.",
+"ref": "هو يمكن ال+turning*point دي كانت لما ظروف تعليمي و كده ان قررت أن أنا هسافر يعني مش هبقى عايش في طنطا هبقى عايش في .. في القاهرة، طبعا كانت experience جديدة بالنسبالي أن انا ابقى عايش لوحدي و انا متحمل كل مصاريفي و حياتي و كده"
+},
+{
+"mode": "translate_prompt",
+"utt": "S22-C03-R22_001283-001691",
+"split": "test",
+"place": "Cairo",
+"hit": true,
+"out": " I'm born here in Cairo.",
+"ref": "Okay. أنا مولود في .. هنا في القاهرة"
+},
+{
+"mode": "translate_prompt",
+"utt": "S22-C03-R22_001691-002623",
+"split": "test",
+"place": "Shubra",
+"hit": false,
+"out": " I was born in Shobra, and I went to a national school, from Cease.",
+"ref": "مولود ..مولود في شبرا، و أنا روحت مدرسة في .. يعني مدرسة national كانت في رمسيس"
+},
+{
+"mode": "translate_prompt",
+"utt": "S22-C03-R22_003845-004298",
+"split": "test",
+"place": "Heliopolis",
+"hit": false,
+"out": " And I'm living in Egypt now, in Saatullah Tiffa.",
+"ref": "و .. و أنا دلوقتي عايش في مصر الجديدة يعنى، بس أن أتولدت في .."
+},
+{
+"mode": "translate_prompt",
+"utt": "S22-C03-R22_076211-078124",
+"split": "test",
+"place": "Hurghada",
+"hit": false,
+"out": " I traveled with my friends before they were close.  We were going to the garden once, it was very nice.",
+"ref": "Okay أنا في مرة سافرت مع قرايبي، يعني هم .. هم صحابي قبل ما يكونوا قرايبي يعنى، برضه كلنا سن واحد، شباب و كده و بنات و بتاع و مش عارف ايه، كنا روحنا مرة ال .. ال .. الغردقة، دي كانت حلوة جدا يعني"
+},
+{
+"mode": "translate_prompt",
+"utt": "S22-C03-R22_078124-079870",
+"split": "test",
+"place": "Hurghada",
+"hit": false,
+"out": " We did almost everything. We did everything we could.  Snorkeling, Diving,  We went down to the pool,  We played tennis, we played soccer,  We did a lot of traveling.  We did fun games.",
+"ref": "ليه؟ عملنا فيها كل حاجة تقريبا يعنى، كل حاجة ممكن تتعمل في الغردقة عملناها، كل حاجة فعلا يعنى، snorkeling و diving و .. و ال .. و نزلنا أكيد ال+pool و .. و لعبنا tennis و لعبنا كورة و عملنا safari، يعني كل حاجة ممكن تتعمل، عملناها و كان fun جامد أوي يعنى"
+},
+{
+"mode": "translate_prompt",
+"utt": "S24-C03-R24_001699-001916",
+"split": "test",
+"place": "Cairo",
+"hit": true,
+"out": " He was originally from Hina, Cairo.",
+"ref": "يعتي I'm originally من هنا من Cairo"
+},
+{
+"mode": "translate_prompt",
+"utt": "S26-C03-R26_002656-003300",
+"split": "test",
+"place": "Cairo",
+"hit": true,
+"out": " After that, Naminin, Ba'a, Alamna, Cairo.",
+"ref": "[HES] و بعد كده أنا منين بقى أنا من القاهرة"
+},
+{
+"mode": "translate_prompt",
+"utt": "S26-C03-R26_003300-004010",
+"split": "test",
+"place": "Heliopolis",
+"hit": false,
+"out": " I'm living in Haram, and I'm living in New Egypt, in Masak An Sherat.",
+"ref": "و عشت شوية فى الهرم و بعد كده نقلنا فى مصر الجديدة فى مساكن شيراتون"
+},
+{
+"mode": "translate_prompt",
+"utt": "S30-C03-R30_005625-005974",
+"split": "test",
+"place": "Ain Shams",
+"hit": true,
+"out": " I already got credit to Ain Shams.",
+"ref": "فأنا already يعني انا مجموعي جاب credit عين شمس"
+},
+{
+"mode": "translate_prompt",
+"utt": "S30-C03-R30_037634-038409",
+"split": "test",
+"place": "Cairo",
+"hit": true,
+"out": " I was a teacher at this school and when I went to school, I received a message.  Cairo is the main reason for this.",
+"ref": "كنت في الكشافة في المدرسة عادي و .. و ساعات بروح رسالة، Cairo runners، الحاجات دي يعنى"
+},
+{
+"mode": "translate_prompt",
+"utt": "S30-C03-R30_038847-039162",
+"split": "test",
+"place": "Cairo",
+"hit": true,
+"out": " Cairo is the organizer of the event.",
+"ref": "ماشى، في Cairo runners كنت ب+organize ال+marathon نفسه"
+},
+{
+"mode": "translate_prompt",
+"utt": "S32-C03-R32_022326-024018",
+"split": "test",
+"place": "Minya",
+"hit": false,
+"out": " I traveled to Germany and I came back to my father's house to see the problem.  Before going to the probation office, I was told that the system is in front of us,  that if someone wants to change the system, he will die, but I will bury them and take them to the next.",
+"ref": "فجيت سافرت و أنا أصلا كنت في المنيا، بعد كده جيت أنا و بابا علشان نشوف المشكلة فال .. ال .. قابل ال+probation*office فقعدوا يقولوله ان هو يعني ال+system قدامهنا أن هو لو واحد عايز يجبرك أن هو يحول هو كان شال المواد كلها، لكن أنا بنجح في نصهم و بشيل التانين"
+},
+{
+"mode": "translate_prompt",
+"utt": "S32-C03-R32_041515-043047",
+"split": "test",
+"place": "Heliopolis",
+"hit": false,
+"out": " Same thing, but at night, when I go back, I go down a bit, I go down in the middle of the country, I go down in the new Egypt, I like to go down, I take pictures, I walk, I go down in the galleries, like that.",
+"ref": "يا اما [HES] يا أما نفس الحاجات بس بالليل لما برجع أذاكر شوية و أنزل، بنزل بقى وسط البلد، بنزل مصر الجديدة، بحب أنزل أصور، أنزل أتمشى، أنزل galleries، كده"
+},
+{
+"mode": "translate_prompt",
+"utt": "S32-C03-R32_041515-043047",
+"split": "test",
+"place": "Downtown",
+"hit": false,
+"out": " Same thing, but at night, when I go back, I go down a bit, I go down in the middle of the country, I go down in the new Egypt, I like to go down, I take pictures, I walk, I go down in the galleries, like that.",
+"ref": "يا اما [HES] يا أما نفس الحاجات بس بالليل لما برجع أذاكر شوية و أنزل، بنزل بقى وسط البلد، بنزل مصر الجديدة، بحب أنزل أصور، أنزل أتمشى، أنزل galleries، كده"
+},
+{
+"mode": "translate_prompt",
+"utt": "S32-C03-R32_060484-061792",
+"split": "test",
+"place": "Minya",
+"hit": false,
+"out": " We were six teams, but I didn't have the experience when I finished the game and was in the MENIA,  because MENIA doesn't care about the artists, I wanted support.",
+"ref": "و كنت .. يعني انا كان معايا team .. كان معايع .. أحنا كنا ستة، بس يعني ال+experience انا أنا ماكنتش بنام غير لما أخلص الحاجة و كنت .. هو كنت عامله في المنيا علشان المنيا مش بيهتموا بالفن و أنا كنت عايز حاجة ت+support"
+},
+{
+"mode": "translate_prompt",
+"utt": "S32-C03-R32_071030-071399",
+"split": "test",
+"place": "White Desert",
+"hit": false,
+"out": " Oh, I'm sorry, I'm sorry. I'm sorry. I'm sorry.",
+"ref": "أه في مرة سافرت black and white desert بالصدفة كده"
+},
+{
+"mode": "translate_prompt",
+"utt": "S32-C03-R32_071399-071806",
+"split": "test",
+"place": "White Desert",
+"hit": false,
+"out": " I was going to the beach in Tagamoa, but I found myself in the Black Desert.",
+"ref": "يعني كنت .. كنت مروح البيت في التجمع لاقيت نفسي في black and white desert [LAUGHTER]"
+},
+{
+"mode": "translate_prompt",
+"utt": "S32-C03-R32_071399-071806",
+"split": "test",
+"place": "Tagamoa",
+"hit": true,
+"out": " I was going to the beach in Tagamoa, but I found myself in the Black Desert.",
+"ref": "يعني كنت .. كنت مروح البيت في التجمع لاقيت نفسي في black and white desert [LAUGHTER]"
+},
+{
+"mode": "translate_prompt",
+"utt": "S33-C03-R33_001221-001719",
+"split": "test",
+"place": "Cairo",
+"hit": true,
+"out": " I was born in Cairo, in Maniel.",
+"ref": "أنا أتولدت في القاهرة، في المنيل"
+},
+{
+"mode": "translate_prompt",
+"utt": "S33-C03-R33_001221-001719",
+"split": "test",
+"place": "Manial",
+"hit": false,
+"out": " I was born in Cairo, in Maniel.",
+"ref": "أنا أتولدت في القاهرة، في المنيل"
+},
+{
+"mode": "translate_prompt",
+"utt": "S35-C03-R35_001238-001481",
+"split": "test",
+"place": "Alexandria",
+"hit": true,
+"out": " Okay, Alexandria.",
+"ref": "Okay أنا من أسكندرية"
+},
+{
+"mode": "translate_prompt",
+"utt": "S35-C03-R35_003451-004105",
+"split": "test",
+"place": "Alexandria",
+"hit": true,
+"out": " I'm going to be in the first Electron Connex in Alexandria, but I have two more.",
+"ref": "Okay أنا كنت داخل الأول electromechanics في أسكندرية بس فرقت على درجتين"
+},
+{
+"mode": "translate_prompt",
+"utt": "S35-C03-R35_020721-021552",
+"split": "test",
+"place": "Alexandria",
+"hit": true,
+"out": " I don't know much about this but I think it's possible to go back to Alexandria.",
+"ref": "Okay [HES] مش عارف [HES] بقالي كتير ما .. ماعملتش الحوار ده، بس ساعات .. يعني ساعات ممكن أسافر السخنة يعني أو أرجع أسكندرية"
+},
+{
+"mode": "translate_prompt",
+"utt": "S35-C03-R35_020721-021552",
+"split": "test",
+"place": "Sokhna",
+"hit": false,
+"out": " I don't know much about this but I think it's possible to go back to Alexandria.",
+"ref": "Okay [HES] مش عارف [HES] بقالي كتير ما .. ماعملتش الحوار ده، بس ساعات .. يعني ساعات ممكن أسافر السخنة يعني أو أرجع أسكندرية"
+},
+{
+"mode": "translate_prompt",
+"utt": "S35-C03-R35_053971-055642",
+"split": "test",
+"place": "Hurghada",
+"hit": false,
+"out": " I like the sea, so for me, whenever there is a sea or a Red Sea, it's something that I like.  I went diving in the Red Sea, in Gharda, it was a good memory.",
+"ref": "هو عامة أنا واحد .. شخص بحب البحر يعني، فبالنسبالي أي مكان فيه بحر او بالذات ال+red*sea يعني فدي حاجة تحفة بالنسبالي فروحت أعمل diving في ال .. في البحر الأحمر و دي كانت في الغردقة، دي كانت تحفة بصراحة يعنى"
+},
+{
+"mode": "translate_prompt",
+"utt": "S36-C03-R36_000917-001424",
+"split": "test",
+"place": "Cairo",
+"hit": false,
+"out": " I am a hero, I live in Medid, Nasr.",
+"ref": "Okay أنا من القاهرة، عايش في مدينة نصر"
+},
+{
+"mode": "translate_prompt",
+"utt": "S36-C03-R36_000917-001424",
+"split": "test",
+"place": "Nasr City",
+"hit": true,
+"out": " I am a hero, I live in Medid, Nasr.",
+"ref": "Okay أنا من القاهرة، عايش في مدينة نصر"
+}
+]

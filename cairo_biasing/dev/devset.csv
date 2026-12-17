@@ -1,0 +1,151 @@
+id,transcript,names,voice,duration_s
+cairo000,"I'm lost, where is Al Mounib?","[""Al Mounib""]",en_US-lessac-medium,1.8
+cairo001,Should we see Zawiyya Al-Hamra or Ibn Timiah Street first?,"[""Zawiyya Al-Hamra"", ""Ibn Timiah Street""]",en_US-amy-medium,4.35
+cairo002,How much does a bottle of water cost?,[],en_US-ryan-medium,1.76
+cairo003,Is Roud Al Farag Street worth visiting with kids?,"[""Roud Al Farag Street""]",en_GB-alan-medium,3.63
+cairo004,What time does Child center of civilization and creativity open tomorrow?,"[""Child center of civilization and creativity""]",en_GB-southern_english_female-low,4.11
+cairo005,Is the museum ticket cheaper for students?,[],en_US-l2arctic-medium:ABA,3.11
+cairo006,What time does RCCG church open tomorrow?,"[""RCCG church""]",en_US-l2arctic-medium:SKA,2.69
+cairo007,Is there a metro station near Ninth Area?,"[""Ninth Area""]",en_US-l2arctic-medium:YBAA,2.93
+cairo008,Where can I buy a SIM card?,[],en_US-l2arctic-medium:ZHAA,2.07
+cairo009,Is Mahmoud Mukhtar Museum worth visiting with kids?,"[""Mahmoud Mukhtar Museum""]",en_US-lessac-medium,3.01
+cairo010,Is Roses New Capital worth visiting with kids?,"[""Roses New Capital""]",en_US-amy-medium,3.88
+cairo011,Could you recommend a good place for breakfast?,[],en_US-ryan-medium,1.97
+cairo012,We walked from Police Academy to Eaqarat House yesterday.,"[""Police Academy"", ""Eaqarat House""]",en_GB-alan-medium,3.84
+cairo013,How much is a taxi to Archangel Michael Coptic Orthodox Church?,"[""Archangel Michael Coptic Orthodox Church""]",en_GB-southern_english_female-low,3.46
+cairo014,I'd like to book a table for four.,[],en_US-l2arctic-medium:ABA,2.37
+cairo015,Is Geziret Badran worth visiting with kids?,"[""Geziret Badran""]",en_US-l2arctic-medium:SKA,2.36
+cairo016,We walked from Chillout Park Merryland to Zawyet Nabet Village yesterday.,"[""Chillout Park Merryland"", ""Zawyet Nabet Village""]",en_US-l2arctic-medium:YBAA,4.62
+cairo017,How do I get to Lemon Spaces from here?,"[""Lemon Spaces""]",en_US-l2arctic-medium:ZHAA,2.18
+cairo018,How long does it take from Church to Al Bueuth Bridge?,"[""Church"", ""Al Bueuth Bridge""]",en_US-lessac-medium,2.73
+cairo019,Should we see Saqara Al Syahi Road or Arab Al Tawila first?,"[""Saqara Al Syahi Road"", ""Arab Al Tawila""]",en_US-amy-medium,4.56
+cairo020,Is there a bus from Al Moustafa Mosque to Al Nasr Buildings?,"[""Al Moustafa Mosque"", ""Al Nasr Buildings""]",en_US-ryan-medium,3.2
+cairo021,We want to visit West Al Abbasseya this afternoon.,"[""West Al Abbasseya""]",en_GB-alan-medium,3.78
+cairo022,How long does it take from Saint Mark Sunday School to El Einy?,"[""Saint Mark Sunday School"", ""El Einy""]",en_GB-southern_english_female-low,3.23
+cairo023,How long does it take from Oraby Bridge to Zain Al Aabedin Square?,"[""Oraby Bridge"", ""Zain Al Aabedin Square""]",en_US-l2arctic-medium:ABA,4.41
+cairo024,"I'm lost, where is El Bostan?","[""El Bostan""]",en_US-l2arctic-medium:SKA,1.75
+cairo025,How much is a taxi to Al Awqaf City?,"[""Al Awqaf City""]",en_US-l2arctic-medium:YBAA,2.59
+cairo026,We walked from Gohar El Qaid to Mini Maze yesterday.,"[""Gohar El Qaid"", ""Mini Maze""]",en_US-l2arctic-medium:ZHAA,3.2
+cairo027,Should we see Al Mustofa Mosque or Mosque first?,"[""Al Mustofa Mosque"", ""Mosque""]",en_US-lessac-medium,3.0
+cairo028,Is there a metro station near Bab al-Louq?,"[""Bab al-Louq""]",en_US-amy-medium,3.2
+cairo029,Please turn on the meter.,[],en_US-ryan-medium,1.08
+cairo030,"I'm lost, where is Al Kholafaa Al Rashdeen Mosque?","[""Al Kholafaa Al Rashdeen Mosque""]",en_GB-alan-medium,3.27
+cairo031,My hotel is next to Talaat Harb Sq Cairo Egypt.,"[""Talaat Harb Sq Cairo Egypt""]",en_GB-southern_english_female-low,3.25
+cairo032,How long does it take from Beirut Square to Crystal Plaza?,"[""Beirut Square"", ""Crystal Plaza""]",en_US-l2arctic-medium:ABA,4.5
+cairo033,We want to visit Districts of El Tagamoa El Khames this afternoon.,"[""Districts of El Tagamoa El Khames""]",en_US-l2arctic-medium:SKA,3.73
+cairo034,We walked from Zamalek to Al Batala Feryal Abd Al Aziz Bridge yesterday.,"[""Zamalek"", ""Al Batala Feryal Abd Al Aziz Bridge""]",en_US-l2arctic-medium:YBAA,4.96
+cairo035,Is there a metro station near Teraa Bashtil Street?,"[""Teraa Bashtil Street""]",en_US-l2arctic-medium:ZHAA,3.3
+cairo036,Is tipping expected here?,[],en_US-lessac-medium,1.7
+cairo037,Is there a bus from Cairo Copta to Al Maadesa?,"[""Cairo Copta"", ""Al Maadesa""]",en_US-amy-medium,3.55
+cairo038,"Take me to Chillout Park Merryland, then wait for me and go to East Al Khabiri.","[""Chillout Park Merryland"", ""East Al Khabiri""]",en_US-ryan-medium,3.84
+cairo039,Is Egypt Air Buildings far from my hotel?,"[""Egypt Air Buildings""]",en_GB-alan-medium,3.24
+cairo040,We walked from Bab al-Futuh to Dahshur Bent Pyramid yesterday.,"[""Bab al-Futuh"", ""Dahshur Bent Pyramid""]",en_GB-southern_english_female-low,3.63
+cairo041,How do I say thank you in Arabic?,[],en_US-l2arctic-medium:ABA,2.84
+cairo042,What is the weather like this week?,[],en_US-l2arctic-medium:SKA,1.79
+cairo043,We walked from Nubian Monuments from Abu Simbel to Philae to Al Shahid Karim Wagih Seif Street yesterday.,"[""Nubian Monuments from Abu Simbel to Philae"", ""Al Shahid Karim Wagih Seif Street""]",en_US-l2arctic-medium:YBAA,8.37
+cairo044,How long does it take from El Sandabisy to Talaat Harb Square?,"[""El Sandabisy"", ""Talaat Harb Square""]",en_US-l2arctic-medium:ZHAA,3.84
+cairo045,My hotel is next to Hadayeq Al-Zaitoun.,"[""Hadayeq Al-Zaitoun""]",en_US-lessac-medium,2.46
+cairo046,Let's meet in front of Muzeul De Egiptologie at six.,"[""Muzeul De Egiptologie""]",en_US-amy-medium,4.11
+cairo047,My hotel is next to Port Saeed Square.,"[""Port Saeed Square""]",en_US-ryan-medium,2.07
+cairo048,How do I get to Eaqarat House from here?,"[""Eaqarat House""]",en_GB-alan-medium,2.86
+cairo049,Is there a metro station near Cairo Airport?,"[""Cairo Airport""]",en_GB-southern_english_female-low,3.86
+cairo050,What is the best time of day to avoid traffic?,[],en_US-l2arctic-medium:ABA,3.58
+cairo051,How much does a bottle of water cost?,[],en_US-l2arctic-medium:SKA,2.06
+cairo052,What time does Abd Al Moneim Al Sawi Street open tomorrow?,"[""Abd Al Moneim Al Sawi Street""]",en_US-l2arctic-medium:YBAA,3.82
+cairo053,We walked from Tomb of Meresankh III to Minyet El Sirg yesterday.,"[""Tomb of Meresankh III"", ""Minyet El Sirg""]",en_US-l2arctic-medium:ZHAA,4.6
+cairo054,We want to visit Museo this afternoon.,"[""Museo""]",en_US-lessac-medium,2.16
+cairo055,Let's meet in front of Kafr Al Shawam at six.,"[""Kafr Al Shawam""]",en_US-amy-medium,3.89
+cairo056,Is there a metro station near Al Mounib?,"[""Al Mounib""]",en_US-ryan-medium,1.89
+cairo057,Is St. Mina Church el Khaleeg far from my hotel?,"[""St. Mina Church el Khaleeg""]",en_GB-alan-medium,3.83
+cairo058,Should we see Pyramids Desert or Mamluk Sultanate first?,"[""Pyramids Desert"", ""Mamluk Sultanate""]",en_GB-southern_english_female-low,3.2
+cairo059,How much is a taxi to Egyptian Railway Museum?,"[""Egyptian Railway Museum""]",en_US-l2arctic-medium:ABA,3.68
+cairo060,"Take me to Maadi, then wait for me and go to Mosque Of Sultan Al-Nasir.","[""Maadi"", ""Mosque Of Sultan Al-Nasir""]",en_US-l2arctic-medium:SKA,3.89
+cairo061,"Take me to Sultan Al-Ashraf Qaytbay Mosque and Mausoleum, then wait for me and go to Al Daher.","[""Sultan Al-Ashraf Qaytbay Mosque and Mausoleum"", ""Al Daher""]",en_US-l2arctic-medium:YBAA,6.8
+cairo062,We walked from Mesquita Mohamed Ali to Al-Aguza yesterday.,"[""Mesquita Mohamed Ali"", ""Al-Aguza""]",en_US-l2arctic-medium:ZHAA,3.46
+cairo063,How many minutes until we arrive?,[],en_US-lessac-medium,1.96
+cairo064,Is there a bus from Al Teraa Al Hafreya Street to Sultan Al-Ashraf Qaytbay Mosque and Mausoleum?,"[""Al Teraa Al Hafreya Street"", ""Sultan Al-Ashraf Qaytbay Mosque and Mausoleum""]",en_US-amy-medium,6.72
+cairo065,My hotel is next to Ard Al Omda.,"[""Ard Al Omda""]",en_US-ryan-medium,2.08
+cairo066,"Take me to Giza Pyramids, then wait for me and go to Dar Al Salam Street.","[""Giza Pyramids"", ""Dar Al Salam Street""]",en_GB-alan-medium,5.67
+cairo067,Is EL Kolaly far from my hotel?,"[""EL Kolaly""]",en_GB-southern_english_female-low,2.19
+cairo068,Is Dataran Komplex Hayyu Asyir far from my hotel?,"[""Dataran Komplex Hayyu Asyir""]",en_US-l2arctic-medium:ABA,3.22
+cairo069,Can you write the price down for me?,[],en_US-l2arctic-medium:SKA,1.95
+cairo070,Is it safe to drink the tap water?,[],en_US-l2arctic-medium:YBAA,2.04
+cairo071,How much is a taxi to Tansah and Nazlet El Zomor Village?,"[""Tansah and Nazlet El Zomor Village""]",en_US-l2arctic-medium:ZHAA,3.77
+cairo072,Let's meet in front of Qoshtomor Square at six.,"[""Qoshtomor Square""]",en_US-lessac-medium,2.54
+cairo073,Is Al Horreya Square 2 worth visiting with kids?,"[""Al Horreya Square 2""]",en_US-amy-medium,4.02
+cairo074,Where can I buy a SIM card?,[],en_US-ryan-medium,1.85
+cairo075,Please turn on the meter.,[],en_GB-alan-medium,2.04
+cairo076,We walked from Pyramids Gardens to St. Mar Girgis the Great Monastery for the Nuns of Haret Zewaila yesterday.,"[""Pyramids Gardens"", ""St. Mar Girgis the Great Monastery for the Nuns of Haret Zewaila""]",en_GB-southern_english_female-low,6.96
+cairo077,Should we see Al Surugiyya or Porto Cairo Resort first?,"[""Al Surugiyya"", ""Porto Cairo Resort""]",en_US-l2arctic-medium:ABA,4.85
+cairo078,"We lost our tickets, what should we do?",[],en_US-l2arctic-medium:SKA,1.9
+cairo079,Is Mansheyet El Sadr Street worth visiting with kids?,"[""Mansheyet El Sadr Street""]",en_US-l2arctic-medium:YBAA,3.53
+cairo080,Do I need to cover my shoulders inside?,[],en_US-l2arctic-medium:ZHAA,2.39
+cairo081,We want to visit Cairo Tower this afternoon.,"[""Cairo Tower""]",en_US-lessac-medium,2.61
+cairo082,We want to visit Ali Salama Street this afternoon.,"[""Ali Salama Street""]",en_US-amy-medium,3.77
+cairo083,How much is a taxi to Nubian Monuments from Abu Simbel to Philae?,"[""Nubian Monuments from Abu Simbel to Philae""]",en_US-ryan-medium,3.11
+cairo084,How do I get to Naguib Mahfouz Square from here?,"[""Naguib Mahfouz Square""]",en_GB-alan-medium,2.95
+cairo085,How much is a taxi to Rud Al-Farag?,"[""Rud Al-Farag""]",en_GB-southern_english_female-low,2.06
+cairo086,Is Shikhon Street far from my hotel?,"[""Shikhon Street""]",en_US-l2arctic-medium:ABA,2.31
+cairo087,Is there a bus from Khedr El Tuni Street to West Ein Shams?,"[""Khedr El Tuni Street"", ""West Ein Shams""]",en_US-l2arctic-medium:SKA,3.34
+cairo088,"Drop me off at Al-Qata'i, thanks.","[""Al-Qata'i""]",en_US-l2arctic-medium:YBAA,2.89
+cairo089,Should we see Al Fayrouz Street or St. Mary Orthodox Church El Fagalah first?,"[""Al Fayrouz Street"", ""St. Mary Orthodox Church El Fagalah""]",en_US-l2arctic-medium:ZHAA,5.21
+cairo090,"I'm lost, where is Palais Al-Manyal?","[""Palais Al-Manyal""]",en_US-lessac-medium,2.5
+cairo091,Let's meet in front of Al Dayoura at six.,"[""Al Dayoura""]",en_US-amy-medium,3.85
+cairo092,Is there an English speaking guide available?,[],en_US-ryan-medium,1.86
+cairo093,How do I say thank you in Arabic?,[],en_GB-alan-medium,2.21
+cairo094,My hotel is next to Basous.,"[""Basous""]",en_GB-southern_english_female-low,1.68
+cairo095,My hotel is next to Mosque Of Sultan Al-Nasir.,"[""Mosque Of Sultan Al-Nasir""]",en_US-l2arctic-medium:ABA,3.09
+cairo096,"Take me to Al Sabteya Tunnel, then wait for me and go to Al Ahwani Free Methods Church.","[""Al Sabteya Tunnel"", ""Al Ahwani Free Methods Church""]",en_US-l2arctic-medium:SKA,5.02
+cairo097,How long does it take from Giza Zoo to Complex of Qurqumas?,"[""Giza Zoo"", ""Complex of Qurqumas""]",en_US-l2arctic-medium:YBAA,4.71
+cairo098,We want to visit Ahmed Shawky Museum this afternoon.,"[""Ahmed Shawky Museum""]",en_US-l2arctic-medium:ZHAA,3.19
+cairo099,"Drop me off at The Royal Mummies Hall, thanks.","[""The Royal Mummies Hall""]",en_US-lessac-medium,2.67
+cairo100,Where is the nearest pharmacy?,[],en_US-amy-medium,2.07
+cairo101,My hotel is next to Amr ibn Al Aas Masjid.,"[""Amr ibn Al Aas Masjid""]",en_US-ryan-medium,2.74
+cairo102,We walked from Church of Archangel Michael to Tamoa Village yesterday.,"[""Church of Archangel Michael"", ""Tamoa Village""]",en_GB-alan-medium,4.55
+cairo103,What is the best time of day to avoid traffic?,[],en_GB-southern_english_female-low,2.72
+cairo104,Is Masjid Mohamad Ali-Cairo Egypt far from my hotel?,"[""Masjid Mohamad Ali-Cairo Egypt""]",en_US-l2arctic-medium:ABA,4.4
+cairo105,How long does it take from Seventh-Day Adventist Church EGYPT to Egypt Trade?,"[""Seventh-Day Adventist Church EGYPT"", ""Egypt Trade""]",en_US-l2arctic-medium:SKA,4.71
+cairo106,What time does Al Doctor Ali Moustafa Mashrafa Street open tomorrow?,"[""Al Doctor Ali Moustafa Mashrafa Street""]",en_US-l2arctic-medium:YBAA,5.1
+cairo107,We want to visit Magic Galaxy City Stars this afternoon.,"[""Magic Galaxy City Stars""]",en_US-l2arctic-medium:ZHAA,3.85
+cairo108,What time does Saquara - The Step Pyramid open tomorrow?,"[""Saquara - The Step Pyramid""]",en_US-lessac-medium,3.29
+cairo109,"Take me to Abd Al Hamid Al Kateb Street, then wait for me and go to Al Ahram Square.","[""Abd Al Hamid Al Kateb Street"", ""Al Ahram Square""]",en_US-amy-medium,6.37
+cairo110,My hotel is next to Mohamed Radwan Street.,"[""Mohamed Radwan Street""]",en_US-ryan-medium,2.66
+cairo111,How do I get to Heliopolis Obelisk - Obelisk of Senusret I from here?,"[""Heliopolis Obelisk - Obelisk of Senusret I""]",en_GB-alan-medium,3.97
+cairo112,Is Al Nakib Fawzi Al Remah Square worth visiting with kids?,"[""Al Nakib Fawzi Al Remah Square""]",en_GB-southern_english_female-low,3.58
+cairo113,My hotel is next to El Azhar.,"[""El Azhar""]",en_US-l2arctic-medium:ABA,2.73
+cairo114,What time does El-Waily open tomorrow?,"[""El-Waily""]",en_US-l2arctic-medium:SKA,2.04
+cairo115,Is Basatin far from my hotel?,"[""Basatin""]",en_US-l2arctic-medium:YBAA,1.92
+cairo116,What time does Kerdasa open tomorrow?,"[""Kerdasa""]",en_US-l2arctic-medium:ZHAA,2.54
+cairo117,Can we stop for five minutes to take photos?,[],en_US-lessac-medium,2.37
+cairo118,My phone battery is almost dead.,[],en_US-amy-medium,3.12
+cairo119,How much is a taxi to Gereja Gantung?,"[""Gereja Gantung""]",en_US-ryan-medium,1.86
+cairo120,How long does it take from El Ta7ouna to Aquarium Grotto Garden?,"[""El Ta7ouna"", ""Aquarium Grotto Garden""]",en_GB-alan-medium,4.4
+cairo121,Could you recommend a good place for breakfast?,[],en_GB-southern_english_female-low,2.22
+cairo122,How do I get to Pyramids Cairo Egypt from here?,"[""Pyramids Cairo Egypt""]",en_US-l2arctic-medium:ABA,3.36
+cairo123,Let's meet in front of ScoGod at six.,"[""ScoGod""]",en_US-l2arctic-medium:SKA,2.25
+cairo124,"Can you take me to The Minaret of the Madrassa of al-Salih Najm al-Din Ayyub, please?","[""The Minaret of the Madrassa of al-Salih Najm al-Din Ayyub""]",en_US-l2arctic-medium:YBAA,5.94
+cairo125,Is Wisma MUIP worth visiting with kids?,"[""Wisma MUIP""]",en_US-l2arctic-medium:ZHAA,2.38
+cairo126,How much is a taxi to Museum of Islamic Art in Cairo?,"[""Museum of Islamic Art in Cairo""]",en_US-lessac-medium,3.17
+cairo127,Is the museum ticket cheaper for students?,[],en_US-amy-medium,2.95
+cairo128,Should we see Hakuna matata kids planet or Sharkas first?,"[""Hakuna matata kids planet"", ""Sharkas""]",en_US-ryan-medium,3.22
+cairo129,"Take me to Philopateer Church, then wait for me and go to Phase 5.","[""Philopateer Church"", ""Phase 5""]",en_GB-alan-medium,5.12
+cairo130,Can I pay with a credit card?,[],en_GB-southern_english_female-low,2.05
+cairo131,We want to visit Masr El Gedida this afternoon.,"[""Masr El Gedida""]",en_US-l2arctic-medium:ABA,3.22
+cairo132,Should we see Kubri el Kubbeh or Zahret Alsafarat first?,"[""Kubri el Kubbeh"", ""Zahret Alsafarat""]",en_US-l2arctic-medium:SKA,3.4
+cairo133,How much is a taxi to Bortos Main Street?,"[""Bortos Main Street""]",en_US-l2arctic-medium:YBAA,2.43
+cairo134,Let's meet in front of St.Mary Church Al Amiriya at six.,"[""St.Mary Church Al Amiriya""]",en_US-l2arctic-medium:ZHAA,3.65
+cairo135,Do I need to cover my shoulders inside?,[],en_US-lessac-medium,2.28
+cairo136,"Drop me off at Armed Forces Mosque, thanks.","[""Armed Forces Mosque""]",en_US-amy-medium,3.51
+cairo137,"Drop me off at Nubian Monuments from Abu Simbel to Philae, thanks.","[""Nubian Monuments from Abu Simbel to Philae""]",en_US-ryan-medium,3.51
+cairo138,How much is a taxi to Valley Temple of Khafre?,"[""Valley Temple of Khafre""]",en_GB-alan-medium,2.94
+cairo139,How do I get to Sahary from here?,"[""Sahary""]",en_GB-southern_english_female-low,2.32
+cairo140,Let's meet in front of Archangel Michael Coptic Orthodox Church at six.,"[""Archangel Michael Coptic Orthodox Church""]",en_US-l2arctic-medium:ABA,5.76
+cairo141,We walked from Al-Qata'i to Bab Zuweila yesterday.,"[""Al-Qata'i"", ""Bab Zuweila""]",en_US-l2arctic-medium:SKA,2.82
+cairo142,Let's meet in front of Al Togarien City at six.,"[""Al Togarien City""]",en_US-l2arctic-medium:YBAA,3.39
+cairo143,Is there a metro station near ScoGod?,"[""ScoGod""]",en_US-l2arctic-medium:ZHAA,2.64
+cairo144,Can I pay with a credit card?,[],en_US-lessac-medium,1.68
+cairo145,Is it safe to drink the tap water?,[],en_US-amy-medium,2.47
+cairo146,"I'm lost, where is Gayer-Anderson Museum?","[""Gayer-Anderson Museum""]",en_US-ryan-medium,2.24
+cairo147,We walked from Gisr Shoubra to Abd Al Moneim Abd Al Hady Street yesterday.,"[""Gisr Shoubra"", ""Abd Al Moneim Abd Al Hady Street""]",en_GB-alan-medium,5.7
+cairo148,We walked from Aquarium Grotto Garden to Al Moustafa Mosque yesterday.,"[""Aquarium Grotto Garden"", ""Al Moustafa Mosque""]",en_GB-southern_english_female-low,3.62
+cairo149,"Can you take me to Al Atrees, please?","[""Al Atrees""]",en_US-l2arctic-medium:ABA,2.55

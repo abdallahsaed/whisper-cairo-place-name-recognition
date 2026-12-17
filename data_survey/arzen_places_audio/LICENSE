@@ -1,0 +1,25 @@
+License for the data in this folder
+===================================
+
+The audio and transcriptions in this folder are derived from the ArzEn Speech Corpus v1.0,
+which is provided under the Creative Commons Attribution-ShareAlike 4.0 International
+License (CC BY-SA 4.0):
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Changes made to the original corpus:
+  - The recordings were segmented into one FLAC file per utterance, using the corpus's own
+    Kaldi `segments` timestamps. The audio is otherwise unchanged (16 kHz, mono, 16-bit, lossless).
+  - Two added transcript columns are derived from the original transcriptions: `text` (markup
+    removed) and `text_norm` (normalized for scoring). The original transcript is kept
+    unchanged in `text_raw`.
+  - 8 utterances were dropped: those with no speech text after cleaning, or shorter than 0.3 s.
+
+This derived dataset is distributed under the same license, CC BY-SA 4.0.
+
+Original work and required attribution:
+
+    Hamed, Injy, Ngoc Thang Vu, and Slim Abdennadher. "ArzEn: A speech corpus for
+    code-switched Egyptian Arabic-English." In Proceedings of the 12th Language Resources
+    and Evaluation Conference (LREC 2020).
+
+The code in this repository (scripts/, etc.) is not covered by this data license.

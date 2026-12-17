@@ -1,0 +1,150 @@
+{"id": "cairo000", "cond": "TRIE", "hyp": "I'm lost. Where is Al-Malhneb?", "prompt": "", "cands": [], "fallback": false, "decode_s": 2.004, "audio_s": 1.8}
+{"id": "cairo001", "cond": "TRIE", "hyp": "Should we see Zawiyah Al-Hamra or Ibn Tamaya Street first?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.85, "audio_s": 4.35}
+{"id": "cairo002", "cond": "TRIE", "hyp": "How much does a bottle of water cost?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.397, "audio_s": 1.76}
+{"id": "cairo003", "cond": "TRIE", "hyp": "Is Rowd Al Farik Street worth visiting with kids?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.384, "audio_s": 3.63}
+{"id": "cairo004", "cond": "TRIE", "hyp": "What time does child centre of civilisation and creativity open tomorrow?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.397, "audio_s": 4.11}
+{"id": "cairo005", "cond": "TRIE", "hyp": "is the museum ticket cheaper for students.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.256, "audio_s": 3.11}
+{"id": "cairo006", "cond": "TRIE", "hyp": "What time does our CCGN Church open tomorrow?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.19, "audio_s": 2.69}
+{"id": "cairo007", "cond": "TRIE", "hyp": "is there a metro station near ninth area.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.169, "audio_s": 2.93}
+{"id": "cairo008", "cond": "TRIE", "hyp": "where can I buy a signed card?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.166, "audio_s": 2.07}
+{"id": "cairo009", "cond": "TRIE", "hyp": "Is Mok Mood Mokhtar Museum worth visiting with kids?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.71, "audio_s": 3.01}
+{"id": "cairo010", "cond": "TRIE", "hyp": "Is Rosa's new capital worth visiting with kids?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.177, "audio_s": 3.88}
+{"id": "cairo011", "cond": "TRIE", "hyp": "Could you recommend a good place for breakfast?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.169, "audio_s": 1.97}
+{"id": "cairo012", "cond": "TRIE", "hyp": "We walked from Police Academy to Ika at House yesterday.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.256, "audio_s": 3.84}
+{"id": "cairo013", "cond": "TRIE", "hyp": "How much is a taxi to Archangel Michael Coptic Orthodox Church?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.358, "audio_s": 3.46}
+{"id": "cairo014", "cond": "TRIE", "hyp": "I'd like to book a table for four.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.279, "audio_s": 2.37}
+{"id": "cairo015", "cond": "TRIE", "hyp": "It's just a better and worse visiting with kids.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.285, "audio_s": 2.36}
+{"id": "cairo016", "cond": "TRIE", "hyp": "We walked from Chillout Park, Maryland to Zoe, Nubbet Village yesterday.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.579, "audio_s": 4.62}
+{"id": "cairo017", "cond": "TRIE", "hyp": "How do I get to lemon spaces from here?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.265, "audio_s": 2.18}
+{"id": "cairo018", "cond": "TRIE", "hyp": "How long does it take from church to Al-Buwoth Bridge?", "prompt": "", "cands": [], "fallback": false, "decode_s": 6.188, "audio_s": 2.73}
+{"id": "cairo019", "cond": "TRIE", "hyp": "Should we see Sakara Al-Siyahi Road or Arab Al-Tawilah first?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.407, "audio_s": 4.56}
+{"id": "cairo020", "cond": "TRIE", "hyp": "Is there a bus from Al-Mos Stafa Masj to Al-Nasser buildings?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.407, "audio_s": 3.2}
+{"id": "cairo021", "cond": "TRIE", "hyp": "We want to visit West Al-Abbasai this afternoon.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.402, "audio_s": 3.78}
+{"id": "cairo022", "cond": "TRIE", "hyp": "How long does it take from St Mark's Sunday School to El-Ineath?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.505, "audio_s": 3.23}
+{"id": "cairo023", "cond": "TRIE", "hyp": "How long does it take from Orbe bridge to Zain Al-Aubidin Square?", "prompt": "", "cands": [], "fallback": false, "decode_s": 2.108, "audio_s": 4.41}
+{"id": "cairo024", "cond": "TRIE", "hyp": "I am lost where is El Bostan?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.566, "audio_s": 1.75}
+{"id": "cairo025", "cond": "TRIE", "hyp": "How much is a taxi to Al Ocaf City?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.454, "audio_s": 2.59}
+{"id": "cairo026", "cond": "TRIE", "hyp": "We walked from Kohar LK to Minimase yesterday.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.348, "audio_s": 3.2}
+{"id": "cairo027", "cond": "TRIE", "hyp": "Should we see Al-Mustafa Mosque or Mosque-First?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.414, "audio_s": 3.0}
+{"id": "cairo028", "cond": "TRIE", "hyp": "Is there a metro station near Bab Al-Aq?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.285, "audio_s": 3.2}
+{"id": "cairo029", "cond": "TRIE", "hyp": "Please turn on the meter.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.308, "audio_s": 1.08}
+{"id": "cairo030", "cond": "TRIE", "hyp": "I'm lost where is Al-Qalafah Al-Rashdin Mosque?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.957, "audio_s": 3.27}
+{"id": "cairo031", "cond": "TRIE", "hyp": "My hotel is next to Talat Harbesquire, Egypt.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.372, "audio_s": 3.25}
+{"id": "cairo032", "cond": "TRIE", "hyp": "How long does it take from Beirut Square to Crystal Plaza?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.389, "audio_s": 4.5}
+{"id": "cairo033", "cond": "TRIE", "hyp": "We want to visit districts of El Tagamoa El-Koms this afternoon.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.403, "audio_s": 3.73}
+{"id": "cairo034", "cond": "TRIE", "hyp": "We walked from Zanulet to Al Batalofuyal at Al as its predecessor day.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.443, "audio_s": 4.96}
+{"id": "cairo035", "cond": "TRIE", "hyp": "Is there a metro station near Terabastille Street?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.249, "audio_s": 3.3}
+{"id": "cairo036", "cond": "TRIE", "hyp": "Is tipping expected here?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.087, "audio_s": 1.7}
+{"id": "cairo037", "cond": "TRIE", "hyp": "Is there a bus from Cairo Copta to Al-Madasa?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.404, "audio_s": 3.55}
+{"id": "cairo038", "cond": "TRIE", "hyp": "Take me to Chillout Park, Maryland, then wait for me and go to East Al-Qa'biri.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.555, "audio_s": 3.84}
+{"id": "cairo039", "cond": "TRIE", "hyp": "Is Egypt Air Buildings Far From My Hotel?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.256, "audio_s": 3.24}
+{"id": "cairo040", "cond": "TRIE", "hyp": "We walk from Bab Al Fita to Darsha Bent Pyramid yesterday.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.38, "audio_s": 3.63}
+{"id": "cairo041", "cond": "TRIE", "hyp": "How do I say thank you in Arabic?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.183, "audio_s": 2.84}
+{"id": "cairo042", "cond": "TRIE", "hyp": "What is the weather like this week?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.147, "audio_s": 1.79}
+{"id": "cairo043", "cond": "TRIE", "hyp": "We walked from Nubian Monuments from Abu Simbel to Philae to Al-Sherid Karim Wadi, safe street yesterday.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.897, "audio_s": 8.37}
+{"id": "cairo044", "cond": "TRIE", "hyp": "How long does it take from Al-Sendabi-Z to Tel Aviv-Hart Square?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.554, "audio_s": 3.84}
+{"id": "cairo045", "cond": "TRIE", "hyp": "My hotel is next to Hadaek Al Zaitoun.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.261, "audio_s": 2.46}
+{"id": "cairo046", "cond": "TRIE", "hyp": "Let's meet in front of Museo de Egyptology at 6.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.313, "audio_s": 4.11}
+{"id": "cairo047", "cond": "TRIE", "hyp": "My hotel is next to Port Seed Square.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.196, "audio_s": 2.07}
+{"id": "cairo048", "cond": "TRIE", "hyp": "How do I get to Icarat House from here?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.404, "audio_s": 2.86}
+{"id": "cairo049", "cond": "TRIE", "hyp": "Is there a metro station near Kairu Airport?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.526, "audio_s": 3.86}
+{"id": "cairo050", "cond": "TRIE", "hyp": "What is the best time of day to avoid traffic?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.482, "audio_s": 3.58}
+{"id": "cairo051", "cond": "TRIE", "hyp": "How much does a bottle of water cost?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.282, "audio_s": 2.06}
+{"id": "cairo052", "cond": "TRIE", "hyp": "What time does Al-Mu'nin Al-Sawi Street open tomorrow?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.539, "audio_s": 3.82}
+{"id": "cairo053", "cond": "TRIE", "hyp": "We walked from Tum of Mary's Anq from M3 to Minut El-Surg yesterday.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.846, "audio_s": 4.6}
+{"id": "cairo054", "cond": "TRIE", "hyp": "We want to visit Museo this afternoon.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.45, "audio_s": 2.16}
+{"id": "cairo055", "cond": "TRIE", "hyp": "Let's meet in front of Kaffir Al-Sharim at 6.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.396, "audio_s": 3.89}
+{"id": "cairo056", "cond": "TRIE", "hyp": "Is there a metro station near Elmownan?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.414, "audio_s": 1.89}
+{"id": "cairo057", "cond": "TRIE", "hyp": "Isn't Mina Church Al Khalig far from my hotel?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.502, "audio_s": 3.83}
+{"id": "cairo058", "cond": "TRIE", "hyp": "should we see pyramids, desert or manlux alternate first?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.822, "audio_s": 3.2}
+{"id": "cairo059", "cond": "TRIE", "hyp": "How much is the taxi to Egyptian Railway Museum?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.553, "audio_s": 3.68}
+{"id": "cairo060", "cond": "TRIE", "hyp": "Take me to Modi, then wait for me and go to Moscow, Southern and Nasser.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.749, "audio_s": 3.89}
+{"id": "cairo061", "cond": "TRIE", "hyp": "Take me to Sultan Al-Ashraf Qayt Bimousk and Mosuliyyam. Then wait for me and go to Aldaher.", "prompt": "", "cands": [], "fallback": false, "decode_s": 2.177, "audio_s": 6.8}
+{"id": "cairo062", "cond": "TRIE", "hyp": "We walked from Mosque of Muhammad Ali to Al-Aguza yesterday.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.689, "audio_s": 3.46}
+{"id": "cairo063", "cond": "TRIE", "hyp": "How many minutes until we arrive?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.425, "audio_s": 1.96}
+{"id": "cairo064", "cond": "TRIE", "hyp": "Is there a bus from Al-Tara al-Hafra Street to Sultan Al-Ashraf Qaytbay Mosque and Mausoleum?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.986, "audio_s": 6.72}
+{"id": "cairo065", "cond": "TRIE", "hyp": "My hotel is next to Art Al-Aunda.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.154, "audio_s": 2.08}
+{"id": "cairo066", "cond": "TRIE", "hyp": "Take me to Giza Pyramids, then wait for me and go to Dar Al-Salam Street.", "prompt": "", "cands": [], "fallback": false, "decode_s": 2.412, "audio_s": 5.67}
+{"id": "cairo067", "cond": "TRIE", "hyp": "Is Al-Qolili Fah from my hotel?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.297, "audio_s": 2.19}
+{"id": "cairo068", "cond": "TRIE", "hyp": "is determined complex, hey you as far from my hotel.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.223, "audio_s": 3.22}
+{"id": "cairo069", "cond": "TRIE", "hyp": "Can you write a price down for me?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.184, "audio_s": 1.95}
+{"id": "cairo070", "cond": "TRIE", "hyp": "Is it safe to drink the tap water?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.17, "audio_s": 2.04}
+{"id": "cairo071", "cond": "TRIE", "hyp": "How much is a taxi to Tansah and Nazlet El-Summer Village?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.38, "audio_s": 3.77}
+{"id": "cairo072", "cond": "TRIE", "hyp": "Let's meet in front of Costomer Square at 6.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.299, "audio_s": 2.54}
+{"id": "cairo073", "cond": "TRIE", "hyp": "Is Al-Hara Square too worth visiting with kids?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.201, "audio_s": 4.02}
+{"id": "cairo074", "cond": "TRIE", "hyp": "Where can I buy a SIM card?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.169, "audio_s": 1.85}
+{"id": "cairo075", "cond": "TRIE", "hyp": "Please turn on the meter.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.076, "audio_s": 2.04}
+{"id": "cairo076", "cond": "TRIE", "hyp": "We walked from Pyramid's garden's descent. Margeir is the great monastery for the nuns of Haraj to Aila yesterday.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.736, "audio_s": 6.96}
+{"id": "cairo077", "cond": "TRIE", "hyp": "should we see Al-Serjia or Porto Cairo Resort first.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.392, "audio_s": 4.85}
+{"id": "cairo078", "cond": "TRIE", "hyp": "We lost our tickets, what should we do?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.234, "audio_s": 1.9}
+{"id": "cairo079", "cond": "TRIE", "hyp": "is mentioned elsewhere the street worth visiting with kids.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.252, "audio_s": 3.53}
+{"id": "cairo080", "cond": "TRIE", "hyp": "Do I need to cover my shoulders inside?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.228, "audio_s": 2.39}
+{"id": "cairo081", "cond": "TRIE", "hyp": "We want to visit Cairo Tower this afternoon.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.187, "audio_s": 2.61}
+{"id": "cairo082", "cond": "TRIE", "hyp": "We want to visit Al-Islamah Street this afternoon.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.315, "audio_s": 3.77}
+{"id": "cairo083", "cond": "TRIE", "hyp": "How much is a taxi to Nubian Monuments from Abu Simbel to Phila?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.488, "audio_s": 3.11}
+{"id": "cairo084", "cond": "TRIE", "hyp": "How do I get to Naguib Mahfou square from here?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.316, "audio_s": 2.95}
+{"id": "cairo085", "cond": "TRIE", "hyp": "How much is a taxi to Rud Al Farah?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.294, "audio_s": 2.06}
+{"id": "cairo086", "cond": "TRIE", "hyp": "Is she concentrate far from my hotel?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.238, "audio_s": 2.31}
+{"id": "cairo087", "cond": "TRIE", "hyp": "is the bus from Kedah El Tuni Street to West Ein Shams.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.605, "audio_s": 3.34}
+{"id": "cairo088", "cond": "TRIE", "hyp": "drop me off at Al-Qaeda. Thanks.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.509, "audio_s": 2.89}
+{"id": "cairo089", "cond": "TRIE", "hyp": "Should we see Alfair Street or St. Mary Orthodox Church of Fagola First?", "prompt": "", "cands": [], "fallback": false, "decode_s": 2.135, "audio_s": 5.21}
+{"id": "cairo090", "cond": "TRIE", "hyp": "I'm lost. Where is Pallae El-Maneil?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.618, "audio_s": 2.5}
+{"id": "cairo091", "cond": "TRIE", "hyp": "Let's meet in front of Al-Daira at 6.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.238, "audio_s": 3.85}
+{"id": "cairo092", "cond": "TRIE", "hyp": "Is there an English speaking guide available?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.226, "audio_s": 1.86}
+{"id": "cairo093", "cond": "TRIE", "hyp": "How do I say thank you in Arabic?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.157, "audio_s": 2.21}
+{"id": "cairo094", "cond": "TRIE", "hyp": "My hotel is next to Bassis.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.139, "audio_s": 1.68}
+{"id": "cairo095", "cond": "TRIE", "hyp": "My hotel is next to Mosque of Sultan Al-Azhar.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.335, "audio_s": 3.09}
+{"id": "cairo096", "cond": "TRIE", "hyp": "Take me to al-Za'aqat-Tanu, then wait for me and go to al-A'uonifri Method Church.", "prompt": "", "cands": [], "fallback": false, "decode_s": 2.051, "audio_s": 5.02}
+{"id": "cairo097", "cond": "TRIE", "hyp": "How long does it take from Giza Zoo to complex of coconuts?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.298, "audio_s": 4.71}
+{"id": "cairo098", "cond": "TRIE", "hyp": "We want to visit Ahmed Shawky Museum this afternoon.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.259, "audio_s": 3.19}
+{"id": "cairo099", "cond": "TRIE", "hyp": "Drop me off at the Royal Mummer's Hall, thanks.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.349, "audio_s": 2.67}
+{"id": "cairo100", "cond": "TRIE", "hyp": "Where is the nearest pharmacy?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.23, "audio_s": 2.07}
+{"id": "cairo101", "cond": "TRIE", "hyp": "My hotel is next to Amber Ibn Al-Azmashjid.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.402, "audio_s": 2.74}
+{"id": "cairo102", "cond": "TRIE", "hyp": "We walked from Church of Archangel Michael to Tamoa Village yesterday.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.257, "audio_s": 4.55}
+{"id": "cairo103", "cond": "TRIE", "hyp": "What is the best time of day to avoid traffic?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.234, "audio_s": 2.72}
+{"id": "cairo104", "cond": "TRIE", "hyp": "is Masjid Mohamed Al-Qarou Egypt, far from my hotel.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.556, "audio_s": 4.4}
+{"id": "cairo105", "cond": "TRIE", "hyp": "How long does it take from Seventh Day Adventist Church Egypt to Egypt Trade?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.348, "audio_s": 4.71}
+{"id": "cairo106", "cond": "TRIE", "hyp": "What time does El-Doktor Ali must suffer from a shroff of a street open tomorrow?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.495, "audio_s": 5.1}
+{"id": "cairo107", "cond": "TRIE", "hyp": "We want to visit Magic Galaxy City Stars this afternoon.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.521, "audio_s": 3.85}
+{"id": "cairo108", "cond": "TRIE", "hyp": "What time does Sackwore or the Step Pyramid open tomorrow?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.296, "audio_s": 3.29}
+{"id": "cairo109", "cond": "TRIE", "hyp": "Take me to Abt al-Hameed al-Kedab Street, then wait for me and go to Al-Arm Square.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.786, "audio_s": 6.37}
+{"id": "cairo110", "cond": "TRIE", "hyp": "My hotel is next to Mohammed Radwin Street.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.267, "audio_s": 2.66}
+{"id": "cairo111", "cond": "TRIE", "hyp": "How do I get teleopolis obelisk obelisk of Senus Ritai from here?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.585, "audio_s": 3.97}
+{"id": "cairo112", "cond": "TRIE", "hyp": "Is Al-Nakhid Fawzi Al-Ramaar Square worth visiting with kids?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.542, "audio_s": 3.58}
+{"id": "cairo113", "cond": "TRIE", "hyp": "My hotel is next to Il Ajar.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.175, "audio_s": 2.73}
+{"id": "cairo114", "cond": "TRIE", "hyp": "What time does a wheelie open tomorrow?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.194, "audio_s": 2.04}
+{"id": "cairo115", "cond": "TRIE", "hyp": "is besetting far from my hotel.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.183, "audio_s": 1.92}
+{"id": "cairo116", "cond": "TRIE", "hyp": "What time does Kerr Dosa open tomorrow?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.286, "audio_s": 2.54}
+{"id": "cairo117", "cond": "TRIE", "hyp": "Can we stop for five minutes to take photos?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.26, "audio_s": 2.37}
+{"id": "cairo118", "cond": "TRIE", "hyp": "My phone battery is almost dead.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.245, "audio_s": 3.12}
+{"id": "cairo119", "cond": "TRIE", "hyp": "How much is a taxi to Gere Gigantone?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.311, "audio_s": 1.86}
+{"id": "cairo120", "cond": "TRIE", "hyp": "How long does it take from El Tahr 7-Amer to Aquarium Grotto Garden?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.595, "audio_s": 4.4}
+{"id": "cairo121", "cond": "TRIE", "hyp": "Could you recommend a good place for breakfast?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.265, "audio_s": 2.22}
+{"id": "cairo122", "cond": "TRIE", "hyp": "How do I get to Pyramid's Cairo Egypt from here?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.496, "audio_s": 3.36}
+{"id": "cairo123", "cond": "TRIE", "hyp": "Let's meet in front of Skogod at 6.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.423, "audio_s": 2.25}
+{"id": "cairo124", "cond": "TRIE", "hyp": "Can you take me to the Minaret of the Madrasa of Alsalinajam, Al-Dinayah, please?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.704, "audio_s": 5.94}
+{"id": "cairo125", "cond": "TRIE", "hyp": "is with Namibia Port visiting with kids.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.918, "audio_s": 2.38}
+{"id": "cairo126", "cond": "TRIE", "hyp": "How much is a taxi to Museum of Islamic Art in Cairo?", "prompt": "", "cands": [], "fallback": false, "decode_s": 2.055, "audio_s": 3.17}
+{"id": "cairo127", "cond": "TRIE", "hyp": "Is the museum ticket cheaper for students?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.406, "audio_s": 2.95}
+{"id": "cairo128", "cond": "TRIE", "hyp": "Should we see Hakuna Matata Kid's Planet or Sharkas first?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.524, "audio_s": 3.22}
+{"id": "cairo129", "cond": "TRIE", "hyp": "Take me to Philippa Tear Church, then wait for me and go to Phase 5.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.555, "audio_s": 5.12}
+{"id": "cairo130", "cond": "TRIE", "hyp": "Can I pay with the credit cards?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.265, "audio_s": 2.05}
+{"id": "cairo131", "cond": "TRIE", "hyp": "We want to visit Master L Jadidat this afternoon.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.416, "audio_s": 3.22}
+{"id": "cairo132", "cond": "TRIE", "hyp": "Should we see Gabrielle, Calais or Zahit al-Zafirat first?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.47, "audio_s": 3.4}
+{"id": "cairo133", "cond": "TRIE", "hyp": "how much his attacks hit the bolt of his main street.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.561, "audio_s": 2.43}
+{"id": "cairo134", "cond": "TRIE", "hyp": "Let's meet in front of Santa Mary Church, El Mereo at 6.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.788, "audio_s": 3.65}
+{"id": "cairo135", "cond": "TRIE", "hyp": "Do I need to cover my shoulders inside?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.507, "audio_s": 2.28}
+{"id": "cairo136", "cond": "TRIE", "hyp": "Drop me off at Armed Forces Mosque. Thanks.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.957, "audio_s": 3.51}
+{"id": "cairo137", "cond": "TRIE", "hyp": "Drop me off at Nubian Monuments from Abu Simbel to Phila. Thanks!", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.572, "audio_s": 3.51}
+{"id": "cairo138", "cond": "TRIE", "hyp": "How much is a taxi to Valley Temple of Khaafa?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.274, "audio_s": 2.94}
+{"id": "cairo139", "cond": "TRIE", "hyp": "How do I get to Sari from here?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.209, "audio_s": 2.32}
+{"id": "cairo140", "cond": "TRIE", "hyp": "Let's meet in front of Archangel Michael Coptic Orthodox Church Essex.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.36, "audio_s": 5.76}
+{"id": "cairo141", "cond": "TRIE", "hyp": "We walked from Al-Qa'tay to Badr Zoolay yesterday.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.527, "audio_s": 2.82}
+{"id": "cairo142", "cond": "TRIE", "hyp": "Let's meet in front of Al-Tubarian, city at 6.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.427, "audio_s": 3.39}
+{"id": "cairo143", "cond": "TRIE", "hyp": "Is there a metro station near Skogot?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.38, "audio_s": 2.64}
+{"id": "cairo144", "cond": "TRIE", "hyp": "Can I pay with a credit card?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.575, "audio_s": 1.68}
+{"id": "cairo145", "cond": "TRIE", "hyp": "Is it safe to drink the tap water?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.593, "audio_s": 2.47}
+{"id": "cairo146", "cond": "TRIE", "hyp": "I'm lost. Where is Garand or some museum?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.275, "audio_s": 2.24}
+{"id": "cairo147", "cond": "TRIE", "hyp": "We walked from Jisza Shabra to Abdelmonim, Abdelhadi Street yesterday.", "prompt": "", "cands": [], "fallback": false, "decode_s": 2.01, "audio_s": 5.7}
+{"id": "cairo148", "cond": "TRIE", "hyp": "We walked from Aquarium Grotto Garden to Al Mazda for Mosque yesterday.", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.469, "audio_s": 3.62}
+{"id": "cairo149", "cond": "TRIE", "hyp": "Can you take me to Atris, please?", "prompt": "", "cands": [], "fallback": false, "decode_s": 1.238, "audio_s": 2.55}

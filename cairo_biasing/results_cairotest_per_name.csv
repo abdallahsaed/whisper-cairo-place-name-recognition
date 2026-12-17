@@ -1,0 +1,1761 @@
+id,name,hit,fuzzy,cond
+cairo000,El Khawas,False,False,B0
+cairo001,Al Doctor Handusah Street,False,True,B0
+cairo001,Al Tayaran Street,False,False,B0
+cairo002,Al Wahat Road,True,True,B0
+cairo002,St. Mary Church Faggala,False,False,B0
+cairo003,El Sheikh Mubarak,False,False,B0
+cairo004,Archangel Michael Church Toson,False,True,B0
+cairo004,GEM Experience,True,True,B0
+cairo005,Petrified Forest Reserve,True,True,B0
+cairo006,Al Khalifa Al Qaher Street,False,False,B0
+cairo007,Al Wehda Square,False,False,B0
+cairo007,Al Cornish Street,True,True,B0
+cairo008,Ten Area,False,False,B0
+cairo009,Meet Okba,False,True,B0
+cairo010,The Most Holy Theotokos Heliopolis,True,True,B0
+cairo011,Al Qawmeya Al Arabiya Street,False,False,B0
+cairo011,Cairo International Airport Museum,True,True,B0
+cairo012,Maarouf,False,True,B0
+cairo016,Tahya Misr bridge,False,False,B0
+cairo016,Celia - The New Capital by Talaat Mostafa Group,False,False,B0
+cairo018,Hadaiq el Qubbah,False,False,B0
+cairo019,Cinema Area,True,True,B0
+cairo020,Soliman Basha Mosque,False,False,B0
+cairo020,Bin Al Ganayen,False,False,B0
+cairo021,Al Helmia Al Gadid Bridge,True,True,B0
+cairo021,Manyal,False,False,B0
+cairo022,Kornish Al Ahram Street,False,False,B0
+cairo025,Al Helmia Al Gadid Bridge,False,False,B0
+cairo027,Awlad Alam,False,False,B0
+cairo027,Darb El Husr,False,False,B0
+cairo028,El Fagala,False,False,B0
+cairo029,Dondon Park,True,True,B0
+cairo030,Mahrousa Mosque,False,False,B0
+cairo030,Madrasa and Mausoleum of al-Salih Najm al-Din Ayyub,False,False,B0
+cairo032,Mosque Taghri Bardi,False,False,B0
+cairo037,Al-Ghannamiyya,False,False,B0
+cairo038,St. Catherine Syrian Catholic Church,False,True,B0
+cairo038,Al Qattamya Road,False,False,B0
+cairo039,Ismail Abaza Street,True,True,B0
+cairo040,El Sheikh Mubarak,False,False,B0
+cairo041,El Amin Planet,False,False,B0
+cairo044,St. Catherine Syrian Catholic Church,False,False,B0
+cairo044,Al-Hussein Mosque,False,False,B0
+cairo045,El Shams Club Mosque,False,True,B0
+cairo046,Mosque Alwalidayn,False,False,B0
+cairo046,El Helmeya,False,False,B0
+cairo047,Ali Pasha Ibrahim Street,True,True,B0
+cairo048,Al Tabbakh Mosque,False,True,B0
+cairo049,Hesham Labib,False,False,B0
+cairo049,Hassn Al Anwar Al Qebly Street,False,False,B0
+cairo050,El Hanafy,False,False,B0
+cairo053,Boulak,False,False,B0
+cairo054,Masjid Al -Azhar .Cairo .Egypt,False,False,B0
+cairo055,Abbas Bridge,True,True,B0
+cairo056,Marina City Compound,True,True,B0
+cairo058,IL CAMPO,False,False,B0
+cairo059,El Obour Buildings,False,True,B0
+cairo060,El Toob El Ramly,False,False,B0
+cairo062,Al Abbasseya Al Qibliyya B,False,False,B0
+cairo063,Al Masanei Street,False,False,B0
+cairo063,Tomb of Nefertaubtah,False,True,B0
+cairo064,Mazhar Botanic Garden,False,True,B0
+cairo065,Golden Gates,False,False,B0
+cairo066,Al Zaweya Bridge,False,False,B0
+cairo067,Masjed Al Rahman,False,False,B0
+cairo068,Tahrir,False,False,B0
+cairo069,Hassan Ibn Thabet Street,False,True,B0
+cairo070,Al-Ismailia Square,False,False,B0
+cairo070,Monsha'et Al Bakary City,False,False,B0
+cairo072,Intelligence Buildings Qubba 2,False,True,B0
+cairo072,Al Kofour and Saei Al Bahr,False,False,B0
+cairo073,El Obour Buildings,False,False,B0
+cairo074,Abd El Razak El Sanhouri Bridge,False,False,B0
+cairo074,Cairo International Airport Museum,False,True,B0
+cairo075,Nine East,False,False,B0
+cairo075,Wisma Sultan Muhammad V,False,True,B0
+cairo076,El Amin Planet,False,False,B0
+cairo077,Wadi Degla Kida Area,False,False,B0
+cairo077,Golden Gates,True,True,B0
+cairo078,Wadi Degla Compound,False,False,B0
+cairo078,Mosque of Amir al-Maridani,False,False,B0
+cairo079,Egito Otomano,False,False,B0
+cairo081,Qasr Al-Nile,False,False,B0
+cairo083,St. Catherine Syrian Catholic Church,False,False,B0
+cairo083,Wiggly Jungle,True,True,B0
+cairo086,Al-Ahram,False,False,B0
+cairo086,Al Thawra Tunnel,False,False,B0
+cairo087,Sky City,True,True,B0
+cairo087,Queen Safiyya Mosque,False,False,B0
+cairo088,Al-Manawat,False,False,B0
+cairo089,Badr Towers,False,False,B0
+cairo090,Police Mosque,True,True,B0
+cairo090,Al Azbakiyya,False,False,B0
+cairo091,Al Basatine,False,False,B0
+cairo092,Airport Street,True,True,B0
+cairo093,The Glass Walk,True,True,B0
+cairo093,Al Azbakiyya,False,False,B0
+cairo094,Bolak Al Dakrour,False,False,B0
+cairo095,Keops Piramidi,False,False,B0
+cairo097,Port Said Square,False,False,B0
+cairo098,Madrasa and Mausoleum of al-Salih Najm al-Din Ayyub,False,False,B0
+cairo100,Al Anwar and Eshash Al Baroud,False,False,B0
+cairo101,Al Mo'asasa Square,False,False,B0
+cairo101,Mosque of Sultan Al-Ashraf Barsbay,False,True,B0
+cairo102,Al Gamea Sq.,False,False,B0
+cairo102,Samir Wahba Mosque,False,False,B0
+cairo103,Hafsa Mosque,False,False,B0
+cairo103,Al Firdous Buildings,False,True,B0
+cairo104,Hafsa Mosque,False,False,B0
+cairo105,Mohamed Mahmoud Khalil Museum,False,False,B0
+cairo105,Church of the Archangels,False,False,B0
+cairo106,Saint Mary Church,True,True,B0
+cairo108,Al Shahid Gaber Salah Gaber Street,True,True,B0
+cairo109,Quartz Group,True,True,B0
+cairo110,Naguib Mahfouz Axis,False,True,B0
+cairo111,The Cave Church,True,True,B0
+cairo112,Extension Ramsis Street,False,False,B0
+cairo112,Al-Azhar Park,False,False,B0
+cairo113,Al Tayaran Tunnel,False,False,B0
+cairo114,Almaza,False,False,B0
+cairo115,Archangels Greek Orthodox Church,True,True,B0
+cairo116,Mahmasha,False,False,B0
+cairo116,Al Safarat District,False,True,B0
+cairo117,Church of The Martyrs St Abo Sefein and St Demiana,False,False,B0
+cairo118,Masraf Church Street,False,True,B0
+cairo119,Al Tabbakh Mosque,False,True,B0
+cairo119,Zamalik,False,True,B0
+cairo120,Barbarossa Castle,True,True,B0
+cairo120,Sidi Madin,False,False,B0
+cairo121,Teraa Al Nahas Street,False,False,B0
+cairo122,Mosque of Sultan al-Muayyad Shaykh,False,False,B0
+cairo123,Al Ahram Tunnel,False,False,B0
+cairo123,Mostorod Al Qadim Road,False,False,B0
+cairo124,Presidential Artillery Buildings,True,True,B0
+cairo124,Wasef Ghali Basha Street,False,False,B0
+cairo125,Al Daght Al Eali Street,False,False,B0
+cairo126,Archangels Greek Orthodox Church,False,True,B0
+cairo127,Hadaek Al Qobba Street,False,False,B0
+cairo128,Al Halabi Square,True,True,B0
+cairo129,Keops Piramidi,False,False,B0
+cairo130,Om Khenan Village,False,False,B0
+cairo132,Al Khalig Al Masry Street,False,False,B0
+cairo132,Al Teraa Eastern Street,False,False,B0
+cairo133,Archangel Michael Church Toson,False,False,B0
+cairo134,Al Abageyya,False,False,B0
+cairo134,Intelligence Buildings Qubba 2,False,False,B0
+cairo136,Mahrousa Mosque,False,False,B0
+cairo137,Al Batal Street,False,True,B0
+cairo138,Al Naam Al Qadim Square,False,False,B0
+cairo138,Nomad Gallery - Zamalek Main Branch,False,True,B0
+cairo140,Barbarossa Castle,False,False,B0
+cairo141,Cementerio Copto Santa Maria,False,True,B0
+cairo142,St. Mark Maadi Villa,False,False,B0
+cairo143,Saint Mercurius Church in Coptic Cairo,True,True,B0
+cairo144,El Sadat House,False,False,B0
+cairo145,Al Sheikh Mohamed Metwali Al Shaarawy Street,False,False,B0
+cairo146,Ciudadela de El Cairo,False,False,B0
+cairo147,Masr Al-Qadima,False,True,B0
+cairo149,Al Daght Al Aali Street,False,False,B0
+cairo149,Tosoun,False,False,B0
+cairo000,El Khawas,False,False,B0S
+cairo001,Al Doctor Handusah Street,False,True,B0S
+cairo001,Al Tayaran Street,False,False,B0S
+cairo002,Al Wahat Road,True,True,B0S
+cairo002,St. Mary Church Faggala,False,False,B0S
+cairo003,El Sheikh Mubarak,False,False,B0S
+cairo004,Archangel Michael Church Toson,False,True,B0S
+cairo004,GEM Experience,True,True,B0S
+cairo005,Petrified Forest Reserve,True,True,B0S
+cairo006,Al Khalifa Al Qaher Street,False,False,B0S
+cairo007,Al Wehda Square,False,False,B0S
+cairo007,Al Cornish Street,True,True,B0S
+cairo008,Ten Area,False,False,B0S
+cairo009,Meet Okba,False,True,B0S
+cairo010,The Most Holy Theotokos Heliopolis,True,True,B0S
+cairo011,Al Qawmeya Al Arabiya Street,False,False,B0S
+cairo011,Cairo International Airport Museum,True,True,B0S
+cairo012,Maarouf,False,True,B0S
+cairo016,Tahya Misr bridge,False,False,B0S
+cairo016,Celia - The New Capital by Talaat Mostafa Group,False,False,B0S
+cairo018,Hadaiq el Qubbah,False,False,B0S
+cairo019,Cinema Area,True,True,B0S
+cairo020,Soliman Basha Mosque,False,False,B0S
+cairo020,Bin Al Ganayen,False,False,B0S
+cairo021,Al Helmia Al Gadid Bridge,True,True,B0S
+cairo021,Manyal,False,False,B0S
+cairo022,Kornish Al Ahram Street,False,False,B0S
+cairo025,Al Helmia Al Gadid Bridge,False,False,B0S
+cairo027,Awlad Alam,False,False,B0S
+cairo027,Darb El Husr,False,False,B0S
+cairo028,El Fagala,False,False,B0S
+cairo029,Dondon Park,True,True,B0S
+cairo030,Mahrousa Mosque,False,False,B0S
+cairo030,Madrasa and Mausoleum of al-Salih Najm al-Din Ayyub,False,False,B0S
+cairo032,Mosque Taghri Bardi,False,False,B0S
+cairo037,Al-Ghannamiyya,False,False,B0S
+cairo038,St. Catherine Syrian Catholic Church,False,True,B0S
+cairo038,Al Qattamya Road,False,False,B0S
+cairo039,Ismail Abaza Street,True,True,B0S
+cairo040,El Sheikh Mubarak,False,False,B0S
+cairo041,El Amin Planet,False,False,B0S
+cairo044,St. Catherine Syrian Catholic Church,False,False,B0S
+cairo044,Al-Hussein Mosque,False,False,B0S
+cairo045,El Shams Club Mosque,False,True,B0S
+cairo046,Mosque Alwalidayn,False,False,B0S
+cairo046,El Helmeya,False,False,B0S
+cairo047,Ali Pasha Ibrahim Street,True,True,B0S
+cairo048,Al Tabbakh Mosque,False,True,B0S
+cairo049,Hesham Labib,False,False,B0S
+cairo049,Hassn Al Anwar Al Qebly Street,False,False,B0S
+cairo050,El Hanafy,False,False,B0S
+cairo053,Boulak,False,False,B0S
+cairo054,Masjid Al -Azhar .Cairo .Egypt,False,False,B0S
+cairo055,Abbas Bridge,True,True,B0S
+cairo056,Marina City Compound,True,True,B0S
+cairo058,IL CAMPO,False,False,B0S
+cairo059,El Obour Buildings,False,True,B0S
+cairo060,El Toob El Ramly,False,False,B0S
+cairo062,Al Abbasseya Al Qibliyya B,False,False,B0S
+cairo063,Al Masanei Street,False,False,B0S
+cairo063,Tomb of Nefertaubtah,False,True,B0S
+cairo064,Mazhar Botanic Garden,False,True,B0S
+cairo065,Golden Gates,False,False,B0S
+cairo066,Al Zaweya Bridge,False,False,B0S
+cairo067,Masjed Al Rahman,False,False,B0S
+cairo068,Tahrir,False,False,B0S
+cairo069,Hassan Ibn Thabet Street,False,True,B0S
+cairo070,Al-Ismailia Square,False,False,B0S
+cairo070,Monsha'et Al Bakary City,False,False,B0S
+cairo072,Intelligence Buildings Qubba 2,False,True,B0S
+cairo072,Al Kofour and Saei Al Bahr,False,False,B0S
+cairo073,El Obour Buildings,False,False,B0S
+cairo074,Abd El Razak El Sanhouri Bridge,False,False,B0S
+cairo074,Cairo International Airport Museum,False,True,B0S
+cairo075,Nine East,False,False,B0S
+cairo075,Wisma Sultan Muhammad V,False,True,B0S
+cairo076,El Amin Planet,False,False,B0S
+cairo077,Wadi Degla Kida Area,False,False,B0S
+cairo077,Golden Gates,True,True,B0S
+cairo078,Wadi Degla Compound,False,False,B0S
+cairo078,Mosque of Amir al-Maridani,False,False,B0S
+cairo079,Egito Otomano,False,False,B0S
+cairo081,Qasr Al-Nile,False,False,B0S
+cairo083,St. Catherine Syrian Catholic Church,False,False,B0S
+cairo083,Wiggly Jungle,True,True,B0S
+cairo086,Al-Ahram,False,False,B0S
+cairo086,Al Thawra Tunnel,False,False,B0S
+cairo087,Sky City,True,True,B0S
+cairo087,Queen Safiyya Mosque,False,False,B0S
+cairo088,Al-Manawat,False,False,B0S
+cairo089,Badr Towers,False,False,B0S
+cairo090,Police Mosque,True,True,B0S
+cairo090,Al Azbakiyya,False,False,B0S
+cairo091,Al Basatine,False,False,B0S
+cairo092,Airport Street,True,True,B0S
+cairo093,The Glass Walk,True,True,B0S
+cairo093,Al Azbakiyya,False,False,B0S
+cairo094,Bolak Al Dakrour,False,False,B0S
+cairo095,Keops Piramidi,False,False,B0S
+cairo097,Port Said Square,False,False,B0S
+cairo098,Madrasa and Mausoleum of al-Salih Najm al-Din Ayyub,False,False,B0S
+cairo100,Al Anwar and Eshash Al Baroud,False,False,B0S
+cairo101,Al Mo'asasa Square,False,False,B0S
+cairo101,Mosque of Sultan Al-Ashraf Barsbay,False,True,B0S
+cairo102,Al Gamea Sq.,False,False,B0S
+cairo102,Samir Wahba Mosque,False,False,B0S
+cairo103,Hafsa Mosque,False,False,B0S
+cairo103,Al Firdous Buildings,False,True,B0S
+cairo104,Hafsa Mosque,False,False,B0S
+cairo105,Mohamed Mahmoud Khalil Museum,False,False,B0S
+cairo105,Church of the Archangels,False,False,B0S
+cairo106,Saint Mary Church,True,True,B0S
+cairo108,Al Shahid Gaber Salah Gaber Street,True,True,B0S
+cairo109,Quartz Group,True,True,B0S
+cairo110,Naguib Mahfouz Axis,False,True,B0S
+cairo111,The Cave Church,True,True,B0S
+cairo112,Extension Ramsis Street,False,False,B0S
+cairo112,Al-Azhar Park,False,False,B0S
+cairo113,Al Tayaran Tunnel,False,False,B0S
+cairo114,Almaza,False,False,B0S
+cairo115,Archangels Greek Orthodox Church,True,True,B0S
+cairo116,Mahmasha,False,False,B0S
+cairo116,Al Safarat District,False,True,B0S
+cairo117,Church of The Martyrs St Abo Sefein and St Demiana,False,False,B0S
+cairo118,Masraf Church Street,False,True,B0S
+cairo119,Al Tabbakh Mosque,False,True,B0S
+cairo119,Zamalik,False,True,B0S
+cairo120,Barbarossa Castle,True,True,B0S
+cairo120,Sidi Madin,False,False,B0S
+cairo121,Teraa Al Nahas Street,False,False,B0S
+cairo122,Mosque of Sultan al-Muayyad Shaykh,False,False,B0S
+cairo123,Al Ahram Tunnel,False,False,B0S
+cairo123,Mostorod Al Qadim Road,False,False,B0S
+cairo124,Presidential Artillery Buildings,True,True,B0S
+cairo124,Wasef Ghali Basha Street,False,False,B0S
+cairo125,Al Daght Al Eali Street,False,False,B0S
+cairo126,Archangels Greek Orthodox Church,False,True,B0S
+cairo127,Hadaek Al Qobba Street,False,False,B0S
+cairo128,Al Halabi Square,True,True,B0S
+cairo129,Keops Piramidi,False,False,B0S
+cairo130,Om Khenan Village,False,False,B0S
+cairo132,Al Khalig Al Masry Street,False,False,B0S
+cairo132,Al Teraa Eastern Street,False,False,B0S
+cairo133,Archangel Michael Church Toson,False,False,B0S
+cairo134,Al Abageyya,False,False,B0S
+cairo134,Intelligence Buildings Qubba 2,False,False,B0S
+cairo136,Mahrousa Mosque,False,False,B0S
+cairo137,Al Batal Street,False,True,B0S
+cairo138,Al Naam Al Qadim Square,False,False,B0S
+cairo138,Nomad Gallery - Zamalek Main Branch,False,True,B0S
+cairo140,Barbarossa Castle,False,False,B0S
+cairo141,Cementerio Copto Santa Maria,False,True,B0S
+cairo142,St. Mark Maadi Villa,False,False,B0S
+cairo143,Saint Mercurius Church in Coptic Cairo,True,True,B0S
+cairo144,El Sadat House,False,False,B0S
+cairo145,Al Sheikh Mohamed Metwali Al Shaarawy Street,False,False,B0S
+cairo146,Ciudadela de El Cairo,False,False,B0S
+cairo147,Masr Al-Qadima,False,True,B0S
+cairo149,Al Daght Al Aali Street,False,False,B0S
+cairo149,Tosoun,False,False,B0S
+cairo000,El Khawas,False,False,B0_snr5
+cairo001,Al Doctor Handusah Street,False,True,B0_snr5
+cairo001,Al Tayaran Street,False,False,B0_snr5
+cairo002,Al Wahat Road,True,True,B0_snr5
+cairo002,St. Mary Church Faggala,False,False,B0_snr5
+cairo003,El Sheikh Mubarak,False,False,B0_snr5
+cairo004,Archangel Michael Church Toson,False,True,B0_snr5
+cairo004,GEM Experience,True,True,B0_snr5
+cairo005,Petrified Forest Reserve,True,True,B0_snr5
+cairo006,Al Khalifa Al Qaher Street,False,False,B0_snr5
+cairo007,Al Wehda Square,False,False,B0_snr5
+cairo007,Al Cornish Street,False,False,B0_snr5
+cairo008,Ten Area,False,False,B0_snr5
+cairo009,Meet Okba,False,False,B0_snr5
+cairo010,The Most Holy Theotokos Heliopolis,True,True,B0_snr5
+cairo011,Al Qawmeya Al Arabiya Street,False,False,B0_snr5
+cairo011,Cairo International Airport Museum,True,True,B0_snr5
+cairo012,Maarouf,False,False,B0_snr5
+cairo016,Tahya Misr bridge,False,False,B0_snr5
+cairo016,Celia - The New Capital by Talaat Mostafa Group,False,False,B0_snr5
+cairo018,Hadaiq el Qubbah,False,False,B0_snr5
+cairo019,Cinema Area,True,True,B0_snr5
+cairo020,Soliman Basha Mosque,False,False,B0_snr5
+cairo020,Bin Al Ganayen,False,False,B0_snr5
+cairo021,Al Helmia Al Gadid Bridge,False,True,B0_snr5
+cairo021,Manyal,False,False,B0_snr5
+cairo022,Kornish Al Ahram Street,False,False,B0_snr5
+cairo025,Al Helmia Al Gadid Bridge,False,False,B0_snr5
+cairo027,Awlad Alam,False,False,B0_snr5
+cairo027,Darb El Husr,False,False,B0_snr5
+cairo028,El Fagala,False,False,B0_snr5
+cairo029,Dondon Park,True,True,B0_snr5
+cairo030,Mahrousa Mosque,False,False,B0_snr5
+cairo030,Madrasa and Mausoleum of al-Salih Najm al-Din Ayyub,False,False,B0_snr5
+cairo032,Mosque Taghri Bardi,False,False,B0_snr5
+cairo037,Al-Ghannamiyya,False,False,B0_snr5
+cairo038,St. Catherine Syrian Catholic Church,False,True,B0_snr5
+cairo038,Al Qattamya Road,False,False,B0_snr5
+cairo039,Ismail Abaza Street,True,True,B0_snr5
+cairo040,El Sheikh Mubarak,False,False,B0_snr5
+cairo041,El Amin Planet,False,False,B0_snr5
+cairo044,St. Catherine Syrian Catholic Church,False,False,B0_snr5
+cairo044,Al-Hussein Mosque,False,False,B0_snr5
+cairo045,El Shams Club Mosque,False,True,B0_snr5
+cairo046,Mosque Alwalidayn,False,False,B0_snr5
+cairo046,El Helmeya,False,False,B0_snr5
+cairo047,Ali Pasha Ibrahim Street,False,True,B0_snr5
+cairo048,Al Tabbakh Mosque,False,True,B0_snr5
+cairo049,Hesham Labib,False,False,B0_snr5
+cairo049,Hassn Al Anwar Al Qebly Street,False,False,B0_snr5
+cairo050,El Hanafy,False,False,B0_snr5
+cairo053,Boulak,False,False,B0_snr5
+cairo054,Masjid Al -Azhar .Cairo .Egypt,False,False,B0_snr5
+cairo055,Abbas Bridge,True,True,B0_snr5
+cairo056,Marina City Compound,True,True,B0_snr5
+cairo058,IL CAMPO,False,False,B0_snr5
+cairo059,El Obour Buildings,False,True,B0_snr5
+cairo060,El Toob El Ramly,False,False,B0_snr5
+cairo062,Al Abbasseya Al Qibliyya B,False,False,B0_snr5
+cairo063,Al Masanei Street,False,False,B0_snr5
+cairo063,Tomb of Nefertaubtah,False,True,B0_snr5
+cairo064,Mazhar Botanic Garden,False,True,B0_snr5
+cairo065,Golden Gates,False,False,B0_snr5
+cairo066,Al Zaweya Bridge,False,True,B0_snr5
+cairo067,Masjed Al Rahman,False,False,B0_snr5
+cairo068,Tahrir,False,False,B0_snr5
+cairo069,Hassan Ibn Thabet Street,False,False,B0_snr5
+cairo070,Al-Ismailia Square,False,False,B0_snr5
+cairo070,Monsha'et Al Bakary City,False,False,B0_snr5
+cairo072,Intelligence Buildings Qubba 2,False,True,B0_snr5
+cairo072,Al Kofour and Saei Al Bahr,False,False,B0_snr5
+cairo073,El Obour Buildings,False,False,B0_snr5
+cairo074,Abd El Razak El Sanhouri Bridge,False,False,B0_snr5
+cairo074,Cairo International Airport Museum,False,True,B0_snr5
+cairo075,Nine East,True,True,B0_snr5
+cairo075,Wisma Sultan Muhammad V,False,False,B0_snr5
+cairo076,El Amin Planet,False,True,B0_snr5
+cairo077,Wadi Degla Kida Area,False,False,B0_snr5
+cairo077,Golden Gates,False,False,B0_snr5
+cairo078,Wadi Degla Compound,False,False,B0_snr5
+cairo078,Mosque of Amir al-Maridani,False,False,B0_snr5
+cairo079,Egito Otomano,False,False,B0_snr5
+cairo081,Qasr Al-Nile,False,False,B0_snr5
+cairo083,St. Catherine Syrian Catholic Church,False,True,B0_snr5
+cairo083,Wiggly Jungle,True,True,B0_snr5
+cairo086,Al-Ahram,False,False,B0_snr5
+cairo086,Al Thawra Tunnel,False,False,B0_snr5
+cairo087,Sky City,True,True,B0_snr5
+cairo087,Queen Safiyya Mosque,False,False,B0_snr5
+cairo088,Al-Manawat,False,False,B0_snr5
+cairo089,Badr Towers,False,False,B0_snr5
+cairo090,Police Mosque,True,True,B0_snr5
+cairo090,Al Azbakiyya,False,True,B0_snr5
+cairo091,Al Basatine,False,False,B0_snr5
+cairo092,Airport Street,True,True,B0_snr5
+cairo093,The Glass Walk,True,True,B0_snr5
+cairo093,Al Azbakiyya,False,False,B0_snr5
+cairo094,Bolak Al Dakrour,False,False,B0_snr5
+cairo095,Keops Piramidi,False,False,B0_snr5
+cairo097,Port Said Square,False,False,B0_snr5
+cairo098,Madrasa and Mausoleum of al-Salih Najm al-Din Ayyub,False,False,B0_snr5
+cairo100,Al Anwar and Eshash Al Baroud,False,False,B0_snr5
+cairo101,Al Mo'asasa Square,False,False,B0_snr5
+cairo101,Mosque of Sultan Al-Ashraf Barsbay,False,True,B0_snr5
+cairo102,Al Gamea Sq.,False,False,B0_snr5
+cairo102,Samir Wahba Mosque,False,False,B0_snr5
+cairo103,Hafsa Mosque,False,False,B0_snr5
+cairo103,Al Firdous Buildings,False,True,B0_snr5
+cairo104,Hafsa Mosque,True,True,B0_snr5
+cairo105,Mohamed Mahmoud Khalil Museum,False,False,B0_snr5
+cairo105,Church of the Archangels,True,True,B0_snr5
+cairo106,Saint Mary Church,True,True,B0_snr5
+cairo108,Al Shahid Gaber Salah Gaber Street,False,True,B0_snr5
+cairo109,Quartz Group,False,False,B0_snr5
+cairo110,Naguib Mahfouz Axis,False,True,B0_snr5
+cairo111,The Cave Church,True,True,B0_snr5
+cairo112,Extension Ramsis Street,False,True,B0_snr5
+cairo112,Al-Azhar Park,False,False,B0_snr5
+cairo113,Al Tayaran Tunnel,False,False,B0_snr5
+cairo114,Almaza,False,False,B0_snr5
+cairo115,Archangels Greek Orthodox Church,True,True,B0_snr5
+cairo116,Mahmasha,False,False,B0_snr5
+cairo116,Al Safarat District,False,True,B0_snr5
+cairo117,Church of The Martyrs St Abo Sefein and St Demiana,False,False,B0_snr5
+cairo118,Masraf Church Street,True,True,B0_snr5
+cairo119,Al Tabbakh Mosque,False,True,B0_snr5
+cairo119,Zamalik,False,False,B0_snr5
+cairo120,Barbarossa Castle,True,True,B0_snr5
+cairo120,Sidi Madin,False,False,B0_snr5
+cairo121,Teraa Al Nahas Street,False,False,B0_snr5
+cairo122,Mosque of Sultan al-Muayyad Shaykh,False,False,B0_snr5
+cairo123,Al Ahram Tunnel,False,False,B0_snr5
+cairo123,Mostorod Al Qadim Road,False,False,B0_snr5
+cairo124,Presidential Artillery Buildings,True,True,B0_snr5
+cairo124,Wasef Ghali Basha Street,False,False,B0_snr5
+cairo125,Al Daght Al Eali Street,False,False,B0_snr5
+cairo126,Archangels Greek Orthodox Church,False,True,B0_snr5
+cairo127,Hadaek Al Qobba Street,False,False,B0_snr5
+cairo128,Al Halabi Square,True,True,B0_snr5
+cairo129,Keops Piramidi,False,False,B0_snr5
+cairo130,Om Khenan Village,False,False,B0_snr5
+cairo132,Al Khalig Al Masry Street,False,False,B0_snr5
+cairo132,Al Teraa Eastern Street,False,False,B0_snr5
+cairo133,Archangel Michael Church Toson,False,False,B0_snr5
+cairo134,Al Abageyya,False,False,B0_snr5
+cairo134,Intelligence Buildings Qubba 2,False,False,B0_snr5
+cairo136,Mahrousa Mosque,False,False,B0_snr5
+cairo137,Al Batal Street,False,True,B0_snr5
+cairo138,Al Naam Al Qadim Square,False,False,B0_snr5
+cairo138,Nomad Gallery - Zamalek Main Branch,False,True,B0_snr5
+cairo140,Barbarossa Castle,False,False,B0_snr5
+cairo141,Cementerio Copto Santa Maria,False,False,B0_snr5
+cairo142,St. Mark Maadi Villa,False,False,B0_snr5
+cairo143,Saint Mercurius Church in Coptic Cairo,True,True,B0_snr5
+cairo144,El Sadat House,False,True,B0_snr5
+cairo145,Al Sheikh Mohamed Metwali Al Shaarawy Street,False,False,B0_snr5
+cairo146,Ciudadela de El Cairo,False,False,B0_snr5
+cairo147,Masr Al-Qadima,False,True,B0_snr5
+cairo149,Al Daght Al Aali Street,False,False,B0_snr5
+cairo149,Tosoun,False,False,B0_snr5
+cairo000,El Khawas,True,True,ORACLE
+cairo001,Al Doctor Handusah Street,True,True,ORACLE
+cairo001,Al Tayaran Street,True,True,ORACLE
+cairo002,Al Wahat Road,True,True,ORACLE
+cairo002,St. Mary Church Faggala,True,True,ORACLE
+cairo003,El Sheikh Mubarak,True,True,ORACLE
+cairo004,Archangel Michael Church Toson,True,True,ORACLE
+cairo004,GEM Experience,True,True,ORACLE
+cairo005,Petrified Forest Reserve,True,True,ORACLE
+cairo006,Al Khalifa Al Qaher Street,False,False,ORACLE
+cairo007,Al Wehda Square,True,True,ORACLE
+cairo007,Al Cornish Street,True,True,ORACLE
+cairo008,Ten Area,True,True,ORACLE
+cairo009,Meet Okba,True,True,ORACLE
+cairo010,The Most Holy Theotokos Heliopolis,True,True,ORACLE
+cairo011,Al Qawmeya Al Arabiya Street,True,True,ORACLE
+cairo011,Cairo International Airport Museum,True,True,ORACLE
+cairo012,Maarouf,True,True,ORACLE
+cairo016,Tahya Misr bridge,True,True,ORACLE
+cairo016,Celia - The New Capital by Talaat Mostafa Group,True,True,ORACLE
+cairo018,Hadaiq el Qubbah,True,True,ORACLE
+cairo019,Cinema Area,True,True,ORACLE
+cairo020,Soliman Basha Mosque,True,True,ORACLE
+cairo020,Bin Al Ganayen,True,True,ORACLE
+cairo021,Al Helmia Al Gadid Bridge,True,True,ORACLE
+cairo021,Manyal,True,True,ORACLE
+cairo022,Kornish Al Ahram Street,True,True,ORACLE
+cairo025,Al Helmia Al Gadid Bridge,True,True,ORACLE
+cairo027,Awlad Alam,True,True,ORACLE
+cairo027,Darb El Husr,True,True,ORACLE
+cairo028,El Fagala,True,True,ORACLE
+cairo029,Dondon Park,True,True,ORACLE
+cairo030,Mahrousa Mosque,True,True,ORACLE
+cairo030,Madrasa and Mausoleum of al-Salih Najm al-Din Ayyub,True,True,ORACLE
+cairo032,Mosque Taghri Bardi,True,True,ORACLE
+cairo037,Al-Ghannamiyya,True,True,ORACLE
+cairo038,St. Catherine Syrian Catholic Church,True,True,ORACLE
+cairo038,Al Qattamya Road,True,True,ORACLE
+cairo039,Ismail Abaza Street,True,True,ORACLE
+cairo040,El Sheikh Mubarak,True,True,ORACLE
+cairo041,El Amin Planet,True,True,ORACLE
+cairo044,St. Catherine Syrian Catholic Church,True,True,ORACLE
+cairo044,Al-Hussein Mosque,True,True,ORACLE
+cairo045,El Shams Club Mosque,True,True,ORACLE
+cairo046,Mosque Alwalidayn,True,True,ORACLE
+cairo046,El Helmeya,True,True,ORACLE
+cairo047,Ali Pasha Ibrahim Street,True,True,ORACLE
+cairo048,Al Tabbakh Mosque,True,True,ORACLE
+cairo049,Hesham Labib,True,True,ORACLE
+cairo049,Hassn Al Anwar Al Qebly Street,False,True,ORACLE
+cairo050,El Hanafy,True,True,ORACLE
+cairo053,Boulak,True,True,ORACLE
+cairo054,Masjid Al -Azhar .Cairo .Egypt,True,True,ORACLE
+cairo055,Abbas Bridge,True,True,ORACLE
+cairo056,Marina City Compound,True,True,ORACLE
+cairo058,IL CAMPO,True,True,ORACLE
+cairo059,El Obour Buildings,True,True,ORACLE
+cairo060,El Toob El Ramly,True,True,ORACLE
+cairo062,Al Abbasseya Al Qibliyya B,True,True,ORACLE
+cairo063,Al Masanei Street,True,True,ORACLE
+cairo063,Tomb of Nefertaubtah,True,True,ORACLE
+cairo064,Mazhar Botanic Garden,True,True,ORACLE
+cairo065,Golden Gates,True,True,ORACLE
+cairo066,Al Zaweya Bridge,True,True,ORACLE
+cairo067,Masjed Al Rahman,False,True,ORACLE
+cairo068,Tahrir,True,True,ORACLE
+cairo069,Hassan Ibn Thabet Street,True,True,ORACLE
+cairo070,Al-Ismailia Square,True,True,ORACLE
+cairo070,Monsha'et Al Bakary City,True,True,ORACLE
+cairo072,Intelligence Buildings Qubba 2,True,True,ORACLE
+cairo072,Al Kofour and Saei Al Bahr,True,True,ORACLE
+cairo073,El Obour Buildings,True,True,ORACLE
+cairo074,Abd El Razak El Sanhouri Bridge,True,True,ORACLE
+cairo074,Cairo International Airport Museum,True,True,ORACLE
+cairo075,Nine East,True,True,ORACLE
+cairo075,Wisma Sultan Muhammad V,True,True,ORACLE
+cairo076,El Amin Planet,True,True,ORACLE
+cairo077,Wadi Degla Kida Area,True,True,ORACLE
+cairo077,Golden Gates,True,True,ORACLE
+cairo078,Wadi Degla Compound,True,True,ORACLE
+cairo078,Mosque of Amir al-Maridani,True,True,ORACLE
+cairo079,Egito Otomano,True,True,ORACLE
+cairo081,Qasr Al-Nile,True,True,ORACLE
+cairo083,St. Catherine Syrian Catholic Church,False,False,ORACLE
+cairo083,Wiggly Jungle,True,True,ORACLE
+cairo086,Al-Ahram,True,True,ORACLE
+cairo086,Al Thawra Tunnel,True,True,ORACLE
+cairo087,Sky City,True,True,ORACLE
+cairo087,Queen Safiyya Mosque,True,True,ORACLE
+cairo088,Al-Manawat,True,True,ORACLE
+cairo089,Badr Towers,True,True,ORACLE
+cairo090,Police Mosque,True,True,ORACLE
+cairo090,Al Azbakiyya,True,True,ORACLE
+cairo091,Al Basatine,True,True,ORACLE
+cairo092,Airport Street,True,True,ORACLE
+cairo093,The Glass Walk,True,True,ORACLE
+cairo093,Al Azbakiyya,True,True,ORACLE
+cairo094,Bolak Al Dakrour,True,True,ORACLE
+cairo095,Keops Piramidi,True,True,ORACLE
+cairo097,Port Said Square,True,True,ORACLE
+cairo098,Madrasa and Mausoleum of al-Salih Najm al-Din Ayyub,True,True,ORACLE
+cairo100,Al Anwar and Eshash Al Baroud,True,True,ORACLE
+cairo101,Al Mo'asasa Square,True,True,ORACLE
+cairo101,Mosque of Sultan Al-Ashraf Barsbay,True,True,ORACLE
+cairo102,Al Gamea Sq.,False,False,ORACLE
+cairo102,Samir Wahba Mosque,True,True,ORACLE
+cairo103,Hafsa Mosque,True,True,ORACLE
+cairo103,Al Firdous Buildings,True,True,ORACLE
+cairo104,Hafsa Mosque,True,True,ORACLE
+cairo105,Mohamed Mahmoud Khalil Museum,True,True,ORACLE
+cairo105,Church of the Archangels,True,True,ORACLE
+cairo106,Saint Mary Church,True,True,ORACLE
+cairo108,Al Shahid Gaber Salah Gaber Street,True,True,ORACLE
+cairo109,Quartz Group,True,True,ORACLE
+cairo110,Naguib Mahfouz Axis,True,True,ORACLE
+cairo111,The Cave Church,True,True,ORACLE
+cairo112,Extension Ramsis Street,False,False,ORACLE
+cairo112,Al-Azhar Park,True,True,ORACLE
+cairo113,Al Tayaran Tunnel,True,True,ORACLE
+cairo114,Almaza,True,True,ORACLE
+cairo115,Archangels Greek Orthodox Church,True,True,ORACLE
+cairo116,Mahmasha,True,True,ORACLE
+cairo116,Al Safarat District,True,True,ORACLE
+cairo117,Church of The Martyrs St Abo Sefein and St Demiana,True,True,ORACLE
+cairo118,Masraf Church Street,True,True,ORACLE
+cairo119,Al Tabbakh Mosque,True,True,ORACLE
+cairo119,Zamalik,True,True,ORACLE
+cairo120,Barbarossa Castle,True,True,ORACLE
+cairo120,Sidi Madin,True,True,ORACLE
+cairo121,Teraa Al Nahas Street,True,True,ORACLE
+cairo122,Mosque of Sultan al-Muayyad Shaykh,True,True,ORACLE
+cairo123,Al Ahram Tunnel,True,True,ORACLE
+cairo123,Mostorod Al Qadim Road,True,True,ORACLE
+cairo124,Presidential Artillery Buildings,True,True,ORACLE
+cairo124,Wasef Ghali Basha Street,True,True,ORACLE
+cairo125,Al Daght Al Eali Street,True,True,ORACLE
+cairo126,Archangels Greek Orthodox Church,True,True,ORACLE
+cairo127,Hadaek Al Qobba Street,True,True,ORACLE
+cairo128,Al Halabi Square,True,True,ORACLE
+cairo129,Keops Piramidi,True,True,ORACLE
+cairo130,Om Khenan Village,True,True,ORACLE
+cairo132,Al Khalig Al Masry Street,True,True,ORACLE
+cairo132,Al Teraa Eastern Street,True,True,ORACLE
+cairo133,Archangel Michael Church Toson,True,True,ORACLE
+cairo134,Al Abageyya,True,True,ORACLE
+cairo134,Intelligence Buildings Qubba 2,True,True,ORACLE
+cairo136,Mahrousa Mosque,True,True,ORACLE
+cairo137,Al Batal Street,True,True,ORACLE
+cairo138,Al Naam Al Qadim Square,True,True,ORACLE
+cairo138,Nomad Gallery - Zamalek Main Branch,True,True,ORACLE
+cairo140,Barbarossa Castle,True,True,ORACLE
+cairo141,Cementerio Copto Santa Maria,True,True,ORACLE
+cairo142,St. Mark Maadi Villa,True,True,ORACLE
+cairo143,Saint Mercurius Church in Coptic Cairo,True,True,ORACLE
+cairo144,El Sadat House,True,True,ORACLE
+cairo145,Al Sheikh Mohamed Metwali Al Shaarawy Street,True,True,ORACLE
+cairo146,Ciudadela de El Cairo,True,True,ORACLE
+cairo147,Masr Al-Qadima,True,True,ORACLE
+cairo149,Al Daght Al Aali Street,True,True,ORACLE
+cairo149,Tosoun,True,True,ORACLE
+cairo000,El Khawas,True,True,ORACLE_snr5
+cairo001,Al Doctor Handusah Street,True,True,ORACLE_snr5
+cairo001,Al Tayaran Street,True,True,ORACLE_snr5
+cairo002,Al Wahat Road,False,False,ORACLE_snr5
+cairo002,St. Mary Church Faggala,False,False,ORACLE_snr5
+cairo003,El Sheikh Mubarak,True,True,ORACLE_snr5
+cairo004,Archangel Michael Church Toson,True,True,ORACLE_snr5
+cairo004,GEM Experience,True,True,ORACLE_snr5
+cairo005,Petrified Forest Reserve,True,True,ORACLE_snr5
+cairo006,Al Khalifa Al Qaher Street,True,True,ORACLE_snr5
+cairo007,Al Wehda Square,True,True,ORACLE_snr5
+cairo007,Al Cornish Street,True,True,ORACLE_snr5
+cairo008,Ten Area,True,True,ORACLE_snr5
+cairo009,Meet Okba,True,True,ORACLE_snr5
+cairo010,The Most Holy Theotokos Heliopolis,True,True,ORACLE_snr5
+cairo011,Al Qawmeya Al Arabiya Street,True,True,ORACLE_snr5
+cairo011,Cairo International Airport Museum,True,True,ORACLE_snr5
+cairo012,Maarouf,False,False,ORACLE_snr5
+cairo016,Tahya Misr bridge,False,False,ORACLE_snr5
+cairo016,Celia - The New Capital by Talaat Mostafa Group,True,True,ORACLE_snr5
+cairo018,Hadaiq el Qubbah,True,True,ORACLE_snr5
+cairo019,Cinema Area,True,True,ORACLE_snr5
+cairo020,Soliman Basha Mosque,True,True,ORACLE_snr5
+cairo020,Bin Al Ganayen,True,True,ORACLE_snr5
+cairo021,Al Helmia Al Gadid Bridge,True,True,ORACLE_snr5
+cairo021,Manyal,True,True,ORACLE_snr5
+cairo022,Kornish Al Ahram Street,True,True,ORACLE_snr5
+cairo025,Al Helmia Al Gadid Bridge,True,True,ORACLE_snr5
+cairo027,Awlad Alam,True,True,ORACLE_snr5
+cairo027,Darb El Husr,True,True,ORACLE_snr5
+cairo028,El Fagala,True,True,ORACLE_snr5
+cairo029,Dondon Park,True,True,ORACLE_snr5
+cairo030,Mahrousa Mosque,True,True,ORACLE_snr5
+cairo030,Madrasa and Mausoleum of al-Salih Najm al-Din Ayyub,True,True,ORACLE_snr5
+cairo032,Mosque Taghri Bardi,True,True,ORACLE_snr5
+cairo037,Al-Ghannamiyya,True,True,ORACLE_snr5
+cairo038,St. Catherine Syrian Catholic Church,True,True,ORACLE_snr5
+cairo038,Al Qattamya Road,True,True,ORACLE_snr5
+cairo039,Ismail Abaza Street,True,True,ORACLE_snr5
+cairo040,El Sheikh Mubarak,True,True,ORACLE_snr5
+cairo041,El Amin Planet,True,True,ORACLE_snr5
+cairo044,St. Catherine Syrian Catholic Church,True,True,ORACLE_snr5
+cairo044,Al-Hussein Mosque,True,True,ORACLE_snr5
+cairo045,El Shams Club Mosque,True,True,ORACLE_snr5
+cairo046,Mosque Alwalidayn,True,True,ORACLE_snr5
+cairo046,El Helmeya,True,True,ORACLE_snr5
+cairo047,Ali Pasha Ibrahim Street,True,True,ORACLE_snr5
+cairo048,Al Tabbakh Mosque,True,True,ORACLE_snr5
+cairo049,Hesham Labib,True,True,ORACLE_snr5
+cairo049,Hassn Al Anwar Al Qebly Street,False,True,ORACLE_snr5
+cairo050,El Hanafy,True,True,ORACLE_snr5
+cairo053,Boulak,False,False,ORACLE_snr5
+cairo054,Masjid Al -Azhar .Cairo .Egypt,True,True,ORACLE_snr5
+cairo055,Abbas Bridge,True,True,ORACLE_snr5
+cairo056,Marina City Compound,True,True,ORACLE_snr5
+cairo058,IL CAMPO,True,True,ORACLE_snr5
+cairo059,El Obour Buildings,True,True,ORACLE_snr5
+cairo060,El Toob El Ramly,True,True,ORACLE_snr5
+cairo062,Al Abbasseya Al Qibliyya B,True,True,ORACLE_snr5
+cairo063,Al Masanei Street,True,True,ORACLE_snr5
+cairo063,Tomb of Nefertaubtah,True,True,ORACLE_snr5
+cairo064,Mazhar Botanic Garden,True,True,ORACLE_snr5
+cairo065,Golden Gates,True,True,ORACLE_snr5
+cairo066,Al Zaweya Bridge,True,True,ORACLE_snr5
+cairo067,Masjed Al Rahman,False,True,ORACLE_snr5
+cairo068,Tahrir,True,True,ORACLE_snr5
+cairo069,Hassan Ibn Thabet Street,True,True,ORACLE_snr5
+cairo070,Al-Ismailia Square,True,True,ORACLE_snr5
+cairo070,Monsha'et Al Bakary City,True,True,ORACLE_snr5
+cairo072,Intelligence Buildings Qubba 2,True,True,ORACLE_snr5
+cairo072,Al Kofour and Saei Al Bahr,True,True,ORACLE_snr5
+cairo073,El Obour Buildings,True,True,ORACLE_snr5
+cairo074,Abd El Razak El Sanhouri Bridge,True,True,ORACLE_snr5
+cairo074,Cairo International Airport Museum,True,True,ORACLE_snr5
+cairo075,Nine East,True,True,ORACLE_snr5
+cairo075,Wisma Sultan Muhammad V,True,True,ORACLE_snr5
+cairo076,El Amin Planet,True,True,ORACLE_snr5
+cairo077,Wadi Degla Kida Area,True,True,ORACLE_snr5
+cairo077,Golden Gates,True,True,ORACLE_snr5
+cairo078,Wadi Degla Compound,True,True,ORACLE_snr5
+cairo078,Mosque of Amir al-Maridani,True,True,ORACLE_snr5
+cairo079,Egito Otomano,True,True,ORACLE_snr5
+cairo081,Qasr Al-Nile,True,True,ORACLE_snr5
+cairo083,St. Catherine Syrian Catholic Church,True,True,ORACLE_snr5
+cairo083,Wiggly Jungle,True,True,ORACLE_snr5
+cairo086,Al-Ahram,True,True,ORACLE_snr5
+cairo086,Al Thawra Tunnel,True,True,ORACLE_snr5
+cairo087,Sky City,True,True,ORACLE_snr5
+cairo087,Queen Safiyya Mosque,True,True,ORACLE_snr5
+cairo088,Al-Manawat,True,True,ORACLE_snr5
+cairo089,Badr Towers,True,True,ORACLE_snr5
+cairo090,Police Mosque,True,True,ORACLE_snr5
+cairo090,Al Azbakiyya,True,True,ORACLE_snr5
+cairo091,Al Basatine,True,True,ORACLE_snr5
+cairo092,Airport Street,True,True,ORACLE_snr5
+cairo093,The Glass Walk,True,True,ORACLE_snr5
+cairo093,Al Azbakiyya,True,True,ORACLE_snr5
+cairo094,Bolak Al Dakrour,True,True,ORACLE_snr5
+cairo095,Keops Piramidi,True,True,ORACLE_snr5
+cairo097,Port Said Square,True,True,ORACLE_snr5
+cairo098,Madrasa and Mausoleum of al-Salih Najm al-Din Ayyub,True,True,ORACLE_snr5
+cairo100,Al Anwar and Eshash Al Baroud,True,True,ORACLE_snr5
+cairo101,Al Mo'asasa Square,True,True,ORACLE_snr5
+cairo101,Mosque of Sultan Al-Ashraf Barsbay,True,True,ORACLE_snr5
+cairo102,Al Gamea Sq.,False,False,ORACLE_snr5
+cairo102,Samir Wahba Mosque,True,True,ORACLE_snr5
+cairo103,Hafsa Mosque,True,True,ORACLE_snr5
+cairo103,Al Firdous Buildings,True,True,ORACLE_snr5
+cairo104,Hafsa Mosque,True,True,ORACLE_snr5
+cairo105,Mohamed Mahmoud Khalil Museum,True,True,ORACLE_snr5
+cairo105,Church of the Archangels,True,True,ORACLE_snr5
+cairo106,Saint Mary Church,True,True,ORACLE_snr5
+cairo108,Al Shahid Gaber Salah Gaber Street,True,True,ORACLE_snr5
+cairo109,Quartz Group,True,True,ORACLE_snr5
+cairo110,Naguib Mahfouz Axis,True,True,ORACLE_snr5
+cairo111,The Cave Church,True,True,ORACLE_snr5
+cairo112,Extension Ramsis Street,False,False,ORACLE_snr5
+cairo112,Al-Azhar Park,True,True,ORACLE_snr5
+cairo113,Al Tayaran Tunnel,True,True,ORACLE_snr5
+cairo114,Almaza,True,True,ORACLE_snr5
+cairo115,Archangels Greek Orthodox Church,True,True,ORACLE_snr5
+cairo116,Mahmasha,True,True,ORACLE_snr5
+cairo116,Al Safarat District,True,True,ORACLE_snr5
+cairo117,Church of The Martyrs St Abo Sefein and St Demiana,True,True,ORACLE_snr5
+cairo118,Masraf Church Street,True,True,ORACLE_snr5
+cairo119,Al Tabbakh Mosque,True,True,ORACLE_snr5
+cairo119,Zamalik,True,True,ORACLE_snr5
+cairo120,Barbarossa Castle,True,True,ORACLE_snr5
+cairo120,Sidi Madin,True,True,ORACLE_snr5
+cairo121,Teraa Al Nahas Street,True,True,ORACLE_snr5
+cairo122,Mosque of Sultan al-Muayyad Shaykh,True,True,ORACLE_snr5
+cairo123,Al Ahram Tunnel,False,False,ORACLE_snr5
+cairo123,Mostorod Al Qadim Road,True,True,ORACLE_snr5
+cairo124,Presidential Artillery Buildings,True,True,ORACLE_snr5
+cairo124,Wasef Ghali Basha Street,True,True,ORACLE_snr5
+cairo125,Al Daght Al Eali Street,True,True,ORACLE_snr5
+cairo126,Archangels Greek Orthodox Church,True,True,ORACLE_snr5
+cairo127,Hadaek Al Qobba Street,True,True,ORACLE_snr5
+cairo128,Al Halabi Square,True,True,ORACLE_snr5
+cairo129,Keops Piramidi,True,True,ORACLE_snr5
+cairo130,Om Khenan Village,True,True,ORACLE_snr5
+cairo132,Al Khalig Al Masry Street,True,True,ORACLE_snr5
+cairo132,Al Teraa Eastern Street,True,True,ORACLE_snr5
+cairo133,Archangel Michael Church Toson,True,True,ORACLE_snr5
+cairo134,Al Abageyya,True,True,ORACLE_snr5
+cairo134,Intelligence Buildings Qubba 2,True,True,ORACLE_snr5
+cairo136,Mahrousa Mosque,True,True,ORACLE_snr5
+cairo137,Al Batal Street,True,True,ORACLE_snr5
+cairo138,Al Naam Al Qadim Square,True,True,ORACLE_snr5
+cairo138,Nomad Gallery - Zamalek Main Branch,False,True,ORACLE_snr5
+cairo140,Barbarossa Castle,True,True,ORACLE_snr5
+cairo141,Cementerio Copto Santa Maria,True,True,ORACLE_snr5
+cairo142,St. Mark Maadi Villa,True,True,ORACLE_snr5
+cairo143,Saint Mercurius Church in Coptic Cairo,True,True,ORACLE_snr5
+cairo144,El Sadat House,True,True,ORACLE_snr5
+cairo145,Al Sheikh Mohamed Metwali Al Shaarawy Street,True,True,ORACLE_snr5
+cairo146,Ciudadela de El Cairo,True,True,ORACLE_snr5
+cairo147,Masr Al-Qadima,True,True,ORACLE_snr5
+cairo149,Al Daght Al Aali Street,True,True,ORACLE_snr5
+cairo149,Tosoun,True,True,ORACLE_snr5
+cairo000,El Khawas,True,True,RETTRIEv2
+cairo001,Al Doctor Handusah Street,True,True,RETTRIEv2
+cairo001,Al Tayaran Street,False,False,RETTRIEv2
+cairo002,Al Wahat Road,True,True,RETTRIEv2
+cairo002,St. Mary Church Faggala,True,True,RETTRIEv2
+cairo003,El Sheikh Mubarak,True,True,RETTRIEv2
+cairo004,Archangel Michael Church Toson,True,True,RETTRIEv2
+cairo004,GEM Experience,True,True,RETTRIEv2
+cairo005,Petrified Forest Reserve,True,True,RETTRIEv2
+cairo006,Al Khalifa Al Qaher Street,False,False,RETTRIEv2
+cairo007,Al Wehda Square,True,True,RETTRIEv2
+cairo007,Al Cornish Street,True,True,RETTRIEv2
+cairo008,Ten Area,False,False,RETTRIEv2
+cairo009,Meet Okba,False,True,RETTRIEv2
+cairo010,The Most Holy Theotokos Heliopolis,True,True,RETTRIEv2
+cairo011,Al Qawmeya Al Arabiya Street,True,True,RETTRIEv2
+cairo011,Cairo International Airport Museum,True,True,RETTRIEv2
+cairo012,Maarouf,True,True,RETTRIEv2
+cairo016,Tahya Misr bridge,True,True,RETTRIEv2
+cairo016,Celia - The New Capital by Talaat Mostafa Group,False,False,RETTRIEv2
+cairo018,Hadaiq el Qubbah,True,True,RETTRIEv2
+cairo019,Cinema Area,True,True,RETTRIEv2
+cairo020,Soliman Basha Mosque,True,True,RETTRIEv2
+cairo020,Bin Al Ganayen,True,True,RETTRIEv2
+cairo021,Al Helmia Al Gadid Bridge,True,True,RETTRIEv2
+cairo021,Manyal,False,False,RETTRIEv2
+cairo022,Kornish Al Ahram Street,True,True,RETTRIEv2
+cairo025,Al Helmia Al Gadid Bridge,True,True,RETTRIEv2
+cairo027,Awlad Alam,False,False,RETTRIEv2
+cairo027,Darb El Husr,False,False,RETTRIEv2
+cairo028,El Fagala,True,True,RETTRIEv2
+cairo029,Dondon Park,True,True,RETTRIEv2
+cairo030,Mahrousa Mosque,False,False,RETTRIEv2
+cairo030,Madrasa and Mausoleum of al-Salih Najm al-Din Ayyub,False,False,RETTRIEv2
+cairo032,Mosque Taghri Bardi,False,False,RETTRIEv2
+cairo037,Al-Ghannamiyya,True,True,RETTRIEv2
+cairo038,St. Catherine Syrian Catholic Church,True,True,RETTRIEv2
+cairo038,Al Qattamya Road,True,True,RETTRIEv2
+cairo039,Ismail Abaza Street,True,True,RETTRIEv2
+cairo040,El Sheikh Mubarak,False,False,RETTRIEv2
+cairo041,El Amin Planet,True,True,RETTRIEv2
+cairo044,St. Catherine Syrian Catholic Church,True,True,RETTRIEv2
+cairo044,Al-Hussein Mosque,True,True,RETTRIEv2
+cairo045,El Shams Club Mosque,True,True,RETTRIEv2
+cairo046,Mosque Alwalidayn,False,False,RETTRIEv2
+cairo046,El Helmeya,True,True,RETTRIEv2
+cairo047,Ali Pasha Ibrahim Street,True,True,RETTRIEv2
+cairo048,Al Tabbakh Mosque,True,True,RETTRIEv2
+cairo049,Hesham Labib,True,True,RETTRIEv2
+cairo049,Hassn Al Anwar Al Qebly Street,True,True,RETTRIEv2
+cairo050,El Hanafy,True,True,RETTRIEv2
+cairo053,Boulak,False,False,RETTRIEv2
+cairo054,Masjid Al -Azhar .Cairo .Egypt,True,True,RETTRIEv2
+cairo055,Abbas Bridge,True,True,RETTRIEv2
+cairo056,Marina City Compound,True,True,RETTRIEv2
+cairo058,IL CAMPO,True,True,RETTRIEv2
+cairo059,El Obour Buildings,True,True,RETTRIEv2
+cairo060,El Toob El Ramly,False,True,RETTRIEv2
+cairo062,Al Abbasseya Al Qibliyya B,False,False,RETTRIEv2
+cairo063,Al Masanei Street,True,True,RETTRIEv2
+cairo063,Tomb of Nefertaubtah,True,True,RETTRIEv2
+cairo064,Mazhar Botanic Garden,True,True,RETTRIEv2
+cairo065,Golden Gates,True,True,RETTRIEv2
+cairo066,Al Zaweya Bridge,True,True,RETTRIEv2
+cairo067,Masjed Al Rahman,True,True,RETTRIEv2
+cairo068,Tahrir,False,False,RETTRIEv2
+cairo069,Hassan Ibn Thabet Street,True,True,RETTRIEv2
+cairo070,Al-Ismailia Square,False,True,RETTRIEv2
+cairo070,Monsha'et Al Bakary City,False,False,RETTRIEv2
+cairo072,Intelligence Buildings Qubba 2,True,True,RETTRIEv2
+cairo072,Al Kofour and Saei Al Bahr,False,True,RETTRIEv2
+cairo073,El Obour Buildings,True,True,RETTRIEv2
+cairo074,Abd El Razak El Sanhouri Bridge,True,True,RETTRIEv2
+cairo074,Cairo International Airport Museum,True,True,RETTRIEv2
+cairo075,Nine East,False,False,RETTRIEv2
+cairo075,Wisma Sultan Muhammad V,True,True,RETTRIEv2
+cairo076,El Amin Planet,True,True,RETTRIEv2
+cairo077,Wadi Degla Kida Area,True,True,RETTRIEv2
+cairo077,Golden Gates,True,True,RETTRIEv2
+cairo078,Wadi Degla Compound,True,True,RETTRIEv2
+cairo078,Mosque of Amir al-Maridani,True,True,RETTRIEv2
+cairo079,Egito Otomano,False,False,RETTRIEv2
+cairo081,Qasr Al-Nile,True,True,RETTRIEv2
+cairo083,St. Catherine Syrian Catholic Church,False,False,RETTRIEv2
+cairo083,Wiggly Jungle,True,True,RETTRIEv2
+cairo086,Al-Ahram,False,False,RETTRIEv2
+cairo086,Al Thawra Tunnel,True,True,RETTRIEv2
+cairo087,Sky City,True,True,RETTRIEv2
+cairo087,Queen Safiyya Mosque,True,True,RETTRIEv2
+cairo088,Al-Manawat,False,True,RETTRIEv2
+cairo089,Badr Towers,False,False,RETTRIEv2
+cairo090,Police Mosque,True,True,RETTRIEv2
+cairo090,Al Azbakiyya,False,False,RETTRIEv2
+cairo091,Al Basatine,False,False,RETTRIEv2
+cairo092,Airport Street,True,True,RETTRIEv2
+cairo093,The Glass Walk,True,True,RETTRIEv2
+cairo093,Al Azbakiyya,False,False,RETTRIEv2
+cairo094,Bolak Al Dakrour,False,True,RETTRIEv2
+cairo095,Keops Piramidi,False,False,RETTRIEv2
+cairo097,Port Said Square,True,True,RETTRIEv2
+cairo098,Madrasa and Mausoleum of al-Salih Najm al-Din Ayyub,False,False,RETTRIEv2
+cairo100,Al Anwar and Eshash Al Baroud,True,True,RETTRIEv2
+cairo101,Al Mo'asasa Square,False,False,RETTRIEv2
+cairo101,Mosque of Sultan Al-Ashraf Barsbay,True,True,RETTRIEv2
+cairo102,Al Gamea Sq.,False,False,RETTRIEv2
+cairo102,Samir Wahba Mosque,True,True,RETTRIEv2
+cairo103,Hafsa Mosque,False,False,RETTRIEv2
+cairo103,Al Firdous Buildings,False,True,RETTRIEv2
+cairo104,Hafsa Mosque,True,True,RETTRIEv2
+cairo105,Mohamed Mahmoud Khalil Museum,True,True,RETTRIEv2
+cairo105,Church of the Archangels,True,True,RETTRIEv2
+cairo106,Saint Mary Church,True,True,RETTRIEv2
+cairo108,Al Shahid Gaber Salah Gaber Street,True,True,RETTRIEv2
+cairo109,Quartz Group,True,True,RETTRIEv2
+cairo110,Naguib Mahfouz Axis,True,True,RETTRIEv2
+cairo111,The Cave Church,True,True,RETTRIEv2
+cairo112,Extension Ramsis Street,False,False,RETTRIEv2
+cairo112,Al-Azhar Park,True,True,RETTRIEv2
+cairo113,Al Tayaran Tunnel,False,False,RETTRIEv2
+cairo114,Almaza,False,False,RETTRIEv2
+cairo115,Archangels Greek Orthodox Church,True,True,RETTRIEv2
+cairo116,Mahmasha,True,True,RETTRIEv2
+cairo116,Al Safarat District,True,True,RETTRIEv2
+cairo117,Church of The Martyrs St Abo Sefein and St Demiana,False,False,RETTRIEv2
+cairo118,Masraf Church Street,True,True,RETTRIEv2
+cairo119,Al Tabbakh Mosque,True,True,RETTRIEv2
+cairo119,Zamalik,True,True,RETTRIEv2
+cairo120,Barbarossa Castle,True,True,RETTRIEv2
+cairo120,Sidi Madin,True,True,RETTRIEv2
+cairo121,Teraa Al Nahas Street,False,False,RETTRIEv2
+cairo122,Mosque of Sultan al-Muayyad Shaykh,False,False,RETTRIEv2
+cairo123,Al Ahram Tunnel,False,False,RETTRIEv2
+cairo123,Mostorod Al Qadim Road,False,False,RETTRIEv2
+cairo124,Presidential Artillery Buildings,True,True,RETTRIEv2
+cairo124,Wasef Ghali Basha Street,True,True,RETTRIEv2
+cairo125,Al Daght Al Eali Street,True,True,RETTRIEv2
+cairo126,Archangels Greek Orthodox Church,True,True,RETTRIEv2
+cairo127,Hadaek Al Qobba Street,True,True,RETTRIEv2
+cairo128,Al Halabi Square,True,True,RETTRIEv2
+cairo129,Keops Piramidi,True,True,RETTRIEv2
+cairo130,Om Khenan Village,True,True,RETTRIEv2
+cairo132,Al Khalig Al Masry Street,False,False,RETTRIEv2
+cairo132,Al Teraa Eastern Street,True,True,RETTRIEv2
+cairo133,Archangel Michael Church Toson,False,True,RETTRIEv2
+cairo134,Al Abageyya,False,False,RETTRIEv2
+cairo134,Intelligence Buildings Qubba 2,True,True,RETTRIEv2
+cairo136,Mahrousa Mosque,True,True,RETTRIEv2
+cairo137,Al Batal Street,True,True,RETTRIEv2
+cairo138,Al Naam Al Qadim Square,True,True,RETTRIEv2
+cairo138,Nomad Gallery - Zamalek Main Branch,True,True,RETTRIEv2
+cairo140,Barbarossa Castle,True,True,RETTRIEv2
+cairo141,Cementerio Copto Santa Maria,True,True,RETTRIEv2
+cairo142,St. Mark Maadi Villa,False,False,RETTRIEv2
+cairo143,Saint Mercurius Church in Coptic Cairo,True,True,RETTRIEv2
+cairo144,El Sadat House,False,False,RETTRIEv2
+cairo145,Al Sheikh Mohamed Metwali Al Shaarawy Street,True,True,RETTRIEv2
+cairo146,Ciudadela de El Cairo,True,True,RETTRIEv2
+cairo147,Masr Al-Qadima,True,True,RETTRIEv2
+cairo149,Al Daght Al Aali Street,True,True,RETTRIEv2
+cairo149,Tosoun,False,False,RETTRIEv2
+cairo000,El Khawas,True,True,RETTRIEv2_snr5
+cairo001,Al Doctor Handusah Street,True,True,RETTRIEv2_snr5
+cairo001,Al Tayaran Street,False,False,RETTRIEv2_snr5
+cairo002,Al Wahat Road,True,True,RETTRIEv2_snr5
+cairo002,St. Mary Church Faggala,True,True,RETTRIEv2_snr5
+cairo003,El Sheikh Mubarak,True,True,RETTRIEv2_snr5
+cairo004,Archangel Michael Church Toson,True,True,RETTRIEv2_snr5
+cairo004,GEM Experience,True,True,RETTRIEv2_snr5
+cairo005,Petrified Forest Reserve,True,True,RETTRIEv2_snr5
+cairo006,Al Khalifa Al Qaher Street,False,False,RETTRIEv2_snr5
+cairo007,Al Wehda Square,True,True,RETTRIEv2_snr5
+cairo007,Al Cornish Street,True,True,RETTRIEv2_snr5
+cairo008,Ten Area,False,False,RETTRIEv2_snr5
+cairo009,Meet Okba,False,False,RETTRIEv2_snr5
+cairo010,The Most Holy Theotokos Heliopolis,True,True,RETTRIEv2_snr5
+cairo011,Al Qawmeya Al Arabiya Street,True,True,RETTRIEv2_snr5
+cairo011,Cairo International Airport Museum,True,True,RETTRIEv2_snr5
+cairo012,Maarouf,False,False,RETTRIEv2_snr5
+cairo016,Tahya Misr bridge,False,False,RETTRIEv2_snr5
+cairo016,Celia - The New Capital by Talaat Mostafa Group,False,False,RETTRIEv2_snr5
+cairo018,Hadaiq el Qubbah,True,True,RETTRIEv2_snr5
+cairo019,Cinema Area,True,True,RETTRIEv2_snr5
+cairo020,Soliman Basha Mosque,False,False,RETTRIEv2_snr5
+cairo020,Bin Al Ganayen,True,True,RETTRIEv2_snr5
+cairo021,Al Helmia Al Gadid Bridge,True,True,RETTRIEv2_snr5
+cairo021,Manyal,False,False,RETTRIEv2_snr5
+cairo022,Kornish Al Ahram Street,True,True,RETTRIEv2_snr5
+cairo025,Al Helmia Al Gadid Bridge,True,True,RETTRIEv2_snr5
+cairo027,Awlad Alam,True,True,RETTRIEv2_snr5
+cairo027,Darb El Husr,False,False,RETTRIEv2_snr5
+cairo028,El Fagala,True,True,RETTRIEv2_snr5
+cairo029,Dondon Park,True,True,RETTRIEv2_snr5
+cairo030,Mahrousa Mosque,False,False,RETTRIEv2_snr5
+cairo030,Madrasa and Mausoleum of al-Salih Najm al-Din Ayyub,False,False,RETTRIEv2_snr5
+cairo032,Mosque Taghri Bardi,True,True,RETTRIEv2_snr5
+cairo037,Al-Ghannamiyya,False,False,RETTRIEv2_snr5
+cairo038,St. Catherine Syrian Catholic Church,True,True,RETTRIEv2_snr5
+cairo038,Al Qattamya Road,True,True,RETTRIEv2_snr5
+cairo039,Ismail Abaza Street,True,True,RETTRIEv2_snr5
+cairo040,El Sheikh Mubarak,False,False,RETTRIEv2_snr5
+cairo041,El Amin Planet,True,True,RETTRIEv2_snr5
+cairo044,St. Catherine Syrian Catholic Church,False,False,RETTRIEv2_snr5
+cairo044,Al-Hussein Mosque,True,True,RETTRIEv2_snr5
+cairo045,El Shams Club Mosque,True,True,RETTRIEv2_snr5
+cairo046,Mosque Alwalidayn,True,True,RETTRIEv2_snr5
+cairo046,El Helmeya,True,True,RETTRIEv2_snr5
+cairo047,Ali Pasha Ibrahim Street,True,True,RETTRIEv2_snr5
+cairo048,Al Tabbakh Mosque,True,True,RETTRIEv2_snr5
+cairo049,Hesham Labib,False,False,RETTRIEv2_snr5
+cairo049,Hassn Al Anwar Al Qebly Street,False,False,RETTRIEv2_snr5
+cairo050,El Hanafy,False,False,RETTRIEv2_snr5
+cairo053,Boulak,False,False,RETTRIEv2_snr5
+cairo054,Masjid Al -Azhar .Cairo .Egypt,True,True,RETTRIEv2_snr5
+cairo055,Abbas Bridge,True,True,RETTRIEv2_snr5
+cairo056,Marina City Compound,True,True,RETTRIEv2_snr5
+cairo058,IL CAMPO,False,False,RETTRIEv2_snr5
+cairo059,El Obour Buildings,True,True,RETTRIEv2_snr5
+cairo060,El Toob El Ramly,False,True,RETTRIEv2_snr5
+cairo062,Al Abbasseya Al Qibliyya B,False,False,RETTRIEv2_snr5
+cairo063,Al Masanei Street,True,True,RETTRIEv2_snr5
+cairo063,Tomb of Nefertaubtah,True,True,RETTRIEv2_snr5
+cairo064,Mazhar Botanic Garden,True,True,RETTRIEv2_snr5
+cairo065,Golden Gates,True,True,RETTRIEv2_snr5
+cairo066,Al Zaweya Bridge,True,True,RETTRIEv2_snr5
+cairo067,Masjed Al Rahman,True,True,RETTRIEv2_snr5
+cairo068,Tahrir,False,False,RETTRIEv2_snr5
+cairo069,Hassan Ibn Thabet Street,True,True,RETTRIEv2_snr5
+cairo070,Al-Ismailia Square,False,True,RETTRIEv2_snr5
+cairo070,Monsha'et Al Bakary City,True,True,RETTRIEv2_snr5
+cairo072,Intelligence Buildings Qubba 2,True,True,RETTRIEv2_snr5
+cairo072,Al Kofour and Saei Al Bahr,False,True,RETTRIEv2_snr5
+cairo073,El Obour Buildings,True,True,RETTRIEv2_snr5
+cairo074,Abd El Razak El Sanhouri Bridge,True,True,RETTRIEv2_snr5
+cairo074,Cairo International Airport Museum,True,True,RETTRIEv2_snr5
+cairo075,Nine East,True,True,RETTRIEv2_snr5
+cairo075,Wisma Sultan Muhammad V,True,True,RETTRIEv2_snr5
+cairo076,El Amin Planet,True,True,RETTRIEv2_snr5
+cairo077,Wadi Degla Kida Area,True,True,RETTRIEv2_snr5
+cairo077,Golden Gates,True,True,RETTRIEv2_snr5
+cairo078,Wadi Degla Compound,True,True,RETTRIEv2_snr5
+cairo078,Mosque of Amir al-Maridani,True,True,RETTRIEv2_snr5
+cairo079,Egito Otomano,False,False,RETTRIEv2_snr5
+cairo081,Qasr Al-Nile,True,True,RETTRIEv2_snr5
+cairo083,St. Catherine Syrian Catholic Church,True,True,RETTRIEv2_snr5
+cairo083,Wiggly Jungle,True,True,RETTRIEv2_snr5
+cairo086,Al-Ahram,False,False,RETTRIEv2_snr5
+cairo086,Al Thawra Tunnel,True,True,RETTRIEv2_snr5
+cairo087,Sky City,True,True,RETTRIEv2_snr5
+cairo087,Queen Safiyya Mosque,False,False,RETTRIEv2_snr5
+cairo088,Al-Manawat,False,False,RETTRIEv2_snr5
+cairo089,Badr Towers,False,False,RETTRIEv2_snr5
+cairo090,Police Mosque,True,True,RETTRIEv2_snr5
+cairo090,Al Azbakiyya,False,False,RETTRIEv2_snr5
+cairo091,Al Basatine,False,False,RETTRIEv2_snr5
+cairo092,Airport Street,True,True,RETTRIEv2_snr5
+cairo093,The Glass Walk,True,True,RETTRIEv2_snr5
+cairo093,Al Azbakiyya,False,False,RETTRIEv2_snr5
+cairo094,Bolak Al Dakrour,False,True,RETTRIEv2_snr5
+cairo095,Keops Piramidi,False,False,RETTRIEv2_snr5
+cairo097,Port Said Square,True,True,RETTRIEv2_snr5
+cairo098,Madrasa and Mausoleum of al-Salih Najm al-Din Ayyub,False,False,RETTRIEv2_snr5
+cairo100,Al Anwar and Eshash Al Baroud,True,True,RETTRIEv2_snr5
+cairo101,Al Mo'asasa Square,False,False,RETTRIEv2_snr5
+cairo101,Mosque of Sultan Al-Ashraf Barsbay,True,True,RETTRIEv2_snr5
+cairo102,Al Gamea Sq.,False,False,RETTRIEv2_snr5
+cairo102,Samir Wahba Mosque,True,True,RETTRIEv2_snr5
+cairo103,Hafsa Mosque,False,False,RETTRIEv2_snr5
+cairo103,Al Firdous Buildings,False,True,RETTRIEv2_snr5
+cairo104,Hafsa Mosque,True,True,RETTRIEv2_snr5
+cairo105,Mohamed Mahmoud Khalil Museum,False,False,RETTRIEv2_snr5
+cairo105,Church of the Archangels,True,True,RETTRIEv2_snr5
+cairo106,Saint Mary Church,False,False,RETTRIEv2_snr5
+cairo108,Al Shahid Gaber Salah Gaber Street,True,True,RETTRIEv2_snr5
+cairo109,Quartz Group,True,True,RETTRIEv2_snr5
+cairo110,Naguib Mahfouz Axis,True,True,RETTRIEv2_snr5
+cairo111,The Cave Church,True,True,RETTRIEv2_snr5
+cairo112,Extension Ramsis Street,False,True,RETTRIEv2_snr5
+cairo112,Al-Azhar Park,False,False,RETTRIEv2_snr5
+cairo113,Al Tayaran Tunnel,False,False,RETTRIEv2_snr5
+cairo114,Almaza,False,False,RETTRIEv2_snr5
+cairo115,Archangels Greek Orthodox Church,True,True,RETTRIEv2_snr5
+cairo116,Mahmasha,False,False,RETTRIEv2_snr5
+cairo116,Al Safarat District,True,True,RETTRIEv2_snr5
+cairo117,Church of The Martyrs St Abo Sefein and St Demiana,False,False,RETTRIEv2_snr5
+cairo118,Masraf Church Street,True,True,RETTRIEv2_snr5
+cairo119,Al Tabbakh Mosque,True,True,RETTRIEv2_snr5
+cairo119,Zamalik,False,False,RETTRIEv2_snr5
+cairo120,Barbarossa Castle,True,True,RETTRIEv2_snr5
+cairo120,Sidi Madin,False,False,RETTRIEv2_snr5
+cairo121,Teraa Al Nahas Street,False,False,RETTRIEv2_snr5
+cairo122,Mosque of Sultan al-Muayyad Shaykh,True,True,RETTRIEv2_snr5
+cairo123,Al Ahram Tunnel,False,False,RETTRIEv2_snr5
+cairo123,Mostorod Al Qadim Road,False,False,RETTRIEv2_snr5
+cairo124,Presidential Artillery Buildings,True,True,RETTRIEv2_snr5
+cairo124,Wasef Ghali Basha Street,False,False,RETTRIEv2_snr5
+cairo125,Al Daght Al Eali Street,True,True,RETTRIEv2_snr5
+cairo126,Archangels Greek Orthodox Church,True,True,RETTRIEv2_snr5
+cairo127,Hadaek Al Qobba Street,False,True,RETTRIEv2_snr5
+cairo128,Al Halabi Square,True,True,RETTRIEv2_snr5
+cairo129,Keops Piramidi,False,False,RETTRIEv2_snr5
+cairo130,Om Khenan Village,True,True,RETTRIEv2_snr5
+cairo132,Al Khalig Al Masry Street,False,True,RETTRIEv2_snr5
+cairo132,Al Teraa Eastern Street,True,True,RETTRIEv2_snr5
+cairo133,Archangel Michael Church Toson,False,False,RETTRIEv2_snr5
+cairo134,Al Abageyya,False,False,RETTRIEv2_snr5
+cairo134,Intelligence Buildings Qubba 2,False,False,RETTRIEv2_snr5
+cairo136,Mahrousa Mosque,True,True,RETTRIEv2_snr5
+cairo137,Al Batal Street,True,True,RETTRIEv2_snr5
+cairo138,Al Naam Al Qadim Square,True,True,RETTRIEv2_snr5
+cairo138,Nomad Gallery - Zamalek Main Branch,False,True,RETTRIEv2_snr5
+cairo140,Barbarossa Castle,True,True,RETTRIEv2_snr5
+cairo141,Cementerio Copto Santa Maria,False,False,RETTRIEv2_snr5
+cairo142,St. Mark Maadi Villa,False,False,RETTRIEv2_snr5
+cairo143,Saint Mercurius Church in Coptic Cairo,True,True,RETTRIEv2_snr5
+cairo144,El Sadat House,True,True,RETTRIEv2_snr5
+cairo145,Al Sheikh Mohamed Metwali Al Shaarawy Street,True,True,RETTRIEv2_snr5
+cairo146,Ciudadela de El Cairo,True,True,RETTRIEv2_snr5
+cairo147,Masr Al-Qadima,True,True,RETTRIEv2_snr5
+cairo149,Al Daght Al Aali Street,False,False,RETTRIEv2_snr5
+cairo149,Tosoun,False,False,RETTRIEv2_snr5
+cairo000,El Khawas,True,True,RETTRIEv4
+cairo001,Al Doctor Handusah Street,True,True,RETTRIEv4
+cairo001,Al Tayaran Street,False,False,RETTRIEv4
+cairo002,Al Wahat Road,True,True,RETTRIEv4
+cairo002,St. Mary Church Faggala,True,True,RETTRIEv4
+cairo003,El Sheikh Mubarak,True,True,RETTRIEv4
+cairo004,Archangel Michael Church Toson,True,True,RETTRIEv4
+cairo004,GEM Experience,True,True,RETTRIEv4
+cairo005,Petrified Forest Reserve,True,True,RETTRIEv4
+cairo006,Al Khalifa Al Qaher Street,False,False,RETTRIEv4
+cairo007,Al Wehda Square,True,True,RETTRIEv4
+cairo007,Al Cornish Street,True,True,RETTRIEv4
+cairo008,Ten Area,False,False,RETTRIEv4
+cairo009,Meet Okba,False,True,RETTRIEv4
+cairo010,The Most Holy Theotokos Heliopolis,True,True,RETTRIEv4
+cairo011,Al Qawmeya Al Arabiya Street,True,True,RETTRIEv4
+cairo011,Cairo International Airport Museum,True,True,RETTRIEv4
+cairo012,Maarouf,True,True,RETTRIEv4
+cairo016,Tahya Misr bridge,True,True,RETTRIEv4
+cairo016,Celia - The New Capital by Talaat Mostafa Group,False,False,RETTRIEv4
+cairo018,Hadaiq el Qubbah,True,True,RETTRIEv4
+cairo019,Cinema Area,True,True,RETTRIEv4
+cairo020,Soliman Basha Mosque,True,True,RETTRIEv4
+cairo020,Bin Al Ganayen,True,True,RETTRIEv4
+cairo021,Al Helmia Al Gadid Bridge,True,True,RETTRIEv4
+cairo021,Manyal,False,False,RETTRIEv4
+cairo022,Kornish Al Ahram Street,True,True,RETTRIEv4
+cairo025,Al Helmia Al Gadid Bridge,True,True,RETTRIEv4
+cairo027,Awlad Alam,False,False,RETTRIEv4
+cairo027,Darb El Husr,False,False,RETTRIEv4
+cairo028,El Fagala,True,True,RETTRIEv4
+cairo029,Dondon Park,True,True,RETTRIEv4
+cairo030,Mahrousa Mosque,False,False,RETTRIEv4
+cairo030,Madrasa and Mausoleum of al-Salih Najm al-Din Ayyub,False,False,RETTRIEv4
+cairo032,Mosque Taghri Bardi,False,False,RETTRIEv4
+cairo037,Al-Ghannamiyya,True,True,RETTRIEv4
+cairo038,St. Catherine Syrian Catholic Church,True,True,RETTRIEv4
+cairo038,Al Qattamya Road,True,True,RETTRIEv4
+cairo039,Ismail Abaza Street,True,True,RETTRIEv4
+cairo040,El Sheikh Mubarak,False,False,RETTRIEv4
+cairo041,El Amin Planet,True,True,RETTRIEv4
+cairo044,St. Catherine Syrian Catholic Church,True,True,RETTRIEv4
+cairo044,Al-Hussein Mosque,True,True,RETTRIEv4
+cairo045,El Shams Club Mosque,True,True,RETTRIEv4
+cairo046,Mosque Alwalidayn,False,False,RETTRIEv4
+cairo046,El Helmeya,True,True,RETTRIEv4
+cairo047,Ali Pasha Ibrahim Street,True,True,RETTRIEv4
+cairo048,Al Tabbakh Mosque,True,True,RETTRIEv4
+cairo049,Hesham Labib,True,True,RETTRIEv4
+cairo049,Hassn Al Anwar Al Qebly Street,True,True,RETTRIEv4
+cairo050,El Hanafy,True,True,RETTRIEv4
+cairo053,Boulak,False,False,RETTRIEv4
+cairo054,Masjid Al -Azhar .Cairo .Egypt,True,True,RETTRIEv4
+cairo055,Abbas Bridge,True,True,RETTRIEv4
+cairo056,Marina City Compound,True,True,RETTRIEv4
+cairo058,IL CAMPO,True,True,RETTRIEv4
+cairo059,El Obour Buildings,True,True,RETTRIEv4
+cairo060,El Toob El Ramly,False,True,RETTRIEv4
+cairo062,Al Abbasseya Al Qibliyya B,False,False,RETTRIEv4
+cairo063,Al Masanei Street,True,True,RETTRIEv4
+cairo063,Tomb of Nefertaubtah,True,True,RETTRIEv4
+cairo064,Mazhar Botanic Garden,True,True,RETTRIEv4
+cairo065,Golden Gates,True,True,RETTRIEv4
+cairo066,Al Zaweya Bridge,True,True,RETTRIEv4
+cairo067,Masjed Al Rahman,True,True,RETTRIEv4
+cairo068,Tahrir,False,False,RETTRIEv4
+cairo069,Hassan Ibn Thabet Street,True,True,RETTRIEv4
+cairo070,Al-Ismailia Square,False,True,RETTRIEv4
+cairo070,Monsha'et Al Bakary City,False,False,RETTRIEv4
+cairo072,Intelligence Buildings Qubba 2,True,True,RETTRIEv4
+cairo072,Al Kofour and Saei Al Bahr,False,True,RETTRIEv4
+cairo073,El Obour Buildings,True,True,RETTRIEv4
+cairo074,Abd El Razak El Sanhouri Bridge,False,True,RETTRIEv4
+cairo074,Cairo International Airport Museum,True,True,RETTRIEv4
+cairo075,Nine East,False,False,RETTRIEv4
+cairo075,Wisma Sultan Muhammad V,True,True,RETTRIEv4
+cairo076,El Amin Planet,True,True,RETTRIEv4
+cairo077,Wadi Degla Kida Area,True,True,RETTRIEv4
+cairo077,Golden Gates,True,True,RETTRIEv4
+cairo078,Wadi Degla Compound,True,True,RETTRIEv4
+cairo078,Mosque of Amir al-Maridani,True,True,RETTRIEv4
+cairo079,Egito Otomano,False,False,RETTRIEv4
+cairo081,Qasr Al-Nile,True,True,RETTRIEv4
+cairo083,St. Catherine Syrian Catholic Church,False,False,RETTRIEv4
+cairo083,Wiggly Jungle,True,True,RETTRIEv4
+cairo086,Al-Ahram,False,False,RETTRIEv4
+cairo086,Al Thawra Tunnel,True,True,RETTRIEv4
+cairo087,Sky City,True,True,RETTRIEv4
+cairo087,Queen Safiyya Mosque,True,True,RETTRIEv4
+cairo088,Al-Manawat,False,True,RETTRIEv4
+cairo089,Badr Towers,False,False,RETTRIEv4
+cairo090,Police Mosque,True,True,RETTRIEv4
+cairo090,Al Azbakiyya,False,False,RETTRIEv4
+cairo091,Al Basatine,False,False,RETTRIEv4
+cairo092,Airport Street,True,True,RETTRIEv4
+cairo093,The Glass Walk,True,True,RETTRIEv4
+cairo093,Al Azbakiyya,False,False,RETTRIEv4
+cairo094,Bolak Al Dakrour,False,True,RETTRIEv4
+cairo095,Keops Piramidi,False,False,RETTRIEv4
+cairo097,Port Said Square,True,True,RETTRIEv4
+cairo098,Madrasa and Mausoleum of al-Salih Najm al-Din Ayyub,False,False,RETTRIEv4
+cairo100,Al Anwar and Eshash Al Baroud,True,True,RETTRIEv4
+cairo101,Al Mo'asasa Square,False,False,RETTRIEv4
+cairo101,Mosque of Sultan Al-Ashraf Barsbay,True,True,RETTRIEv4
+cairo102,Al Gamea Sq.,False,False,RETTRIEv4
+cairo102,Samir Wahba Mosque,True,True,RETTRIEv4
+cairo103,Hafsa Mosque,False,False,RETTRIEv4
+cairo103,Al Firdous Buildings,False,True,RETTRIEv4
+cairo104,Hafsa Mosque,True,True,RETTRIEv4
+cairo105,Mohamed Mahmoud Khalil Museum,True,True,RETTRIEv4
+cairo105,Church of the Archangels,True,True,RETTRIEv4
+cairo106,Saint Mary Church,True,True,RETTRIEv4
+cairo108,Al Shahid Gaber Salah Gaber Street,True,True,RETTRIEv4
+cairo109,Quartz Group,True,True,RETTRIEv4
+cairo110,Naguib Mahfouz Axis,True,True,RETTRIEv4
+cairo111,The Cave Church,True,True,RETTRIEv4
+cairo112,Extension Ramsis Street,False,False,RETTRIEv4
+cairo112,Al-Azhar Park,True,True,RETTRIEv4
+cairo113,Al Tayaran Tunnel,False,False,RETTRIEv4
+cairo114,Almaza,False,False,RETTRIEv4
+cairo115,Archangels Greek Orthodox Church,True,True,RETTRIEv4
+cairo116,Mahmasha,True,True,RETTRIEv4
+cairo116,Al Safarat District,True,True,RETTRIEv4
+cairo117,Church of The Martyrs St Abo Sefein and St Demiana,False,False,RETTRIEv4
+cairo118,Masraf Church Street,True,True,RETTRIEv4
+cairo119,Al Tabbakh Mosque,True,True,RETTRIEv4
+cairo119,Zamalik,True,True,RETTRIEv4
+cairo120,Barbarossa Castle,True,True,RETTRIEv4
+cairo120,Sidi Madin,True,True,RETTRIEv4
+cairo121,Teraa Al Nahas Street,False,False,RETTRIEv4
+cairo122,Mosque of Sultan al-Muayyad Shaykh,False,False,RETTRIEv4
+cairo123,Al Ahram Tunnel,False,False,RETTRIEv4
+cairo123,Mostorod Al Qadim Road,False,False,RETTRIEv4
+cairo124,Presidential Artillery Buildings,True,True,RETTRIEv4
+cairo124,Wasef Ghali Basha Street,True,True,RETTRIEv4
+cairo125,Al Daght Al Eali Street,True,True,RETTRIEv4
+cairo126,Archangels Greek Orthodox Church,True,True,RETTRIEv4
+cairo127,Hadaek Al Qobba Street,True,True,RETTRIEv4
+cairo128,Al Halabi Square,True,True,RETTRIEv4
+cairo129,Keops Piramidi,True,True,RETTRIEv4
+cairo130,Om Khenan Village,True,True,RETTRIEv4
+cairo132,Al Khalig Al Masry Street,False,False,RETTRIEv4
+cairo132,Al Teraa Eastern Street,True,True,RETTRIEv4
+cairo133,Archangel Michael Church Toson,False,True,RETTRIEv4
+cairo134,Al Abageyya,False,False,RETTRIEv4
+cairo134,Intelligence Buildings Qubba 2,True,True,RETTRIEv4
+cairo136,Mahrousa Mosque,True,True,RETTRIEv4
+cairo137,Al Batal Street,True,True,RETTRIEv4
+cairo138,Al Naam Al Qadim Square,True,True,RETTRIEv4
+cairo138,Nomad Gallery - Zamalek Main Branch,True,True,RETTRIEv4
+cairo140,Barbarossa Castle,True,True,RETTRIEv4
+cairo141,Cementerio Copto Santa Maria,True,True,RETTRIEv4
+cairo142,St. Mark Maadi Villa,False,False,RETTRIEv4
+cairo143,Saint Mercurius Church in Coptic Cairo,True,True,RETTRIEv4
+cairo144,El Sadat House,False,False,RETTRIEv4
+cairo145,Al Sheikh Mohamed Metwali Al Shaarawy Street,True,True,RETTRIEv4
+cairo146,Ciudadela de El Cairo,True,True,RETTRIEv4
+cairo147,Masr Al-Qadima,True,True,RETTRIEv4
+cairo149,Al Daght Al Aali Street,True,True,RETTRIEv4
+cairo149,Tosoun,False,False,RETTRIEv4
+cairo000,El Khawas,True,True,RETv2
+cairo001,Al Doctor Handusah Street,True,True,RETv2
+cairo001,Al Tayaran Street,False,False,RETv2
+cairo002,Al Wahat Road,True,True,RETv2
+cairo002,St. Mary Church Faggala,True,True,RETv2
+cairo003,El Sheikh Mubarak,True,True,RETv2
+cairo004,Archangel Michael Church Toson,True,True,RETv2
+cairo004,GEM Experience,True,True,RETv2
+cairo005,Petrified Forest Reserve,True,True,RETv2
+cairo006,Al Khalifa Al Qaher Street,False,False,RETv2
+cairo007,Al Wehda Square,True,True,RETv2
+cairo007,Al Cornish Street,True,True,RETv2
+cairo008,Ten Area,False,False,RETv2
+cairo009,Meet Okba,False,True,RETv2
+cairo010,The Most Holy Theotokos Heliopolis,True,True,RETv2
+cairo011,Al Qawmeya Al Arabiya Street,True,True,RETv2
+cairo011,Cairo International Airport Museum,True,True,RETv2
+cairo012,Maarouf,True,True,RETv2
+cairo016,Tahya Misr bridge,True,True,RETv2
+cairo016,Celia - The New Capital by Talaat Mostafa Group,False,False,RETv2
+cairo018,Hadaiq el Qubbah,True,True,RETv2
+cairo019,Cinema Area,True,True,RETv2
+cairo020,Soliman Basha Mosque,True,True,RETv2
+cairo020,Bin Al Ganayen,True,True,RETv2
+cairo021,Al Helmia Al Gadid Bridge,True,True,RETv2
+cairo021,Manyal,False,False,RETv2
+cairo022,Kornish Al Ahram Street,True,True,RETv2
+cairo025,Al Helmia Al Gadid Bridge,True,True,RETv2
+cairo027,Awlad Alam,False,False,RETv2
+cairo027,Darb El Husr,False,False,RETv2
+cairo028,El Fagala,True,True,RETv2
+cairo029,Dondon Park,True,True,RETv2
+cairo030,Mahrousa Mosque,False,False,RETv2
+cairo030,Madrasa and Mausoleum of al-Salih Najm al-Din Ayyub,False,False,RETv2
+cairo032,Mosque Taghri Bardi,False,False,RETv2
+cairo037,Al-Ghannamiyya,True,True,RETv2
+cairo038,St. Catherine Syrian Catholic Church,True,True,RETv2
+cairo038,Al Qattamya Road,True,True,RETv2
+cairo039,Ismail Abaza Street,True,True,RETv2
+cairo040,El Sheikh Mubarak,False,False,RETv2
+cairo041,El Amin Planet,True,True,RETv2
+cairo044,St. Catherine Syrian Catholic Church,True,True,RETv2
+cairo044,Al-Hussein Mosque,True,True,RETv2
+cairo045,El Shams Club Mosque,True,True,RETv2
+cairo046,Mosque Alwalidayn,False,False,RETv2
+cairo046,El Helmeya,True,True,RETv2
+cairo047,Ali Pasha Ibrahim Street,True,True,RETv2
+cairo048,Al Tabbakh Mosque,True,True,RETv2
+cairo049,Hesham Labib,True,True,RETv2
+cairo049,Hassn Al Anwar Al Qebly Street,False,True,RETv2
+cairo050,El Hanafy,True,True,RETv2
+cairo053,Boulak,False,False,RETv2
+cairo054,Masjid Al -Azhar .Cairo .Egypt,True,True,RETv2
+cairo055,Abbas Bridge,True,True,RETv2
+cairo056,Marina City Compound,True,True,RETv2
+cairo058,IL CAMPO,True,True,RETv2
+cairo059,El Obour Buildings,True,True,RETv2
+cairo060,El Toob El Ramly,False,True,RETv2
+cairo062,Al Abbasseya Al Qibliyya B,False,False,RETv2
+cairo063,Al Masanei Street,True,True,RETv2
+cairo063,Tomb of Nefertaubtah,True,True,RETv2
+cairo064,Mazhar Botanic Garden,True,True,RETv2
+cairo065,Golden Gates,True,True,RETv2
+cairo066,Al Zaweya Bridge,True,True,RETv2
+cairo067,Masjed Al Rahman,False,True,RETv2
+cairo068,Tahrir,False,False,RETv2
+cairo069,Hassan Ibn Thabet Street,True,True,RETv2
+cairo070,Al-Ismailia Square,False,True,RETv2
+cairo070,Monsha'et Al Bakary City,False,False,RETv2
+cairo072,Intelligence Buildings Qubba 2,True,True,RETv2
+cairo072,Al Kofour and Saei Al Bahr,False,True,RETv2
+cairo073,El Obour Buildings,True,True,RETv2
+cairo074,Abd El Razak El Sanhouri Bridge,True,True,RETv2
+cairo074,Cairo International Airport Museum,True,True,RETv2
+cairo075,Nine East,False,False,RETv2
+cairo075,Wisma Sultan Muhammad V,True,True,RETv2
+cairo076,El Amin Planet,True,True,RETv2
+cairo077,Wadi Degla Kida Area,True,True,RETv2
+cairo077,Golden Gates,True,True,RETv2
+cairo078,Wadi Degla Compound,True,True,RETv2
+cairo078,Mosque of Amir al-Maridani,True,True,RETv2
+cairo079,Egito Otomano,False,False,RETv2
+cairo081,Qasr Al-Nile,True,True,RETv2
+cairo083,St. Catherine Syrian Catholic Church,False,False,RETv2
+cairo083,Wiggly Jungle,True,True,RETv2
+cairo086,Al-Ahram,False,False,RETv2
+cairo086,Al Thawra Tunnel,True,True,RETv2
+cairo087,Sky City,True,True,RETv2
+cairo087,Queen Safiyya Mosque,True,True,RETv2
+cairo088,Al-Manawat,False,True,RETv2
+cairo089,Badr Towers,False,False,RETv2
+cairo090,Police Mosque,True,True,RETv2
+cairo090,Al Azbakiyya,False,False,RETv2
+cairo091,Al Basatine,True,True,RETv2
+cairo092,Airport Street,True,True,RETv2
+cairo093,The Glass Walk,True,True,RETv2
+cairo093,Al Azbakiyya,False,False,RETv2
+cairo094,Bolak Al Dakrour,False,True,RETv2
+cairo095,Keops Piramidi,False,False,RETv2
+cairo097,Port Said Square,True,True,RETv2
+cairo098,Madrasa and Mausoleum of al-Salih Najm al-Din Ayyub,False,False,RETv2
+cairo100,Al Anwar and Eshash Al Baroud,True,True,RETv2
+cairo101,Al Mo'asasa Square,False,False,RETv2
+cairo101,Mosque of Sultan Al-Ashraf Barsbay,True,True,RETv2
+cairo102,Al Gamea Sq.,False,False,RETv2
+cairo102,Samir Wahba Mosque,True,True,RETv2
+cairo103,Hafsa Mosque,False,False,RETv2
+cairo103,Al Firdous Buildings,False,True,RETv2
+cairo104,Hafsa Mosque,True,True,RETv2
+cairo105,Mohamed Mahmoud Khalil Museum,True,True,RETv2
+cairo105,Church of the Archangels,True,True,RETv2
+cairo106,Saint Mary Church,True,True,RETv2
+cairo108,Al Shahid Gaber Salah Gaber Street,True,True,RETv2
+cairo109,Quartz Group,True,True,RETv2
+cairo110,Naguib Mahfouz Axis,True,True,RETv2
+cairo111,The Cave Church,True,True,RETv2
+cairo112,Extension Ramsis Street,False,False,RETv2
+cairo112,Al-Azhar Park,True,True,RETv2
+cairo113,Al Tayaran Tunnel,False,False,RETv2
+cairo114,Almaza,False,False,RETv2
+cairo115,Archangels Greek Orthodox Church,True,True,RETv2
+cairo116,Mahmasha,True,True,RETv2
+cairo116,Al Safarat District,True,True,RETv2
+cairo117,Church of The Martyrs St Abo Sefein and St Demiana,False,False,RETv2
+cairo118,Masraf Church Street,True,True,RETv2
+cairo119,Al Tabbakh Mosque,True,True,RETv2
+cairo119,Zamalik,True,True,RETv2
+cairo120,Barbarossa Castle,True,True,RETv2
+cairo120,Sidi Madin,True,True,RETv2
+cairo121,Teraa Al Nahas Street,False,False,RETv2
+cairo122,Mosque of Sultan al-Muayyad Shaykh,False,False,RETv2
+cairo123,Al Ahram Tunnel,False,False,RETv2
+cairo123,Mostorod Al Qadim Road,False,False,RETv2
+cairo124,Presidential Artillery Buildings,True,True,RETv2
+cairo124,Wasef Ghali Basha Street,True,True,RETv2
+cairo125,Al Daght Al Eali Street,True,True,RETv2
+cairo126,Archangels Greek Orthodox Church,True,True,RETv2
+cairo127,Hadaek Al Qobba Street,True,True,RETv2
+cairo128,Al Halabi Square,True,True,RETv2
+cairo129,Keops Piramidi,True,True,RETv2
+cairo130,Om Khenan Village,True,True,RETv2
+cairo132,Al Khalig Al Masry Street,False,False,RETv2
+cairo132,Al Teraa Eastern Street,True,True,RETv2
+cairo133,Archangel Michael Church Toson,False,True,RETv2
+cairo134,Al Abageyya,False,False,RETv2
+cairo134,Intelligence Buildings Qubba 2,True,True,RETv2
+cairo136,Mahrousa Mosque,True,True,RETv2
+cairo137,Al Batal Street,True,True,RETv2
+cairo138,Al Naam Al Qadim Square,True,True,RETv2
+cairo138,Nomad Gallery - Zamalek Main Branch,True,True,RETv2
+cairo140,Barbarossa Castle,True,True,RETv2
+cairo141,Cementerio Copto Santa Maria,True,True,RETv2
+cairo142,St. Mark Maadi Villa,False,False,RETv2
+cairo143,Saint Mercurius Church in Coptic Cairo,True,True,RETv2
+cairo144,El Sadat House,False,False,RETv2
+cairo145,Al Sheikh Mohamed Metwali Al Shaarawy Street,False,True,RETv2
+cairo146,Ciudadela de El Cairo,True,True,RETv2
+cairo147,Masr Al-Qadima,True,True,RETv2
+cairo149,Al Daght Al Aali Street,False,True,RETv2
+cairo149,Tosoun,False,False,RETv2
+cairo000,El Khawas,True,True,RETv2_snr5
+cairo001,Al Doctor Handusah Street,True,True,RETv2_snr5
+cairo001,Al Tayaran Street,False,False,RETv2_snr5
+cairo002,Al Wahat Road,True,True,RETv2_snr5
+cairo002,St. Mary Church Faggala,True,True,RETv2_snr5
+cairo003,El Sheikh Mubarak,True,True,RETv2_snr5
+cairo004,Archangel Michael Church Toson,True,True,RETv2_snr5
+cairo004,GEM Experience,True,True,RETv2_snr5
+cairo005,Petrified Forest Reserve,True,True,RETv2_snr5
+cairo006,Al Khalifa Al Qaher Street,False,False,RETv2_snr5
+cairo007,Al Wehda Square,True,True,RETv2_snr5
+cairo007,Al Cornish Street,True,True,RETv2_snr5
+cairo008,Ten Area,False,False,RETv2_snr5
+cairo009,Meet Okba,False,False,RETv2_snr5
+cairo010,The Most Holy Theotokos Heliopolis,True,True,RETv2_snr5
+cairo011,Al Qawmeya Al Arabiya Street,True,True,RETv2_snr5
+cairo011,Cairo International Airport Museum,True,True,RETv2_snr5
+cairo012,Maarouf,False,False,RETv2_snr5
+cairo016,Tahya Misr bridge,False,False,RETv2_snr5
+cairo016,Celia - The New Capital by Talaat Mostafa Group,False,False,RETv2_snr5
+cairo018,Hadaiq el Qubbah,True,True,RETv2_snr5
+cairo019,Cinema Area,True,True,RETv2_snr5
+cairo020,Soliman Basha Mosque,False,False,RETv2_snr5
+cairo020,Bin Al Ganayen,True,True,RETv2_snr5
+cairo021,Al Helmia Al Gadid Bridge,True,True,RETv2_snr5
+cairo021,Manyal,False,False,RETv2_snr5
+cairo022,Kornish Al Ahram Street,True,True,RETv2_snr5
+cairo025,Al Helmia Al Gadid Bridge,True,True,RETv2_snr5
+cairo027,Awlad Alam,True,True,RETv2_snr5
+cairo027,Darb El Husr,False,False,RETv2_snr5
+cairo028,El Fagala,True,True,RETv2_snr5
+cairo029,Dondon Park,True,True,RETv2_snr5
+cairo030,Mahrousa Mosque,False,False,RETv2_snr5
+cairo030,Madrasa and Mausoleum of al-Salih Najm al-Din Ayyub,False,False,RETv2_snr5
+cairo032,Mosque Taghri Bardi,True,True,RETv2_snr5
+cairo037,Al-Ghannamiyya,False,False,RETv2_snr5
+cairo038,St. Catherine Syrian Catholic Church,True,True,RETv2_snr5
+cairo038,Al Qattamya Road,True,True,RETv2_snr5
+cairo039,Ismail Abaza Street,True,True,RETv2_snr5
+cairo040,El Sheikh Mubarak,False,False,RETv2_snr5
+cairo041,El Amin Planet,True,True,RETv2_snr5
+cairo044,St. Catherine Syrian Catholic Church,False,False,RETv2_snr5
+cairo044,Al-Hussein Mosque,True,True,RETv2_snr5
+cairo045,El Shams Club Mosque,True,True,RETv2_snr5
+cairo046,Mosque Alwalidayn,True,True,RETv2_snr5
+cairo046,El Helmeya,True,True,RETv2_snr5
+cairo047,Ali Pasha Ibrahim Street,True,True,RETv2_snr5
+cairo048,Al Tabbakh Mosque,True,True,RETv2_snr5
+cairo049,Hesham Labib,False,False,RETv2_snr5
+cairo049,Hassn Al Anwar Al Qebly Street,False,False,RETv2_snr5
+cairo050,El Hanafy,False,False,RETv2_snr5
+cairo053,Boulak,False,False,RETv2_snr5
+cairo054,Masjid Al -Azhar .Cairo .Egypt,True,True,RETv2_snr5
+cairo055,Abbas Bridge,True,True,RETv2_snr5
+cairo056,Marina City Compound,True,True,RETv2_snr5
+cairo058,IL CAMPO,False,False,RETv2_snr5
+cairo059,El Obour Buildings,True,True,RETv2_snr5
+cairo060,El Toob El Ramly,False,True,RETv2_snr5
+cairo062,Al Abbasseya Al Qibliyya B,False,False,RETv2_snr5
+cairo063,Al Masanei Street,True,True,RETv2_snr5
+cairo063,Tomb of Nefertaubtah,True,True,RETv2_snr5
+cairo064,Mazhar Botanic Garden,True,True,RETv2_snr5
+cairo065,Golden Gates,True,True,RETv2_snr5
+cairo066,Al Zaweya Bridge,True,True,RETv2_snr5
+cairo067,Masjed Al Rahman,False,True,RETv2_snr5
+cairo068,Tahrir,False,False,RETv2_snr5
+cairo069,Hassan Ibn Thabet Street,True,True,RETv2_snr5
+cairo070,Al-Ismailia Square,False,True,RETv2_snr5
+cairo070,Monsha'et Al Bakary City,True,True,RETv2_snr5
+cairo072,Intelligence Buildings Qubba 2,True,True,RETv2_snr5
+cairo072,Al Kofour and Saei Al Bahr,False,True,RETv2_snr5
+cairo073,El Obour Buildings,True,True,RETv2_snr5
+cairo074,Abd El Razak El Sanhouri Bridge,True,True,RETv2_snr5
+cairo074,Cairo International Airport Museum,True,True,RETv2_snr5
+cairo075,Nine East,True,True,RETv2_snr5
+cairo075,Wisma Sultan Muhammad V,True,True,RETv2_snr5
+cairo076,El Amin Planet,True,True,RETv2_snr5
+cairo077,Wadi Degla Kida Area,True,True,RETv2_snr5
+cairo077,Golden Gates,True,True,RETv2_snr5
+cairo078,Wadi Degla Compound,True,True,RETv2_snr5
+cairo078,Mosque of Amir al-Maridani,True,True,RETv2_snr5
+cairo079,Egito Otomano,False,False,RETv2_snr5
+cairo081,Qasr Al-Nile,True,True,RETv2_snr5
+cairo083,St. Catherine Syrian Catholic Church,True,True,RETv2_snr5
+cairo083,Wiggly Jungle,True,True,RETv2_snr5
+cairo086,Al-Ahram,False,False,RETv2_snr5
+cairo086,Al Thawra Tunnel,True,True,RETv2_snr5
+cairo087,Sky City,True,True,RETv2_snr5
+cairo087,Queen Safiyya Mosque,False,False,RETv2_snr5
+cairo088,Al-Manawat,False,False,RETv2_snr5
+cairo089,Badr Towers,False,False,RETv2_snr5
+cairo090,Police Mosque,True,True,RETv2_snr5
+cairo090,Al Azbakiyya,False,False,RETv2_snr5
+cairo091,Al Basatine,False,False,RETv2_snr5
+cairo092,Airport Street,True,True,RETv2_snr5
+cairo093,The Glass Walk,True,True,RETv2_snr5
+cairo093,Al Azbakiyya,False,False,RETv2_snr5
+cairo094,Bolak Al Dakrour,False,True,RETv2_snr5
+cairo095,Keops Piramidi,False,False,RETv2_snr5
+cairo097,Port Said Square,True,True,RETv2_snr5
+cairo098,Madrasa and Mausoleum of al-Salih Najm al-Din Ayyub,False,False,RETv2_snr5
+cairo100,Al Anwar and Eshash Al Baroud,True,True,RETv2_snr5
+cairo101,Al Mo'asasa Square,False,False,RETv2_snr5
+cairo101,Mosque of Sultan Al-Ashraf Barsbay,True,True,RETv2_snr5
+cairo102,Al Gamea Sq.,False,False,RETv2_snr5
+cairo102,Samir Wahba Mosque,True,True,RETv2_snr5
+cairo103,Hafsa Mosque,False,False,RETv2_snr5
+cairo103,Al Firdous Buildings,False,True,RETv2_snr5
+cairo104,Hafsa Mosque,True,True,RETv2_snr5
+cairo105,Mohamed Mahmoud Khalil Museum,False,False,RETv2_snr5
+cairo105,Church of the Archangels,True,True,RETv2_snr5
+cairo106,Saint Mary Church,False,False,RETv2_snr5
+cairo108,Al Shahid Gaber Salah Gaber Street,True,True,RETv2_snr5
+cairo109,Quartz Group,True,True,RETv2_snr5
+cairo110,Naguib Mahfouz Axis,True,True,RETv2_snr5
+cairo111,The Cave Church,True,True,RETv2_snr5
+cairo112,Extension Ramsis Street,False,True,RETv2_snr5
+cairo112,Al-Azhar Park,False,False,RETv2_snr5
+cairo113,Al Tayaran Tunnel,False,False,RETv2_snr5
+cairo114,Almaza,False,False,RETv2_snr5
+cairo115,Archangels Greek Orthodox Church,True,True,RETv2_snr5
+cairo116,Mahmasha,False,False,RETv2_snr5
+cairo116,Al Safarat District,True,True,RETv2_snr5
+cairo117,Church of The Martyrs St Abo Sefein and St Demiana,False,False,RETv2_snr5
+cairo118,Masraf Church Street,True,True,RETv2_snr5
+cairo119,Al Tabbakh Mosque,True,True,RETv2_snr5
+cairo119,Zamalik,False,False,RETv2_snr5
+cairo120,Barbarossa Castle,True,True,RETv2_snr5
+cairo120,Sidi Madin,False,False,RETv2_snr5
+cairo121,Teraa Al Nahas Street,False,False,RETv2_snr5
+cairo122,Mosque of Sultan al-Muayyad Shaykh,False,False,RETv2_snr5
+cairo123,Al Ahram Tunnel,False,False,RETv2_snr5
+cairo123,Mostorod Al Qadim Road,False,False,RETv2_snr5
+cairo124,Presidential Artillery Buildings,True,True,RETv2_snr5
+cairo124,Wasef Ghali Basha Street,False,False,RETv2_snr5
+cairo125,Al Daght Al Eali Street,True,True,RETv2_snr5
+cairo126,Archangels Greek Orthodox Church,True,True,RETv2_snr5
+cairo127,Hadaek Al Qobba Street,False,True,RETv2_snr5
+cairo128,Al Halabi Square,True,True,RETv2_snr5
+cairo129,Keops Piramidi,False,False,RETv2_snr5
+cairo130,Om Khenan Village,True,True,RETv2_snr5
+cairo132,Al Khalig Al Masry Street,False,True,RETv2_snr5
+cairo132,Al Teraa Eastern Street,True,True,RETv2_snr5
+cairo133,Archangel Michael Church Toson,False,False,RETv2_snr5
+cairo134,Al Abageyya,False,False,RETv2_snr5
+cairo134,Intelligence Buildings Qubba 2,False,False,RETv2_snr5
+cairo136,Mahrousa Mosque,True,True,RETv2_snr5
+cairo137,Al Batal Street,True,True,RETv2_snr5
+cairo138,Al Naam Al Qadim Square,True,True,RETv2_snr5
+cairo138,Nomad Gallery - Zamalek Main Branch,True,True,RETv2_snr5
+cairo140,Barbarossa Castle,True,True,RETv2_snr5
+cairo141,Cementerio Copto Santa Maria,False,False,RETv2_snr5
+cairo142,St. Mark Maadi Villa,False,False,RETv2_snr5
+cairo143,Saint Mercurius Church in Coptic Cairo,True,True,RETv2_snr5
+cairo144,El Sadat House,True,True,RETv2_snr5
+cairo145,Al Sheikh Mohamed Metwali Al Shaarawy Street,False,True,RETv2_snr5
+cairo146,Ciudadela de El Cairo,True,True,RETv2_snr5
+cairo147,Masr Al-Qadima,True,True,RETv2_snr5
+cairo149,Al Daght Al Aali Street,False,False,RETv2_snr5
+cairo149,Tosoun,False,False,RETv2_snr5
+cairo000,El Khawas,False,False,TRIE
+cairo001,Al Doctor Handusah Street,False,True,TRIE
+cairo001,Al Tayaran Street,False,True,TRIE
+cairo002,Al Wahat Road,True,True,TRIE
+cairo002,St. Mary Church Faggala,False,False,TRIE
+cairo003,El Sheikh Mubarak,True,True,TRIE
+cairo004,Archangel Michael Church Toson,True,True,TRIE
+cairo004,GEM Experience,True,True,TRIE
+cairo005,Petrified Forest Reserve,True,True,TRIE
+cairo006,Al Khalifa Al Qaher Street,False,False,TRIE
+cairo007,Al Wehda Square,False,False,TRIE
+cairo007,Al Cornish Street,True,True,TRIE
+cairo008,Ten Area,False,False,TRIE
+cairo009,Meet Okba,False,True,TRIE
+cairo010,The Most Holy Theotokos Heliopolis,True,True,TRIE
+cairo011,Al Qawmeya Al Arabiya Street,False,False,TRIE
+cairo011,Cairo International Airport Museum,True,True,TRIE
+cairo012,Maarouf,False,True,TRIE
+cairo016,Tahya Misr bridge,False,False,TRIE
+cairo016,Celia - The New Capital by Talaat Mostafa Group,False,False,TRIE
+cairo018,Hadaiq el Qubbah,False,False,TRIE
+cairo019,Cinema Area,True,True,TRIE
+cairo020,Soliman Basha Mosque,False,False,TRIE
+cairo020,Bin Al Ganayen,False,False,TRIE
+cairo021,Al Helmia Al Gadid Bridge,False,True,TRIE
+cairo021,Manyal,False,False,TRIE
+cairo022,Kornish Al Ahram Street,False,False,TRIE
+cairo025,Al Helmia Al Gadid Bridge,False,False,TRIE
+cairo027,Awlad Alam,False,False,TRIE
+cairo027,Darb El Husr,False,False,TRIE
+cairo028,El Fagala,False,False,TRIE
+cairo029,Dondon Park,True,True,TRIE
+cairo030,Mahrousa Mosque,False,False,TRIE
+cairo030,Madrasa and Mausoleum of al-Salih Najm al-Din Ayyub,False,False,TRIE
+cairo032,Mosque Taghri Bardi,False,False,TRIE
+cairo037,Al-Ghannamiyya,True,True,TRIE
+cairo038,St. Catherine Syrian Catholic Church,False,True,TRIE
+cairo038,Al Qattamya Road,False,False,TRIE
+cairo039,Ismail Abaza Street,True,True,TRIE
+cairo040,El Sheikh Mubarak,False,False,TRIE
+cairo041,El Amin Planet,False,False,TRIE
+cairo044,St. Catherine Syrian Catholic Church,False,False,TRIE
+cairo044,Al-Hussein Mosque,False,True,TRIE
+cairo045,El Shams Club Mosque,False,True,TRIE
+cairo046,Mosque Alwalidayn,False,False,TRIE
+cairo046,El Helmeya,False,False,TRIE
+cairo047,Ali Pasha Ibrahim Street,True,True,TRIE
+cairo048,Al Tabbakh Mosque,True,True,TRIE
+cairo049,Hesham Labib,False,False,TRIE
+cairo049,Hassn Al Anwar Al Qebly Street,False,False,TRIE
+cairo050,El Hanafy,False,True,TRIE
+cairo053,Boulak,False,False,TRIE
+cairo054,Masjid Al -Azhar .Cairo .Egypt,False,False,TRIE
+cairo055,Abbas Bridge,True,True,TRIE
+cairo056,Marina City Compound,True,True,TRIE
+cairo058,IL CAMPO,False,False,TRIE
+cairo059,El Obour Buildings,False,True,TRIE
+cairo060,El Toob El Ramly,False,False,TRIE
+cairo062,Al Abbasseya Al Qibliyya B,False,False,TRIE
+cairo063,Al Masanei Street,False,False,TRIE
+cairo063,Tomb of Nefertaubtah,False,True,TRIE
+cairo064,Mazhar Botanic Garden,False,True,TRIE
+cairo065,Golden Gates,False,False,TRIE
+cairo066,Al Zaweya Bridge,False,True,TRIE
+cairo067,Masjed Al Rahman,False,False,TRIE
+cairo068,Tahrir,False,False,TRIE
+cairo069,Hassan Ibn Thabet Street,False,True,TRIE
+cairo070,Al-Ismailia Square,True,True,TRIE
+cairo070,Monsha'et Al Bakary City,False,False,TRIE
+cairo072,Intelligence Buildings Qubba 2,False,True,TRIE
+cairo072,Al Kofour and Saei Al Bahr,False,False,TRIE
+cairo073,El Obour Buildings,False,False,TRIE
+cairo074,Abd El Razak El Sanhouri Bridge,False,False,TRIE
+cairo074,Cairo International Airport Museum,False,True,TRIE
+cairo075,Nine East,False,False,TRIE
+cairo075,Wisma Sultan Muhammad V,True,True,TRIE
+cairo076,El Amin Planet,False,False,TRIE
+cairo077,Wadi Degla Kida Area,False,False,TRIE
+cairo077,Golden Gates,True,True,TRIE
+cairo078,Wadi Degla Compound,False,True,TRIE
+cairo078,Mosque of Amir al-Maridani,False,False,TRIE
+cairo079,Egito Otomano,False,False,TRIE
+cairo081,Qasr Al-Nile,False,False,TRIE
+cairo083,St. Catherine Syrian Catholic Church,False,False,TRIE
+cairo083,Wiggly Jungle,True,True,TRIE
+cairo086,Al-Ahram,False,False,TRIE
+cairo086,Al Thawra Tunnel,False,False,TRIE
+cairo087,Sky City,True,True,TRIE
+cairo087,Queen Safiyya Mosque,True,True,TRIE
+cairo088,Al-Manawat,False,False,TRIE
+cairo089,Badr Towers,False,False,TRIE
+cairo090,Police Mosque,True,True,TRIE
+cairo090,Al Azbakiyya,False,False,TRIE
+cairo091,Al Basatine,False,False,TRIE
+cairo092,Airport Street,True,True,TRIE
+cairo093,The Glass Walk,True,True,TRIE
+cairo093,Al Azbakiyya,False,False,TRIE
+cairo094,Bolak Al Dakrour,False,False,TRIE
+cairo095,Keops Piramidi,False,False,TRIE
+cairo097,Port Said Square,True,True,TRIE
+cairo098,Madrasa and Mausoleum of al-Salih Najm al-Din Ayyub,False,False,TRIE
+cairo100,Al Anwar and Eshash Al Baroud,False,False,TRIE
+cairo101,Al Mo'asasa Square,False,False,TRIE
+cairo101,Mosque of Sultan Al-Ashraf Barsbay,False,True,TRIE
+cairo102,Al Gamea Sq.,False,False,TRIE
+cairo102,Samir Wahba Mosque,False,False,TRIE
+cairo103,Hafsa Mosque,False,False,TRIE
+cairo103,Al Firdous Buildings,False,True,TRIE
+cairo104,Hafsa Mosque,True,True,TRIE
+cairo105,Mohamed Mahmoud Khalil Museum,False,False,TRIE
+cairo105,Church of the Archangels,True,True,TRIE
+cairo106,Saint Mary Church,True,True,TRIE
+cairo108,Al Shahid Gaber Salah Gaber Street,False,True,TRIE
+cairo109,Quartz Group,True,True,TRIE
+cairo110,Naguib Mahfouz Axis,True,True,TRIE
+cairo111,The Cave Church,True,True,TRIE
+cairo112,Extension Ramsis Street,False,False,TRIE
+cairo112,Al-Azhar Park,False,False,TRIE
+cairo113,Al Tayaran Tunnel,False,False,TRIE
+cairo114,Almaza,False,False,TRIE
+cairo115,Archangels Greek Orthodox Church,True,True,TRIE
+cairo116,Mahmasha,False,False,TRIE
+cairo116,Al Safarat District,False,True,TRIE
+cairo117,Church of The Martyrs St Abo Sefein and St Demiana,False,False,TRIE
+cairo118,Masraf Church Street,False,True,TRIE
+cairo119,Al Tabbakh Mosque,True,True,TRIE
+cairo119,Zamalik,False,True,TRIE
+cairo120,Barbarossa Castle,True,True,TRIE
+cairo120,Sidi Madin,False,False,TRIE
+cairo121,Teraa Al Nahas Street,False,False,TRIE
+cairo122,Mosque of Sultan al-Muayyad Shaykh,False,False,TRIE
+cairo123,Al Ahram Tunnel,False,False,TRIE
+cairo123,Mostorod Al Qadim Road,False,False,TRIE
+cairo124,Presidential Artillery Buildings,True,True,TRIE
+cairo124,Wasef Ghali Basha Street,False,False,TRIE
+cairo125,Al Daght Al Eali Street,False,False,TRIE
+cairo126,Archangels Greek Orthodox Church,False,True,TRIE
+cairo127,Hadaek Al Qobba Street,False,False,TRIE
+cairo128,Al Halabi Square,True,True,TRIE
+cairo129,Keops Piramidi,False,False,TRIE
+cairo130,Om Khenan Village,False,False,TRIE
+cairo132,Al Khalig Al Masry Street,False,False,TRIE
+cairo132,Al Teraa Eastern Street,False,False,TRIE
+cairo133,Archangel Michael Church Toson,False,False,TRIE
+cairo134,Al Abageyya,False,False,TRIE
+cairo134,Intelligence Buildings Qubba 2,False,False,TRIE
+cairo136,Mahrousa Mosque,False,False,TRIE
+cairo137,Al Batal Street,False,True,TRIE
+cairo138,Al Naam Al Qadim Square,False,True,TRIE
+cairo138,Nomad Gallery - Zamalek Main Branch,False,True,TRIE
+cairo140,Barbarossa Castle,False,False,TRIE
+cairo141,Cementerio Copto Santa Maria,True,True,TRIE
+cairo142,St. Mark Maadi Villa,False,False,TRIE
+cairo143,Saint Mercurius Church in Coptic Cairo,True,True,TRIE
+cairo144,El Sadat House,False,False,TRIE
+cairo145,Al Sheikh Mohamed Metwali Al Shaarawy Street,False,False,TRIE
+cairo146,Ciudadela de El Cairo,False,False,TRIE
+cairo147,Masr Al-Qadima,False,True,TRIE
+cairo149,Al Daght Al Aali Street,False,False,TRIE
+cairo149,Tosoun,False,False,TRIE

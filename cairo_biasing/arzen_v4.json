@@ -1,0 +1,1284 @@
+[
+ {
+  "utt": "S03-C03-R03_004118-004273",
+  "split": "dev",
+  "ref": "اه انا من القاهرة.",
+  "places": [
+   "Cairo"
+  ],
+  "b0": "I'm from Cairo.",
+  "v4": "I'm from Cairo.",
+  "cands": [
+   "Cairo"
+  ],
+  "fallback": false,
+  "hit_b0": [
+   true
+  ],
+  "hit_v4": [
+   true
+  ]
+ },
+ {
+  "utt": "S03-C03-R03_041996-042994",
+  "split": "dev",
+  "ref": "آخر سفرية سافرتها جوه مصر كانت [HES] اسكندرية ولا دهب؟ اسكندرية",
+  "places": [
+   "Alexandria"
+  ],
+  "b0": "last trip, I went to Egypt, it was... Alexandria? or Alexandria?",
+  "v4": "Last trip, I went to Egypt. Alexandria. Or Alexandria.",
+  "cands": [
+   "Alexandria"
+  ],
+  "fallback": false,
+  "hit_b0": [
+   true
+  ],
+  "hit_v4": [
+   true
+  ]
+ },
+ {
+  "utt": "S03-C03-R03_042994-043088",
+  "split": "dev",
+  "ref": "اه اسكندرية",
+  "places": [
+   "Alexandria"
+  ],
+  "b0": "Thank you",
+  "v4": "Thank you",
+  "cands": [],
+  "fallback": false,
+  "hit_b0": [
+   false
+  ],
+  "hit_v4": [
+   false
+  ]
+ },
+ {
+  "utt": "S03-C03-R03_043984-044411",
+  "split": "dev",
+  "ref": "و يعني I think أسوان most beautiful city في مصر كلها",
+  "places": [
+   "Aswan"
+  ],
+  "b0": "I think most of us are falsetive",
+  "v4": "I think most of us are falsetive",
+  "cands": [],
+  "fallback": false,
+  "hit_b0": [
+   false
+  ],
+  "hit_v4": [
+   false
+  ]
+ },
+ {
+  "utt": "S03-C03-R03_047837-048419",
+  "split": "dev",
+  "ref": "[HES] ممكن أما كنت عاوز أخش عين شمس",
+  "places": [
+   "Ain Shams"
+  ],
+  "b0": "Maybe I didn't want to go to the sun",
+  "v4": "Maybe I didn't want to go to the sun",
+  "cands": [],
+  "fallback": false,
+  "hit_b0": [
+   false
+  ],
+  "hit_v4": [
+   false
+  ]
+ },
+ {
+  "utt": "S03-C03-R03_048419-048737",
+  "split": "dev",
+  "ref": "كان نفسي ادخل عين شمس .. هندسة عين شمس جدا",
+  "places": [
+   "Ain Shams"
+  ],
+  "b0": "I hope you enjoyed this video",
+  "v4": "I hope you enjoyed this video",
+  "cands": [],
+  "fallback": false,
+  "hit_b0": [
+   false
+  ],
+  "hit_v4": [
+   false
+  ]
+ },
+ {
+  "utt": "S03-C03-R03_048737-049093",
+  "split": "dev",
+  "ref": "و اضايقت ان انا ماجبتش مجموع عين شمس فى ثانوية عامة",
+  "places": [
+   "Ain Shams"
+  ],
+  "b0": "I don't know if I can get a chance to do it in Syria",
+  "v4": "I don't know if I can get a chance to do it in Syria",
+  "cands": [],
+  "fallback": false,
+  "hit_b0": [
+   false
+  ],
+  "hit_v4": [
+   false
+  ]
+ },
+ {
+  "utt": "S06-C03-R06_001694-002001",
+  "split": "dev",
+  "ref": "Okay so أنا اتولدت في القاهرة.",
+  "places": [
+   "Cairo"
+  ],
+  "b0": "Ok, so, I'll show you",
+  "v4": "Ok, so, I'll show you",
+  "cands": [],
+  "fallback": false,
+  "hit_b0": [
+   false
+  ],
+  "hit_v4": [
+   false
+  ]
+ },
+ {
+  "utt": "S13-C03-R13_002157-003591",
+  "split": "dev",
+  "ref": "Okay انا .. اه انا من المعادي، بس انا اصلا من القاهرة يعني طول حياتي و عايش في مصر يعني طول حياتي, بس أنا اصلا مولود في السعودية, بس يعني اول ما اتولدت جيت على هنا عشان ببايا كان شغال في السعودية",
+  "places": [
+   "Cairo",
+   "Maadi"
+  ],
+  "b0": "I'm from Al-Mahadi, but I'm from Cairo, I live in Egypt, but I'm from Saudi Arabia, but since I came here, I've been working in Saudi Arabia.",
+  "v4": "I'm from Al-Ma'adi, but I'm from Cairo, I live in Egypt, but I'm from Saudi Arabia.",
+  "cands": [
+   "Cairo",
+   "Al-Ma'adi",
+   "Bahtim",
+   "Egypt Trade",
+   "El Mabyada"
+  ],
+  "fallback": false,
+  "hit_b0": [
+   true,
+   false
+  ],
+  "hit_v4": [
+   true,
+   false
+  ]
+ },
+ {
+  "utt": "S13-C03-R13_005749-006341",
+  "split": "dev",
+  "ref": "بس و بعديها .. اه كانت مدرسة صغيرة كدا في المعادي برضه جانب البيت يعني.",
+  "places": [
+   "Maadi"
+  ],
+  "b0": "but then I was a little girl in the neighborhood and I went to the house",
+  "v4": "but then I was a little girl in the neighborhood and I went to the house",
+  "cands": [],
+  "fallback": false,
+  "hit_b0": [
+   false
+  ],
+  "hit_v4": [
+   false
+  ]
+ },
+ {
+  "utt": "S20-C03-R20_050919-051301",
+  "split": "dev",
+  "ref": "بصى هو أنا ماروحتش اللي هي المعابد اللي هو .. اللي هي الأقصر وأسوان",
+  "places": [
+   "Luxor",
+   "Aswan"
+  ],
+  "b0": "I don't know why I'm not going to be able to go to the National Assembly.",
+  "v4": "I don't know why I'm not going to be able to go to the National Assembly.",
+  "cands": [],
+  "fallback": false,
+  "hit_b0": [
+   false,
+   false
+  ],
+  "hit_v4": [
+   false,
+   false
+  ]
+ },
+ {
+  "utt": "S20-C03-R20_051675-051883",
+  "split": "dev",
+  "ref": "عارفة مين؟ اللي هي مرسى مطروح",
+  "places": [
+   "Matrouh"
+  ],
+  "b0": "Who knows why? Thanks for going",
+  "v4": "Who knows why? Thanks for going",
+  "cands": [],
+  "fallback": false,
+  "hit_b0": [
+   false
+  ],
+  "hit_v4": [
+   false
+  ]
+ },
+ {
+  "utt": "S20-C03-R20_083738-085016",
+  "split": "dev",
+  "ref": "بس للأسف ألسن كان هايجيلى اللى هى فى محافظة تانية عشان التوزيع الجغرافى فمكانش هيجى فى اللى هى مثلا عين شمس اللى هى فيها لغات أكتر بكتير يعنى فعشان كده قولنا هندسة بقى وخلاص",
+  "places": [
+   "Ain Shams"
+  ],
+  "b0": "Unfortunately, Al-Sun was the second season of the season for the season. It was not as hot as the sun. There are many languages that are more popular.",
+  "v4": "Unfortunately, Al-Zaytoun was a second-class university. It was not ready for the sun. There are many languages that are more common.",
+  "cands": [
+   "Al Zaytun",
+   "El Saha",
+   "El Einy",
+   "Al-Zaitoun",
+   "Al Saba'ain"
+  ],
+  "fallback": false,
+  "hit_b0": [
+   false
+  ],
+  "hit_v4": [
+   false
+  ]
+ },
+ {
+  "utt": "S21-C03-R21_001144-001642",
+  "split": "dev",
+  "ref": "Okay طيب ماشي و كنت الأول خالص هنااصلا المعادي م القاهرة",
+  "places": [
+   "Cairo",
+   "Maadi"
+  ],
+  "b0": "I was the first to hear the name of the great Cairo",
+  "v4": "Okay, I was the first to hear Cairo's name.",
+  "cands": [
+   "Cairo"
+  ],
+  "fallback": false,
+  "hit_b0": [
+   true,
+   false
+  ],
+  "hit_v4": [
+   true,
+   false
+  ]
+ },
+ {
+  "utt": "S21-C03-R21_073228-073916",
+  "split": "dev",
+  "ref": "ممكن دهب و شرم الشيخ و كده",
+  "places": [
+   "Sharm el Sheikh"
+  ],
+  "b0": "Maybe this is more difficult.",
+  "v4": "Maybe this is more difficult.",
+  "cands": [],
+  "fallback": false,
+  "hit_b0": [
+   false
+  ],
+  "hit_v4": [
+   false
+  ]
+ },
+ {
+  "utt": "S25-C03-R25_001223-001548",
+  "split": "dev",
+  "ref": "Okay أنا مولود فى مصر فى القاهرة",
+  "places": [
+   "Cairo"
+  ],
+  "b0": "I'm born in Egypt in Cairo",
+  "v4": "I'm born in Egypt in Cairo.",
+  "cands": [
+   "Uptown Cairo"
+  ],
+  "fallback": false,
+  "hit_b0": [
+   true
+  ],
+  "hit_v4": [
+   true
+  ]
+ },
+ {
+  "utt": "S25-C03-R25_063927-065447",
+  "split": "dev",
+  "ref": "[HUM] يعنى فى مثلا من كذا سنة كنت روحت مع أهلى أقصر و أسوان و actually اللى عجبنى هناك كمية التاريخ اللى أحنا و أحنا هنا عايشين فى القاهرة نعتبر relatively بعيد عنه",
+  "places": [
+   "Cairo",
+   "Aswan"
+  ],
+  "b0": "For example, I was with my family in Oswan, and I liked the amount of history we have here in Cairo, which is relatively white.",
+  "v4": "For example, I was with my family in Aswan. I liked the history of Cairo and the fact that it's quite white.",
+  "cands": [
+   "Cairo",
+   "Aswan"
+  ],
+  "fallback": false,
+  "hit_b0": [
+   true,
+   false
+  ],
+  "hit_v4": [
+   true,
+   true
+  ]
+ },
+ {
+  "utt": "S25-C03-R25_067907-069053",
+  "split": "dev",
+  "ref": "[HUM] حاجة مختلفة شوية عن الموضوع ده ممكن تبقى نوع السفر اللى غالبا بتعمله مع أصحابك اللى ممكن يبقى فى مكان زى دهب أو شرم الشيخ أو كده",
+  "places": [
+   "Sharm el Sheikh"
+  ],
+  "b0": "It's a bit different from the old style of traveling that most of you can do with your friends or in places like the city of Sheikh and so on.",
+  "v4": "It's a bit different from the old style of traveling that most of you can do with your friends or in places like the city of Sheikh and so on.",
+  "cands": [],
+  "fallback": false,
+  "hit_b0": [
+   false
+  ],
+  "hit_v4": [
+   false
+  ]
+ },
+ {
+  "utt": "S28-C03-R28_001391-001688",
+  "split": "dev",
+  "ref": "أنا من العباسية مولود في القاهرة",
+  "places": [
+   "Cairo",
+   "Abbasiya"
+  ],
+  "b0": "I'm from Abbasia, Kuhra",
+  "v4": "I'm from Abbasia, Kuhra province.",
+  "cands": [
+   "Abbasia"
+  ],
+  "fallback": false,
+  "hit_b0": [
+   false,
+   false
+  ],
+  "hit_v4": [
+   false,
+   false
+  ]
+ },
+ {
+  "utt": "S29-C03-R29_003107-003351",
+  "split": "dev",
+  "ref": "اه مولود في القاهرة أه",
+  "places": [
+   "Cairo"
+  ],
+  "b0": "Yes, I want to hear it",
+  "v4": "Yes, I want to hear it",
+  "cands": [],
+  "fallback": false,
+  "hit_b0": [
+   false
+  ],
+  "hit_v4": [
+   false
+  ]
+ },
+ {
+  "utt": "S31-C03-R31_042484-044465",
+  "split": "dev",
+  "ref": "Okay يعني أنا قريب روحت أسكندرية, و أنا ماروحتش أسكندرية قبل كده, ف .. فيعني أنبسط أوي هناك و كمكان و كده و حتى كان يعني ال .. الشوارع و كده عجبتنى, مختلفة عن .. عن هنا في القاهرة أوي يعني",
+  "places": [
+   "Cairo",
+   "Alexandria"
+  ],
+  "b0": "I went to Alexandria before, so I was happy to be here. I liked the streets and the different views of the city.",
+  "v4": "I went to Alexandria before. I was happy to be here. I liked the streets and the different views of the city.",
+  "cands": [
+   "Alexandria"
+  ],
+  "fallback": false,
+  "hit_b0": [
+   false,
+   true
+  ],
+  "hit_v4": [
+   false,
+   true
+  ]
+ },
+ {
+  "utt": "S34-C03-R34_001255-001682",
+  "split": "dev",
+  "ref": "أنا كنت في مدرسة في المعادى",
+  "places": [
+   "Maadi"
+  ],
+  "b0": "I was in the school in Maadi",
+  "v4": "I was in Maadi school.",
+  "cands": [
+   "Maadi"
+  ],
+  "fallback": false,
+  "hit_b0": [
+   true
+  ],
+  "hit_v4": [
+   true
+  ]
+ },
+ {
+  "utt": "S34-C03-R34_048694-050032",
+  "split": "dev",
+  "ref": "أه كنت بسافر لما كنت بلعب زمان في فريق معروف يعنى، كنت ب .. بنلعب .. كنت .. كنت بروح معاهم ساعات أسكندرية، دي من الحاجات اللي كانت حلوة جدا يعني",
+  "places": [
+   "Alexandria"
+  ],
+  "b0": "I was playing in a well known team for a long time, so I was playing with a friend of mine, he was a very nice guy",
+  "v4": "I was playing in a well known team for a long time, so I was playing with a friend of mine, he was a very nice guy",
+  "cands": [],
+  "fallback": false,
+  "hit_b0": [
+   false
+  ],
+  "hit_v4": [
+   false
+  ]
+ },
+ {
+  "utt": "S34-C03-R34_050032-051388",
+  "split": "dev",
+  "ref": "بنسافر أسكندرية كنا بنلعب مثلا ستة .. ستة أيام، كنا بنلعب كل يوم ماتش، فكانت دي من الحاجات اللي كانت كويسة و كنت ببقى مع أصحابي و نلف و كده،و كان بالنسبالي ده كانت تقريبا أول مرة أسافر أسكندرية في حياتى، فكانت it was an experience يعني أن أنا أشوف البحر و الكلام ده كله",
+  "places": [
+   "Alexandria"
+  ],
+  "b0": "I was playing for 6 days and I was eating lunch. I was doing good things and I was with my friends and we were having fun. For me, this was my first time traveling in my life. It was a great experience. I saw the sea and all that.",
+  "v4": "I was playing for 6 days and I was eating lunch. I was doing good things and I was with my friends and we were having fun. For me, this was my first time traveling in my life. It was a great experience. I saw the sea and all that.",
+  "cands": [],
+  "fallback": false,
+  "hit_b0": [
+   false
+  ],
+  "hit_v4": [
+   false
+  ]
+ },
+ {
+  "utt": "S37-C03-R37_001269-002178",
+  "split": "dev",
+  "ref": "Okay انا كنت .. كنت في المعادي تمام، مدرستي كانت لغات كنت بدرس بال+English",
+  "places": [
+   "Maadi"
+  ],
+  "b0": "I was in Maidi school I was studying English",
+  "v4": "I'm Maadi. I'm studying English.",
+  "cands": [
+   "Maadi",
+   "Matay"
+  ],
+  "fallback": false,
+  "hit_b0": [
+   false
+  ],
+  "hit_v4": [
+   true
+  ]
+ },
+ {
+  "utt": "S38-C03-R38_001510-001617",
+  "split": "dev",
+  "ref": "أنا من القاهرة",
+  "places": [
+   "Cairo"
+  ],
+  "b0": "I'm going to go",
+  "v4": "I'm going to go",
+  "cands": [],
+  "fallback": false,
+  "hit_b0": [
+   false
+  ],
+  "hit_v4": [
+   false
+  ]
+ },
+ {
+  "utt": "S38-C03-R38_001617-002350",
+  "split": "dev",
+  "ref": "[HES] مولود في الجيزة بس عيشت حياتي كلها في القاهرة، في المقطم",
+  "places": [
+   "Cairo",
+   "Giza",
+   "Mokattam"
+  ],
+  "b0": "I was born in Geyser and I've lived my life in the world of the show",
+  "v4": "I was born in Gezira and I've lived my life in Cairo.",
+  "cands": [
+   "Gezira"
+  ],
+  "fallback": false,
+  "hit_b0": [
+   false,
+   false,
+   false
+  ],
+  "hit_v4": [
+   true,
+   false,
+   false
+  ]
+ },
+ {
+  "utt": "S38-C03-R38_051062-051734",
+  "split": "dev",
+  "ref": "بسافر في مصر كتير هو، أنا لسه كنت من قريب في اسكندرية يعني ف [LAUGHTER]",
+  "places": [
+   "Alexandria"
+  ],
+  "b0": "I'm not sure if I'm saying that I'm not a fan of the Scandinavian language",
+  "v4": "I'm not sure if I'm saying that I'm not a fan of the Scandinavian language",
+  "cands": [],
+  "fallback": false,
+  "hit_b0": [
+   false
+  ],
+  "hit_v4": [
+   false
+  ]
+ },
+ {
+  "utt": "S38-C03-R38_051734-051951",
+  "split": "dev",
+  "ref": "أحكي عن اسكندرية يعني؟ okay",
+  "places": [
+   "Alexandria"
+  ],
+  "b0": "I don't know what to do",
+  "v4": "I don't know what to do",
+  "cands": [],
+  "fallback": false,
+  "hit_b0": [
+   false
+  ],
+  "hit_v4": [
+   false
+  ]
+ },
+ {
+  "utt": "S38-C03-R38_053989-054860",
+  "split": "dev",
+  "ref": "[HES] وكان بعد كده قعدنا نتمشى في الكورنيش بتاع الأسكندرية و بعد كده عملنا ايه .. عملنا .. عملنا ايه؟",
+  "places": [
+   "Alexandria"
+  ],
+  "b0": "We had to walk in the coronavirus in Alexandria and then we did it",
+  "v4": "We had to walk in the coronavirus in Alexandria and then we did it",
+  "cands": [],
+  "fallback": false,
+  "hit_b0": [
+   true
+  ],
+  "hit_v4": [
+   true
+  ]
+ },
+ {
+  "utt": "S04-C03-R04_000953-001180",
+  "split": "test",
+  "ref": "Okay أنا اتولدت في القاهرة",
+  "places": [
+   "Cairo"
+  ],
+  "b0": "ok, I will go to the toilet",
+  "v4": "ok, I will go to the toilet",
+  "cands": [],
+  "fallback": false,
+  "hit_b0": [
+   false
+  ],
+  "hit_v4": [
+   false
+  ]
+ },
+ {
+  "utt": "S04-C03-R04_041637-042273",
+  "split": "test",
+  "ref": "بحب اروح دهب و الاقصر و أسوان و حتت في مصر و أسكندرية مرسى مطروح مرسى علم الحاجات دي.",
+  "places": [
+   "Alexandria",
+   "Luxor",
+   "Aswan",
+   "Marsa Alam",
+   "Matrouh"
+  ],
+  "b0": "I love going to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to",
+  "v4": "I love going to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to the beach, to",
+  "cands": [],
+  "fallback": false,
+  "hit_b0": [
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "hit_v4": [
+   false,
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ {
+  "utt": "S04-C03-R04_042874-043007",
+  "split": "test",
+  "ref": "أسوان",
+  "places": [
+   "Aswan"
+  ],
+  "b0": "That's one.",
+  "v4": "That's one.",
+  "cands": [],
+  "fallback": false,
+  "hit_b0": [
+   false
+  ],
+  "hit_v4": [
+   false
+  ]
+ },
+ {
+  "utt": "S04-C03-R04_043104-043314",
+  "split": "test",
+  "ref": "أسوان بالنسبالي مدينة charming",
+  "places": [
+   "Aswan"
+  ],
+  "b0": "This is the Marina Terminal",
+  "v4": "This is the Marina Terminal",
+  "cands": [],
+  "fallback": false,
+  "hit_b0": [
+   false
+  ],
+  "hit_v4": [
+   false
+  ]
+ },
+ {
+  "utt": "S04-C03-R04_044008-045138",
+  "split": "test",
+  "ref": "أن انت تروحي تشوفي الطبيعة بتاعة النيل و الحاجات الطبيعية أوي و الناس النوبين و النوبة و البيوت بتاعتهم بالنسبالي كانت experience تحفة.",
+  "places": [
+   "Nubia"
+  ],
+  "b0": "You can go and see nature, the clouds and the natural things, and the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people",
+  "v4": "You can go and see nature, the clouds and the natural things, and the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people, the people",
+  "cands": [],
+  "fallback": false,
+  "hit_b0": [
+   false
+  ],
+  "hit_v4": [
+   false
+  ]
+ },
+ {
+  "utt": "S15-C03-R15_001897-002793",
+  "split": "test",
+  "ref": "طيب أنا كنت اتولدت في مصر و في القاهرة و كنت .. مش عارفة دي تعتبر national ولا international ، بس انا كنت في مدرسة French",
+  "places": [
+   "Cairo"
+  ],
+  "b0": "I was born in Egypt and in Cairo I don't know if it's national or international but I was in French school",
+  "v4": "I was born in Egypt and in Cairo I don't know if it's national or international but I was in French school",
+  "cands": [],
+  "fallback": false,
+  "hit_b0": [
+   true
+  ],
+  "hit_v4": [
+   true
+  ]
+ },
+ {
+  "utt": "S15-C03-R15_005423-006069",
+  "split": "test",
+  "ref": "يا اما كان اختياري يا إما هندسة عين شمس و يا إما جامعة تانية يعني خاصة",
+  "places": [
+   "Ain Shams"
+  ],
+  "b0": "I was either a journalist or a group of other people.",
+  "v4": "I was either a journalist or a group of other people.",
+  "cands": [],
+  "fallback": false,
+  "hit_b0": [
+   false
+  ],
+  "hit_v4": [
+   false
+  ]
+ },
+ {
+  "utt": "S15-C03-R15_006069-006315",
+  "split": "test",
+  "ref": "روحت هندسة عين شمس",
+  "places": [
+   "Ain Shams"
+  ],
+  "b0": "I went to the sun",
+  "v4": "I went to the sun",
+  "cands": [],
+  "fallback": false,
+  "hit_b0": [
+   false
+  ],
+  "hit_v4": [
+   false
+  ]
+ },
+ {
+  "utt": "S18-C03-R18_001035-001171",
+  "split": "test",
+  "ref": "أنا منين؟ انا من القاهرة",
+  "places": [
+   "Cairo"
+  ],
+  "b0": "I'm going to run",
+  "v4": "I'm going to run",
+  "cands": [],
+  "fallback": false,
+  "hit_b0": [
+   false
+  ],
+  "hit_v4": [
+   false
+  ]
+ },
+ {
+  "utt": "S19-C03-R19_001628-002048",
+  "split": "test",
+  "ref": "Okay أنا اتولدت في .. في طنطا و مدرستي كانت في طنطا برضه",
+  "places": [
+   "Tanta"
+  ],
+  "b0": "I'm going to the school of Ftanta",
+  "v4": "I'm from Tanta. My school was in Tanta.",
+  "cands": [
+   "Tanta"
+  ],
+  "fallback": false,
+  "hit_b0": [
+   true
+  ],
+  "hit_v4": [
+   true
+  ]
+ },
+ {
+  "utt": "S19-C03-R19_002719-003125",
+  "split": "test",
+  "ref": "[HES] جيت هنا القاهرة عشان الكلية",
+  "places": [
+   "Cairo"
+  ],
+  "b0": "I came here to the Cairo for the whole year.",
+  "v4": "Cairo is the capital of the whole country.",
+  "cands": [
+   "Cairo"
+  ],
+  "fallback": false,
+  "hit_b0": [
+   true
+  ],
+  "hit_v4": [
+   true
+  ]
+ },
+ {
+  "utt": "S19-C03-R19_058333-058850",
+  "split": "test",
+  "ref": "هو أنا من أحلى السفريات اللي طلعتها كانت .. كانت nile cruise الأقصر و أسوان",
+  "places": [
+   "Luxor",
+   "Aswan"
+  ],
+  "b0": "One of the best gifts I've ever given you was the Ketnile Cruise, the most beautiful and most beautiful.",
+  "v4": "One of the best gifts I've ever given you was the Ketnile Cruise, the most beautiful and most beautiful.",
+  "cands": [],
+  "fallback": false,
+  "hit_b0": [
+   false,
+   false
+  ],
+  "hit_v4": [
+   false,
+   false
+  ]
+ },
+ {
+  "utt": "S19-C03-R19_070328-072157",
+  "split": "test",
+  "ref": "هو يمكن ال+turning*point دي كانت لما ظروف تعليمي و كده ان قررت أن أنا هسافر يعني مش هبقى عايش في طنطا هبقى عايش في .. في القاهرة، طبعا كانت experience جديدة بالنسبالي أن انا ابقى عايش لوحدي و انا متحمل كل مصاريفي و حياتي و كده",
+  "places": [
+   "Cairo",
+   "Tanta"
+  ],
+  "b0": "When I was a student, I decided to travel not only in Tantah but also in Cairo. It was a new experience for me. I live alone and I am very happy with my life.",
+  "v4": "When I was a student, I decided to travel not only in Tanta, but also in Cairo. It was a new experience for me. I live alone and I am very happy with my life.",
+  "cands": [
+   "Cairo",
+   "Tanta",
+   "Tanaash",
+   "Tahta"
+  ],
+  "fallback": false,
+  "hit_b0": [
+   true,
+   true
+  ],
+  "hit_v4": [
+   true,
+   true
+  ]
+ },
+ {
+  "utt": "S22-C03-R22_001283-001691",
+  "split": "test",
+  "ref": "Okay. أنا مولود في .. هنا في القاهرة",
+  "places": [
+   "Cairo"
+  ],
+  "b0": "I was born here in Cairo",
+  "v4": "I was born here in Cairo",
+  "cands": [],
+  "fallback": false,
+  "hit_b0": [
+   true
+  ],
+  "hit_v4": [
+   true
+  ]
+ },
+ {
+  "utt": "S22-C03-R22_001691-002623",
+  "split": "test",
+  "ref": "مولود ..مولود في شبرا، و أنا روحت مدرسة في .. يعني مدرسة national كانت في رمسيس",
+  "places": [
+   "Shubra"
+  ],
+  "b0": "I was born in Chobra and I went to a national school from Cease",
+  "v4": "I went to a national school in France.",
+  "cands": [
+   "Shubra"
+  ],
+  "fallback": false,
+  "hit_b0": [
+   false
+  ],
+  "hit_v4": [
+   false
+  ]
+ },
+ {
+  "utt": "S22-C03-R22_003845-004298",
+  "split": "test",
+  "ref": "و .. و أنا دلوقتي عايش في مصر الجديدة يعنى، بس أن أتولدت في ..",
+  "places": [
+   "Heliopolis"
+  ],
+  "b0": "and I'm living in Egypt now, in Sao Latif",
+  "v4": "and I'm living in Egypt now, in Sao Latif",
+  "cands": [],
+  "fallback": false,
+  "hit_b0": [
+   false
+  ],
+  "hit_v4": [
+   false
+  ]
+ },
+ {
+  "utt": "S22-C03-R22_076211-078124",
+  "split": "test",
+  "ref": "Okay أنا في مرة سافرت مع قرايبي، يعني هم .. هم صحابي قبل ما يكونوا قرايبي يعنى، برضه كلنا سن واحد، شباب و كده و بنات و بتاع و مش عارف ايه، كنا روحنا مرة ال .. ال .. الغردقة، دي كانت حلوة جدا يعني",
+  "places": [
+   "Hurghada"
+  ],
+  "b0": "I went with my friends before they were close, they were all the same age, we went to the garden once, it was very nice",
+  "v4": "I went with my friends before they were close, they were all the same age, we went to the garden once, it was very nice",
+  "cands": [],
+  "fallback": false,
+  "hit_b0": [
+   false
+  ],
+  "hit_v4": [
+   false
+  ]
+ },
+ {
+  "utt": "S22-C03-R22_078124-079870",
+  "split": "test",
+  "ref": "ليه؟ عملنا فيها كل حاجة تقريبا يعنى، كل حاجة ممكن تتعمل في الغردقة عملناها، كل حاجة فعلا يعنى، snorkeling و diving و .. و ال .. و نزلنا أكيد ال+pool و .. و لعبنا tennis و لعبنا كورة و عملنا safari، يعني كل حاجة ممكن تتعمل، عملناها و كان fun جامد أوي يعنى",
+  "places": [
+   "Hurghada"
+  ],
+  "b0": "I did almost everything, snorkeling, diving, pool, tennis, football, traveling, everything was fun",
+  "v4": "I did almost everything, snorkeling, diving, pool, tennis, football, traveling, everything was fun",
+  "cands": [],
+  "fallback": false,
+  "hit_b0": [
+   false
+  ],
+  "hit_v4": [
+   false
+  ]
+ },
+ {
+  "utt": "S24-C03-R24_001699-001916",
+  "split": "test",
+  "ref": "يعتي I'm originally من هنا من Cairo",
+  "places": [
+   "Cairo"
+  ],
+  "b0": "in the region of M'kairu.",
+  "v4": "in the region of M'kairu.",
+  "cands": [],
+  "fallback": false,
+  "hit_b0": [
+   false
+  ],
+  "hit_v4": [
+   false
+  ]
+ },
+ {
+  "utt": "S26-C03-R26_002656-003300",
+  "split": "test",
+  "ref": "[HES] و بعد كده أنا منين بقى أنا من القاهرة",
+  "places": [
+   "Cairo"
+  ],
+  "b0": "Then I was banned from the office",
+  "v4": "Then I was banned from the office",
+  "cands": [],
+  "fallback": false,
+  "hit_b0": [
+   false
+  ],
+  "hit_v4": [
+   false
+  ]
+ },
+ {
+  "utt": "S26-C03-R26_003300-004010",
+  "split": "test",
+  "ref": "و عشت شوية فى الهرم و بعد كده نقلنا فى مصر الجديدة فى مساكن شيراتون",
+  "places": [
+   "Heliopolis"
+  ],
+  "b0": "and live in the desert and then move to Egypt in a new way.",
+  "v4": "and live in the desert and then move to Egypt in a new way.",
+  "cands": [],
+  "fallback": false,
+  "hit_b0": [
+   false
+  ],
+  "hit_v4": [
+   false
+  ]
+ },
+ {
+  "utt": "S30-C03-R30_005625-005974",
+  "split": "test",
+  "ref": "فأنا already يعني انا مجموعي جاب credit عين شمس",
+  "places": [
+   "Ain Shams"
+  ],
+  "b0": "I already got 2 cents",
+  "v4": "I already got 2 cents",
+  "cands": [],
+  "fallback": false,
+  "hit_b0": [
+   false
+  ],
+  "hit_v4": [
+   false
+  ]
+ },
+ {
+  "utt": "S30-C03-R30_037634-038409",
+  "split": "test",
+  "ref": "كنت في الكشافة في المدرسة عادي و .. و ساعات بروح رسالة، Cairo runners، الحاجات دي يعنى",
+  "places": [
+   "Cairo"
+  ],
+  "b0": "I was in the school's kitchen and when I went there I sent it to the teacher to teach me about religion.",
+  "v4": "I was in the school's kitchen and when I went there I sent it to the teacher to teach me about religion.",
+  "cands": [],
+  "fallback": false,
+  "hit_b0": [
+   false
+  ],
+  "hit_v4": [
+   false
+  ]
+ },
+ {
+  "utt": "S30-C03-R30_038847-039162",
+  "split": "test",
+  "ref": "ماشى، في Cairo runners كنت ب+organize ال+marathon نفسه",
+  "places": [
+   "Cairo"
+  ],
+  "b0": "I think the organizers of the event are very happy",
+  "v4": "I think the organizers of the event are very happy",
+  "cands": [],
+  "fallback": false,
+  "hit_b0": [
+   false
+  ],
+  "hit_v4": [
+   false
+  ]
+ },
+ {
+  "utt": "S32-C03-R32_022326-024018",
+  "split": "test",
+  "ref": "فجيت سافرت و أنا أصلا كنت في المنيا، بعد كده جيت أنا و بابا علشان نشوف المشكلة فال .. ال .. قابل ال+probation*office فقعدوا يقولوله ان هو يعني ال+system قدامهنا أن هو لو واحد عايز يجبرك أن هو يحول هو كان شال المواد كلها، لكن أنا بنجح في نصهم و بشيل التانين",
+  "places": [
+   "Minya"
+  ],
+  "b0": "I traveled to Germany and I came back to my father's house to see the problem. Before the probation office, they said that the system in front of us is for someone to try to change the air condition, but I want to save them and remove the other ones.",
+  "v4": "I traveled to Germany and I came back to my father's house to see the problem. Before the probation office, they said that the system in front of us is for someone to try to change the air condition, but I want to save them and remove the other ones.",
+  "cands": [],
+  "fallback": false,
+  "hit_b0": [
+   false
+  ],
+  "hit_v4": [
+   false
+  ]
+ },
+ {
+  "utt": "S32-C03-R32_041515-043047",
+  "split": "test",
+  "ref": "يا اما [HES] يا أما نفس الحاجات بس بالليل لما برجع أذاكر شوية و أنزل، بنزل بقى وسط البلد، بنزل مصر الجديدة، بحب أنزل أصور، أنزل أتمشى، أنزل galleries، كده",
+  "places": [
+   "Heliopolis",
+   "Downtown"
+  ],
+  "b0": "I like to take pictures, walk around, and go to the galleries",
+  "v4": "I like to take pictures, walk around, and go to the galleries",
+  "cands": [],
+  "fallback": false,
+  "hit_b0": [
+   false,
+   false
+  ],
+  "hit_v4": [
+   false,
+   false
+  ]
+ },
+ {
+  "utt": "S32-C03-R32_060484-061792",
+  "split": "test",
+  "ref": "و كنت .. يعني انا كان معايا team .. كان معايع .. أحنا كنا ستة، بس يعني ال+experience انا أنا ماكنتش بنام غير لما أخلص الحاجة و كنت .. هو كنت عامله في المنيا علشان المنيا مش بيهتموا بالفن و أنا كنت عايز حاجة ت+support",
+  "places": [
+   "Minya"
+  ],
+  "b0": "We were 6 teams, but we didn't have the experience to finish the game and I was in the MENIA team because they didn't care about the artists and wanted support.",
+  "v4": "We were 6 teams, but we didn't have the experience to finish the game and I was in the MENIA team because they didn't care about the artists and wanted support.",
+  "cands": [],
+  "fallback": false,
+  "hit_b0": [
+   false
+  ],
+  "hit_v4": [
+   false
+  ]
+ },
+ {
+  "utt": "S32-C03-R32_071030-071399",
+  "split": "test",
+  "ref": "أه في مرة سافرت black and white desert بالصدفة كده",
+  "places": [
+   "White Desert"
+  ],
+  "b0": "I don't know if you can see it, but I can see it.",
+  "v4": "I don't know if you can see it, but I can see it.",
+  "cands": [],
+  "fallback": false,
+  "hit_b0": [
+   false
+  ],
+  "hit_v4": [
+   false
+  ]
+ },
+ {
+  "utt": "S32-C03-R32_071399-071806",
+  "split": "test",
+  "ref": "يعني كنت .. كنت مروح البيت في التجمع لاقيت نفسي في black and white desert [LAUGHTER]",
+  "places": [
+   "White Desert",
+   "Tagamoa"
+  ],
+  "b0": "I was going to the house to collect my soul in the same way as I did",
+  "v4": "I was going to the house to collect my soul in the same way as I did",
+  "cands": [],
+  "fallback": false,
+  "hit_b0": [
+   false,
+   false
+  ],
+  "hit_v4": [
+   false,
+   false
+  ]
+ },
+ {
+  "utt": "S33-C03-R33_001221-001719",
+  "split": "test",
+  "ref": "أنا أتولدت في القاهرة، في المنيل",
+  "places": [
+   "Cairo",
+   "Manial"
+  ],
+  "b0": "I was born in Cairo, in Maniel",
+  "v4": "I was born in Cairo, in Maniel.",
+  "cands": [
+   "Cairo",
+   "Manyal"
+  ],
+  "fallback": false,
+  "hit_b0": [
+   true,
+   false
+  ],
+  "hit_v4": [
+   true,
+   false
+  ]
+ },
+ {
+  "utt": "S35-C03-R35_001238-001481",
+  "split": "test",
+  "ref": "Okay أنا من أسكندرية",
+  "places": [
+   "Alexandria"
+  ],
+  "b0": "Ok, I'm going to turn it off",
+  "v4": "Ok, I'm going to turn it off",
+  "cands": [],
+  "fallback": false,
+  "hit_b0": [
+   false
+  ],
+  "hit_v4": [
+   false
+  ]
+ },
+ {
+  "utt": "S35-C03-R35_003451-004105",
+  "split": "test",
+  "ref": "Okay أنا كنت داخل الأول electromechanics في أسكندرية بس فرقت على درجتين",
+  "places": [
+   "Alexandria"
+  ],
+  "b0": "I will be using the first Electron Connects in the secondary, but I will be using the second one",
+  "v4": "I will be using the first Electron Connects in the secondary, but I will be using the second one",
+  "cands": [],
+  "fallback": false,
+  "hit_b0": [
+   false
+  ],
+  "hit_v4": [
+   false
+  ]
+ },
+ {
+  "utt": "S35-C03-R35_020721-021552",
+  "split": "test",
+  "ref": "Okay [HES] مش عارف [HES] بقالي كتير ما .. ماعملتش الحوار ده، بس ساعات .. يعني ساعات ممكن أسافر السخنة يعني أو أرجع أسكندرية",
+  "places": [
+   "Alexandria",
+   "Sokhna"
+  ],
+  "b0": "I don't know much about this but I think it's possible to go back to Alexandria",
+  "v4": "I don't know much about this but I think I can go back to Alexandria.",
+  "cands": [
+   "Alexandria"
+  ],
+  "fallback": false,
+  "hit_b0": [
+   true,
+   false
+  ],
+  "hit_v4": [
+   true,
+   false
+  ]
+ },
+ {
+  "utt": "S35-C03-R35_053971-055642",
+  "split": "test",
+  "ref": "هو عامة أنا واحد .. شخص بحب البحر يعني، فبالنسبالي أي مكان فيه بحر او بالذات ال+red*sea يعني فدي حاجة تحفة بالنسبالي فروحت أعمل diving في ال .. في البحر الأحمر و دي كانت في الغردقة، دي كانت تحفة بصراحة يعنى",
+  "places": [
+   "Hurghada"
+  ],
+  "b0": "I like the sea, so for me, whenever there is a sea, like Red Sea, it's something that I like. I went diving in the Red Sea, in the Garda, it was a memory, honestly.",
+  "v4": "I like the sea, so for me, whenever there is a sea, like Red Sea, it's something that I like. I went diving in the sea, I was in the garden, honestly.",
+  "cands": [
+   "Kardasa"
+  ],
+  "fallback": false,
+  "hit_b0": [
+   false
+  ],
+  "hit_v4": [
+   false
+  ]
+ },
+ {
+  "utt": "S36-C03-R36_000917-001424",
+  "split": "test",
+  "ref": "Okay أنا من القاهرة، عايش في مدينة نصر",
+  "places": [
+   "Cairo",
+   "Nasr City"
+  ],
+  "b0": "I'm a hero, I live in Medid Nasser",
+  "v4": "I'm Mckohiro, I live in Madinat Nasr-2.",
+  "cands": [
+   "Nasir",
+   "Madinat Nasr-2"
+  ],
+  "fallback": false,
+  "hit_b0": [
+   false,
+   false
+  ],
+  "hit_v4": [
+   false,
+   true
+  ]
+ }
+]
