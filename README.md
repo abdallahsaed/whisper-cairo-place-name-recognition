@@ -2,10 +2,7 @@
 
 Training-free biasing of **Whisper Small** so it gets **Cairo and Egyptian place names** right in English speech, including speech from Egyptian and other non-native speakers.
 
-> Graduation project, work in progress (December 2026). Full technical write-up:
-> [Cairo place-name ASR: system, data, results and code](https://claude.ai/artifact/RrA5rTEyaXmxs9S9iX2gFd)
 
----
 
 ## 1. The problem
 
