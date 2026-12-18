@@ -22,6 +22,10 @@ jobs:
           registry: ghcr.io
           username: ${{ github.actor }}
           password: ${{ secrets.GITHUB_TOKEN }}
+      - uses: docker/login-action@v3
+        with:
+          username: ${{ secrets.DOCKERHUB_USERNAME }}
+          password: ${{ secrets.DOCKERHUB_TOKEN }}
       - id: build
         uses: docker/build-push-action@v6
         with:
@@ -29,9 +33,11 @@ jobs:
           platforms: linux/amd64
           push: true
           provenance: false
-          tags: ghcr.io/${{ github.repository_owner }}/proj-g01:submission
-      - name: Digest (copy this into the form)
+          tags: |
+            ${{ secrets.DOCKERHUB_USERNAME }}/dsai456-2627-${{ vars.TEAM_NAME }}:final
+            ghcr.io/${{ github.repository_owner }}/proj-g01:submission
+      - name: Image and digest
         run: |
-          echo "### Image: ghcr.io/${{ github.repository_owner }}/proj-g01:submission" >> $GITHUB_STEP_SUMMARY
+          echo "### docker pull ${{ secrets.DOCKERHUB_USERNAME }}/dsai456-2627-${{ vars.TEAM_NAME }}:final" >> $GITHUB_STEP_SUMMARY
           echo "### Digest: ${{ steps.build.outputs.digest }}" >> $GITHUB_STEP_SUMMARY
           echo "DIGEST=${{ steps.build.outputs.digest }}"

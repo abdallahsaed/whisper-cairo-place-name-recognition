@@ -2,5 +2,5 @@
 **/__pycache__
 data_survey
 cairo_biasing/runs
-cairo_biasing/dev
-cairo_biasing/real_cv_test
+cairo_biasing/dev/audio
+cairo_biasing/real_cv_test/audio
