@@ -1,0 +1,32 @@
+Sheet 10  -  read each sentence once, naturally, then pause 2 seconds.
+
+ 1. We're staying close to Manial.
+ 2. Drop me at Sharm El Sheikh, please.
+ 3. Can you take me to Mansoura, please?
+ 4. How much is a taxi to Imbaba?
+ 5. Drop me at Siwa, please.
+ 6. How much is this, please?
+ 7. Where is the nearest pharmacy?
+ 8. Let's meet at El Megharbelin at seven.
+ 9. Is breakfast included?
+10. Is there a metro near the Giza Plateau?
+11. Take me to Kitchener's Island, then to the Sultan Hassan Mosque.
+12. How much is a taxi to Rosetta?
+13. How long from Bab Zuweila to Kafr Al Gabal?
+14. Is there a metro near Pompey's Pillar?
+15. Is there a metro near Manial?
+16. Let's meet at Taht Al-Raba' at seven.
+17. Can you take me to Agouza, please?
+18. Is there a metro near Dakhla Oasis?
+19. Let's meet at Ain Shams at seven.
+20. How much is a taxi to Edfu?
+21. How much is a taxi to Philae?
+22. We're staying close to Taba.
+23. How do I get to Garden City from here?
+24. We're staying close to Mount Sinai.
+25. Let's meet at the Cairo Opera House at seven.
+26. Let's meet at Zawiyya Al-Hamra at seven.
+27. What time does Kom El Shoqafa open?
+28. Can you take me to Aswan, please?
+29. How do I get to Al-Maasara from here?
+30. Is Oman Square far from my hotel?

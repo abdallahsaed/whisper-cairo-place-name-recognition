@@ -1,0 +1,32 @@
+Sheet 05  -  read each sentence once, naturally, then pause 2 seconds.
+
+ 1. How do I get to the Cairo Tower from here?
+ 2. How do I get to Dubara Palace from here?
+ 3. Drop me at Philae, please.
+ 4. Let's meet at Elephantine at seven.
+ 5. Take me to Marsa Alam, then to Pompey's Pillar.
+ 6. Let's meet at Stanley Bridge at seven.
+ 7. Drop me at Ataba, please.
+ 8. How much is a taxi to Gharb Soheil?
+ 9. How much is a taxi to Dahshur?
+10. Can you take me to Sharm El Sheikh, please?
+11. What time does the Hatshepsut Temple open?
+12. Is there a metro near Bab El Nasr?
+13. Is there a metro near Medinet Habu?
+14. How do I get to Al-Maasara from here?
+15. How much is a taxi to the Cairo Citadel?
+16. Can you speak slowly, please?
+17. Let's meet at Oman Square at seven.
+18. Can you take me to Al-Azhar, please?
+19. Which bus goes to Ras Mohammed?
+20. Let's meet at the Colossi of Memnon at seven.
+21. Is there a metro near Al-Azhar?
+22. Please turn on the meter.
+23. Which bus goes to Wadi Natrun?
+24. Should we visit Garden City or Arab Al Tawila first?
+25. Drop me at Kharga, please.
+26. Can I pay by card?
+27. Is Nuweiba far from my hotel?
+28. Can you take me to the Sultan Hassan Mosque, please?
+29. Is Ain Shams far from my hotel?
+30. We're staying close to the Egyptian Museum.

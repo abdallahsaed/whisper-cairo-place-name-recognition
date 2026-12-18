@@ -1,0 +1,301 @@
+sheet,num,sentence,names,split_by_name
+1,1,Is Garden City far from my hotel?,"[""Garden City""]",train
+1,2,How much is a taxi to Cairo?,"[""Cairo""]",test
+1,3,Is there a metro near Bab El Nasr?,"[""Bab El Nasr""]",test
+1,4,"Drop me at El Tor, please.","[""El Tor""]",train
+1,5,I want to visit the Cairo Opera House tomorrow.,"[""Cairo Opera House""]",test
+1,6,Let's meet at Kharga at seven.,"[""Kharga""]",test
+1,7,"Can you take me to Ataba, please?","[""Ataba""]",train
+1,8,"Drop me at Arab Al Tawila, please.","[""Arab Al Tawila""]",train
+1,9,Which bus goes to the Bibliotheca Alexandrina?,"[""Bibliotheca Alexandrina""]",test
+1,10,"Can you take me to the Luxor Temple, please?","[""Luxor Temple""]",train
+1,11,We need a table for four.,[],neg
+1,12,"Take me to Pompey's Pillar, then to Elephantine.","[""Pompey's Pillar"", ""Elephantine""]",test
+1,13,What time does Zawiyya Al-Hamra open?,"[""Zawiyya Al-Hamra""]",test
+1,14,"Can you take me to Dakhla Oasis, please?","[""Dakhla Oasis""]",test
+1,15,Let's meet at Al Darrasa at seven.,"[""Al Darrasa""]",train
+1,16,Let's meet at the Giza Plateau at seven.,"[""Giza Plateau""]",test
+1,17,Where can I buy a SIM card?,[],neg
+1,18,Is Zagazig far from my hotel?,"[""Zagazig""]",train
+1,19,"Drop me at Aswan, please.","[""Aswan""]",test
+1,20,"Can you take me to Manshiyat Naser, please?","[""Manshiyat Naser""]",train
+1,21,Which bus goes to Port Said?,"[""Port Said""]",test
+1,22,Is breakfast included?,[],neg
+1,23,"Can you take me to Alexandria, please?","[""Alexandria""]",train
+1,24,Is there a metro near Zamalek?,"[""Zamalek""]",test
+1,25,How do I get to Kitchener's Island from here?,"[""Kitchener's Island""]",test
+1,26,How much is a taxi to Manial?,"[""Manial""]",train
+1,27,"Can you take me to 6th of October City, please?","[""6th of October City""]",train
+1,28,What time does Mokattam open?,"[""Mokattam""]",train
+1,29,"Take me to Tanta, then to Quseir.","[""Tanta"", ""Quseir""]",train
+1,30,"Can you take me to Abbassia, please?","[""Abbassia""]",test
+2,1,Is there a metro near Farafra?,"[""Farafra""]",train
+2,2,Which bus goes to Karnak?,"[""Karnak""]",test
+2,3,Is Damietta crowded on Fridays?,"[""Damietta""]",test
+2,4,What time does Zamalek open?,"[""Zamalek""]",test
+2,5,Is there a metro near the Aswan High Dam?,"[""Aswan High Dam""]",train
+2,6,How long from Dahshur to Tomb of Meresankh III?,"[""Dahshur"", ""Tomb of Meresankh III""]",test
+2,7,I want to visit the Cairo Opera House tomorrow.,"[""Cairo Opera House""]",test
+2,8,How do I get to 6th of October City from here?,"[""6th of October City""]",train
+2,9,Is Suez crowded on Fridays?,"[""Suez""]",test
+2,10,We're staying close to Hurghada.,"[""Hurghada""]",test
+2,11,"How much is this, please?",[],neg
+2,12,I want to visit Saint Catherine tomorrow.,"[""Saint Catherine""]",test
+2,13,We're staying close to Islamic Cairo.,"[""Islamic Cairo""]",train
+2,14,Is Sharm El Sheikh far from my hotel?,"[""Sharm El Sheikh""]",train
+2,15,How much is a taxi to Mohandessin?,"[""Mohandessin""]",test
+2,16,I want to visit the Muhammad Ali Mosque tomorrow.,"[""Muhammad Ali Mosque""]",train
+2,17,How much is a taxi to Mokattam?,"[""Mokattam""]",train
+2,18,What time does New Cairo open?,"[""New Cairo""]",test
+2,19,How do I get to Gezira from here?,"[""Gezira""]",test
+2,20,"Drop me at Beshtak Palace, please.","[""Beshtak Palace""]",train
+2,21,Which bus goes to El Gouna?,"[""El Gouna""]",train
+2,22,Is there a metro near Aswan?,"[""Aswan""]",test
+2,23,What time does Zamalek open?,"[""Zamalek""]",test
+2,24,"Can you speak slowly, please?",[],neg
+2,25,How much is a taxi to Imbaba?,"[""Imbaba""]",train
+2,26,I want to visit Nuweiba tomorrow.,"[""Nuweiba""]",train
+2,27,Is there a metro near Kom El Shoqafa?,"[""Kom El Shoqafa""]",train
+2,28,"Take me to Sahl Hasheesh, then to Ain Shams.","[""Sahl Hasheesh"", ""Ain Shams""]",train
+2,29,"Can you take me to Abbassia, please?","[""Abbassia""]",test
+2,30,Please turn on the meter.,[],neg
+3,1,Should we visit Tahrir or Bab Zuweila first?,"[""Tahrir"", ""Bab Zuweila""]",train
+3,2,Is Nasr City far from my hotel?,"[""Nasr City""]",train
+3,3,Should we visit Kitchener's Island or Lake Nasser first?,"[""Kitchener's Island"", ""Lake Nasser""]",test
+3,4,How do I get to Manial from here?,"[""Manial""]",train
+3,5,Is there a metro near Saint Catherine?,"[""Saint Catherine""]",test
+3,6,How much is a taxi to Manshiyat Naser?,"[""Manshiyat Naser""]",train
+3,7,"Can you speak slowly, please?",[],neg
+3,8,How much is a taxi to Talaat Harb?,"[""Talaat Harb""]",train
+3,9,"Drop me at the Cairo Citadel, please.","[""Cairo Citadel""]",train
+3,10,"Drop me at the Cairo Airport, please.","[""Cairo Airport""]",test
+3,11,"Drop me at Mokattam, please.","[""Mokattam""]",train
+3,12,"Drop me at Ain Shams, please.","[""Ain Shams""]",train
+3,13,"Drop me at Dahshur, please.","[""Dahshur""]",test
+3,14,Let's meet at Ras Mohammed at seven.,"[""Ras Mohammed""]",train
+3,15,Is the Ibn Tulun Mosque far from my hotel?,"[""Ibn Tulun Mosque""]",train
+3,16,How much is a taxi to Hurghada?,"[""Hurghada""]",test
+3,17,Is Damietta far from my hotel?,"[""Damietta""]",test
+3,18,Is breakfast included?,[],neg
+3,19,"Can you take me to Maadi, please?","[""Maadi""]",train
+3,20,Is there a metro near Hurghada?,"[""Hurghada""]",test
+3,21,Which bus goes to Kharga?,"[""Kharga""]",test
+3,22,Is Zamalek far from my hotel?,"[""Zamalek""]",test
+3,23,"Drop me at Heliopolis, please.","[""Heliopolis""]",test
+3,24,Which bus goes to Tomb of Meresankh III?,"[""Tomb of Meresankh III""]",test
+3,25,We're staying close to El Gouna.,"[""El Gouna""]",train
+3,26,Is there a metro near Islamic Cairo?,"[""Islamic Cairo""]",train
+3,27,Let's meet at Sheikh Zayed at seven.,"[""Sheikh Zayed""]",test
+3,28,How do I get to Zawiyya Al-Hamra from here?,"[""Zawiyya Al-Hamra""]",test
+3,29,What time does Lake Nasser open?,"[""Lake Nasser""]",test
+3,30,Please turn on the meter.,[],neg
+4,1,Is Faiyum far from my hotel?,"[""Faiyum""]",test
+4,2,Please turn on the meter.,[],neg
+4,3,How do I get to Ataba from here?,"[""Ataba""]",train
+4,4,Is there a metro near Al-Muizz Street?,"[""Al-Muizz Street""]",train
+4,5,Let's meet at Dakhla Oasis at seven.,"[""Dakhla Oasis""]",test
+4,6,"Can you take me to Rosetta, please?","[""Rosetta""]",test
+4,7,What time does the Cairo Citadel open?,"[""Cairo Citadel""]",train
+4,8,"Drop me at Rosetta, please.","[""Rosetta""]",test
+4,9,"Drop me at Safaga, please.","[""Safaga""]",train
+4,10,Is the Corniche far from my hotel?,"[""Corniche""]",train
+4,11,Which bus goes to Safaga?,"[""Safaga""]",train
+4,12,How much is a taxi to Sheikh Zayed?,"[""Sheikh Zayed""]",test
+4,13,Is Nasr City near Edfu?,"[""Nasr City"", ""Edfu""]",train
+4,14,Let's meet at Nuweiba at seven.,"[""Nuweiba""]",train
+4,15,Let's meet at Medinet Habu at seven.,"[""Medinet Habu""]",test
+4,16,Is Abu Simbel crowded on Fridays?,"[""Abu Simbel""]",train
+4,17,What time does Hurghada open?,"[""Hurghada""]",test
+4,18,We need a table for four.,[],neg
+4,19,Is Stanley Bridge far from my hotel?,"[""Stanley Bridge""]",train
+4,20,Which bus goes to Port Said?,"[""Port Said""]",test
+4,21,"Can you take me to Oman Square, please?","[""Oman Square""]",test
+4,22,Is 6th of October City far from my hotel?,"[""6th of October City""]",train
+4,23,"Drop me at Saint Catherine, please.","[""Saint Catherine""]",test
+4,24,How long from the Sultan Hassan Mosque to Ismailia?,"[""Sultan Hassan Mosque"", ""Ismailia""]",test
+4,25,We're staying close to Omar Makram Mosque.,"[""Omar Makram Mosque""]",train
+4,26,Where can I buy a SIM card?,[],neg
+4,27,Is Makadi far from my hotel?,"[""Makadi""]",train
+4,28,I want to visit Taba tomorrow.,"[""Taba""]",test
+4,29,What time does Rehab open?,"[""Rehab""]",test
+4,30,Is the City of the Dead crowded on Fridays?,"[""City of the Dead""]",test
+5,1,How do I get to the Cairo Tower from here?,"[""Cairo Tower""]",test
+5,2,How do I get to Dubara Palace from here?,"[""Dubara Palace""]",train
+5,3,"Drop me at Philae, please.","[""Philae""]",train
+5,4,Let's meet at Elephantine at seven.,"[""Elephantine""]",test
+5,5,"Take me to Marsa Alam, then to Pompey's Pillar.","[""Marsa Alam"", ""Pompey's Pillar""]",test
+5,6,Let's meet at Stanley Bridge at seven.,"[""Stanley Bridge""]",train
+5,7,"Drop me at Ataba, please.","[""Ataba""]",train
+5,8,How much is a taxi to Gharb Soheil?,"[""Gharb Soheil""]",test
+5,9,How much is a taxi to Dahshur?,"[""Dahshur""]",test
+5,10,"Can you take me to Sharm El Sheikh, please?","[""Sharm El Sheikh""]",train
+5,11,What time does the Hatshepsut Temple open?,"[""Hatshepsut Temple""]",train
+5,12,Is there a metro near Bab El Nasr?,"[""Bab El Nasr""]",test
+5,13,Is there a metro near Medinet Habu?,"[""Medinet Habu""]",test
+5,14,How do I get to Al-Maasara from here?,"[""Al-Maasara""]",train
+5,15,How much is a taxi to the Cairo Citadel?,"[""Cairo Citadel""]",train
+5,16,"Can you speak slowly, please?",[],neg
+5,17,Let's meet at Oman Square at seven.,"[""Oman Square""]",test
+5,18,"Can you take me to Al-Azhar, please?","[""Al-Azhar""]",test
+5,19,Which bus goes to Ras Mohammed?,"[""Ras Mohammed""]",train
+5,20,Let's meet at the Colossi of Memnon at seven.,"[""Colossi of Memnon""]",test
+5,21,Is there a metro near Al-Azhar?,"[""Al-Azhar""]",test
+5,22,Please turn on the meter.,[],neg
+5,23,Which bus goes to Wadi Natrun?,"[""Wadi Natrun""]",train
+5,24,Should we visit Garden City or Arab Al Tawila first?,"[""Garden City"", ""Arab Al Tawila""]",train
+5,25,"Drop me at Kharga, please.","[""Kharga""]",test
+5,26,Can I pay by card?,[],neg
+5,27,Is Nuweiba far from my hotel?,"[""Nuweiba""]",train
+5,28,"Can you take me to the Sultan Hassan Mosque, please?","[""Sultan Hassan Mosque""]",test
+5,29,Is Ain Shams far from my hotel?,"[""Ain Shams""]",train
+5,30,We're staying close to the Egyptian Museum.,"[""Egyptian Museum""]",test
+6,1,"Drop me at Zawiyya Al-Hamra, please.","[""Zawiyya Al-Hamra""]",test
+6,2,Is Agouza crowded on Fridays?,"[""Agouza""]",test
+6,3,Is Ismailia crowded on Fridays?,"[""Ismailia""]",test
+6,4,Where is the nearest pharmacy?,[],neg
+6,5,I want to visit the Corniche tomorrow.,"[""Corniche""]",train
+6,6,Is there a metro near Cairo?,"[""Cairo""]",test
+6,7,Which bus goes to Al-Muizz Street?,"[""Al-Muizz Street""]",train
+6,8,Which bus goes to Mansoura?,"[""Mansoura""]",test
+6,9,"Can you take me to the Cairo Citadel, please?","[""Cairo Citadel""]",train
+6,10,Should we visit Ain Sokhna or Siwa first?,"[""Ain Sokhna"", ""Siwa""]",train
+6,11,How much is a taxi to Bulaq?,"[""Bulaq""]",test
+6,12,Let's meet at the Ibn Tulun Mosque at seven.,"[""Ibn Tulun Mosque""]",train
+6,13,How do I get to Nasr City from here?,"[""Nasr City""]",train
+6,14,Let's meet at Faiyum at seven.,"[""Faiyum""]",test
+6,15,Is Zagazig crowded on Fridays?,"[""Zagazig""]",train
+6,16,Which bus goes to the Hanging Church?,"[""Hanging Church""]",test
+6,17,"Drop me at Dubara Palace, please.","[""Dubara Palace""]",train
+6,18,Which bus goes to Tanta?,"[""Tanta""]",train
+6,19,I want to visit the Ramesseum tomorrow.,"[""Ramesseum""]",test
+6,20,How much is a taxi to the Great Pyramid?,"[""Great Pyramid""]",test
+6,21,How much is a taxi to Philae?,"[""Philae""]",train
+6,22,We need a table for four.,[],neg
+6,23,"Drop me at Manshiyat Naser, please.","[""Manshiyat Naser""]",train
+6,24,"Take me to Marsa Alam, then to Mount Sinai.","[""Marsa Alam"", ""Mount Sinai""]",test
+6,25,"Can you take me to Elephantine, please?","[""Elephantine""]",test
+6,26,Is there a metro near Sheikh Zayed?,"[""Sheikh Zayed""]",test
+6,27,Which bus goes to Giza?,"[""Giza""]",train
+6,28,Let's meet at Zenhom at seven.,"[""Zenhom""]",train
+6,29,"How much is this, please?",[],neg
+6,30,How much is a taxi to Heliopolis?,"[""Heliopolis""]",test
+7,1,Is the Nilometer crowded on Fridays?,"[""Nilometer""]",test
+7,2,How much is a taxi to the Colossi of Memnon?,"[""Colossi of Memnon""]",test
+7,3,How do I get to Cairo from here?,"[""Cairo""]",test
+7,4,What time does Sohag open?,"[""Sohag""]",test
+7,5,"Drop me at Medinet Habu, please.","[""Medinet Habu""]",test
+7,6,How long from Hurghada to Pompey's Pillar?,"[""Hurghada"", ""Pompey's Pillar""]",test
+7,7,Is there a metro near Abbassia?,"[""Abbassia""]",test
+7,8,Should we visit Naama Bay or Islamic Cairo first?,"[""Naama Bay"", ""Islamic Cairo""]",train
+7,9,Let's meet at Safaga at seven.,"[""Safaga""]",train
+7,10,Is Rehab crowded on Fridays?,"[""Rehab""]",test
+7,11,Is the Bibliotheca Alexandrina far from my hotel?,"[""Bibliotheca Alexandrina""]",test
+7,12,"Can you take me to Wekalet El Ghouri, please?","[""Wekalet El Ghouri""]",train
+7,13,"Drop me at the City of the Dead, please.","[""City of the Dead""]",test
+7,14,Is there a metro near Luxor?,"[""Luxor""]",train
+7,15,"How much is this, please?",[],neg
+7,16,What time does Wadi Natrun open?,"[""Wadi Natrun""]",train
+7,17,Is there a metro near Al-Gawhara Palace?,"[""Al-Gawhara Palace""]",train
+7,18,"Drop me at Al-Muizz Street, please.","[""Al-Muizz Street""]",train
+7,19,Let's meet at Deir el-Bahari at seven.,"[""Deir el-Bahari""]",test
+7,20,"Can you speak slowly, please?",[],neg
+7,21,"Can you take me to Montaza, please?","[""Montaza""]",test
+7,22,Where is the nearest pharmacy?,[],neg
+7,23,Is there a metro near Manial?,"[""Manial""]",train
+7,24,We're staying close to Garden City.,"[""Garden City""]",train
+7,25,"Drop me at the White Desert, please.","[""White Desert""]",train
+7,26,Let's meet at Meidum at seven.,"[""Meidum""]",train
+7,27,What time does Tanta open?,"[""Tanta""]",train
+7,28,Is the Muhammad Ali Mosque crowded on Fridays?,"[""Muhammad Ali Mosque""]",train
+7,29,"Can you take me to Oman Square, please?","[""Oman Square""]",test
+7,30,Is Hurghada far from my hotel?,"[""Hurghada""]",test
+8,1,Is Dahshur crowded on Fridays?,"[""Dahshur""]",test
+8,2,Can I pay by card?,[],neg
+8,3,Is there a metro near the Muhammad Ali Mosque?,"[""Muhammad Ali Mosque""]",train
+8,4,Which bus goes to Taht Al-Raba'?,"[""Taht Al-Raba'""]",train
+8,5,We're staying close to Alexandria.,"[""Alexandria""]",train
+8,6,Is there a metro near Suez?,"[""Suez""]",test
+8,7,"Can you take me to Zagazig, please?","[""Zagazig""]",train
+8,8,Should we visit the Bibliotheca Alexandrina or the Nilometer first?,"[""Bibliotheca Alexandrina"", ""Nilometer""]",test
+8,9,Let's meet at Kitchener's Island at seven.,"[""Kitchener's Island""]",test
+8,10,How do I get to the Abdeen Palace from here?,"[""Abdeen Palace""]",test
+8,11,"Drop me at Imbaba, please.","[""Imbaba""]",train
+8,12,How long from Wekalet El Ghouri to Al-Gawhara Palace?,"[""Wekalet El Ghouri"", ""Al-Gawhara Palace""]",train
+8,13,I want to visit Wadi El Hitan tomorrow.,"[""Wadi El Hitan""]",train
+8,14,Where is the nearest pharmacy?,[],neg
+8,15,We need a table for four.,[],neg
+8,16,Is Rehab crowded on Fridays?,"[""Rehab""]",test
+8,17,Is there a metro near Ezbet El Nakhl?,"[""Ezbet El Nakhl""]",train
+8,18,What time does Arab Al Tawila open?,"[""Arab Al Tawila""]",train
+8,19,We're staying close to Pompey's Pillar.,"[""Pompey's Pillar""]",test
+8,20,Is there a metro near Minya?,"[""Minya""]",test
+8,21,What time does Qena open?,"[""Qena""]",train
+8,22,"Drop me at Abbassia, please.","[""Abbassia""]",test
+8,23,Is Hurghada crowded on Fridays?,"[""Hurghada""]",test
+8,24,Is Quseir crowded on Fridays?,"[""Quseir""]",train
+8,25,Let's meet at Beit El Sehemy at seven.,"[""Beit El Sehemy""]",test
+8,26,Is there a metro near Al Kawthar Mosque?,"[""Al Kawthar Mosque""]",train
+8,27,Is Mansoura far from my hotel?,"[""Mansoura""]",test
+8,28,"Can you take me to Karnak, please?","[""Karnak""]",test
+8,29,Is Maadi crowded on Fridays?,"[""Maadi""]",train
+8,30,What time does the Egyptian Museum open?,"[""Egyptian Museum""]",test
+9,1,Can I pay by card?,[],neg
+9,2,"Drop me at Agouza, please.","[""Agouza""]",test
+9,3,Is there a metro near the Sphinx?,"[""Sphinx""]",train
+9,4,We're staying close to Bahariya.,"[""Bahariya""]",train
+9,5,Is Downtown Cairo near Agouza?,"[""Downtown Cairo"", ""Agouza""]",test
+9,6,How much is a taxi to Ain Sokhna?,"[""Ain Sokhna""]",train
+9,7,How long from Dahab to Sahl Hasheesh?,"[""Dahab"", ""Sahl Hasheesh""]",train
+9,8,Let's meet at Lake Nasser at seven.,"[""Lake Nasser""]",test
+9,9,Let's meet at Gezira at seven.,"[""Gezira""]",test
+9,10,How do I get to Dubara Palace from here?,"[""Dubara Palace""]",train
+9,11,Is Al Darrasa far from my hotel?,"[""Al Darrasa""]",train
+9,12,Is there a metro near Zenhom?,"[""Zenhom""]",train
+9,13,I want to visit Karnak tomorrow.,"[""Karnak""]",test
+9,14,Is the Cairo Opera House crowded on Fridays?,"[""Cairo Opera House""]",test
+9,15,Where can I buy a SIM card?,[],neg
+9,16,How do I get to the Sultan Hassan Mosque from here?,"[""Sultan Hassan Mosque""]",test
+9,17,How much is a taxi to New Cairo?,"[""New Cairo""]",test
+9,18,Is there a metro near Aswan?,"[""Aswan""]",test
+9,19,We're staying close to Kitchener's Island.,"[""Kitchener's Island""]",test
+9,20,How do I get to Marsa Matruh from here?,"[""Marsa Matruh""]",train
+9,21,We're staying close to Quseir.,"[""Quseir""]",train
+9,22,"Drop me at Deir el-Bahari, please.","[""Deir el-Bahari""]",test
+9,23,Is Gharb Soheil far from my hotel?,"[""Gharb Soheil""]",test
+9,24,How much is a taxi to Giza?,"[""Giza""]",train
+9,25,We're staying close to Rosetta.,"[""Rosetta""]",test
+9,26,"Drop me at Talaat Harb, please.","[""Talaat Harb""]",train
+9,27,"Drop me at Madinaty, please.","[""Madinaty""]",train
+9,28,"Can you speak slowly, please?",[],neg
+9,29,Let's meet at Pompey's Pillar at seven.,"[""Pompey's Pillar""]",test
+9,30,Which bus goes to Asyut?,"[""Asyut""]",train
+10,1,We're staying close to Manial.,"[""Manial""]",train
+10,2,"Drop me at Sharm El Sheikh, please.","[""Sharm El Sheikh""]",train
+10,3,"Can you take me to Mansoura, please?","[""Mansoura""]",test
+10,4,How much is a taxi to Imbaba?,"[""Imbaba""]",train
+10,5,"Drop me at Siwa, please.","[""Siwa""]",train
+10,6,"How much is this, please?",[],neg
+10,7,Where is the nearest pharmacy?,[],neg
+10,8,Let's meet at El Megharbelin at seven.,"[""El Megharbelin""]",test
+10,9,Is breakfast included?,[],neg
+10,10,Is there a metro near the Giza Plateau?,"[""Giza Plateau""]",test
+10,11,"Take me to Kitchener's Island, then to the Sultan Hassan Mosque.","[""Kitchener's Island"", ""Sultan Hassan Mosque""]",test
+10,12,How much is a taxi to Rosetta?,"[""Rosetta""]",test
+10,13,How long from Bab Zuweila to Kafr Al Gabal?,"[""Bab Zuweila"", ""Kafr Al Gabal""]",train
+10,14,Is there a metro near Pompey's Pillar?,"[""Pompey's Pillar""]",test
+10,15,Is there a metro near Manial?,"[""Manial""]",train
+10,16,Let's meet at Taht Al-Raba' at seven.,"[""Taht Al-Raba'""]",train
+10,17,"Can you take me to Agouza, please?","[""Agouza""]",test
+10,18,Is there a metro near Dakhla Oasis?,"[""Dakhla Oasis""]",test
+10,19,Let's meet at Ain Shams at seven.,"[""Ain Shams""]",train
+10,20,How much is a taxi to Edfu?,"[""Edfu""]",train
+10,21,How much is a taxi to Philae?,"[""Philae""]",train
+10,22,We're staying close to Taba.,"[""Taba""]",test
+10,23,How do I get to Garden City from here?,"[""Garden City""]",train
+10,24,We're staying close to Mount Sinai.,"[""Mount Sinai""]",test
+10,25,Let's meet at the Cairo Opera House at seven.,"[""Cairo Opera House""]",test
+10,26,Let's meet at Zawiyya Al-Hamra at seven.,"[""Zawiyya Al-Hamra""]",test
+10,27,What time does Kom El Shoqafa open?,"[""Kom El Shoqafa""]",train
+10,28,"Can you take me to Aswan, please?","[""Aswan""]",test
+10,29,How do I get to Al-Maasara from here?,"[""Al-Maasara""]",train
+10,30,Is Oman Square far from my hotel?,"[""Oman Square""]",test

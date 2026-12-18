@@ -1,0 +1,32 @@
+Sheet 09  -  read each sentence once, naturally, then pause 2 seconds.
+
+ 1. Can I pay by card?
+ 2. Drop me at Agouza, please.
+ 3. Is there a metro near the Sphinx?
+ 4. We're staying close to Bahariya.
+ 5. Is Downtown Cairo near Agouza?
+ 6. How much is a taxi to Ain Sokhna?
+ 7. How long from Dahab to Sahl Hasheesh?
+ 8. Let's meet at Lake Nasser at seven.
+ 9. Let's meet at Gezira at seven.
+10. How do I get to Dubara Palace from here?
+11. Is Al Darrasa far from my hotel?
+12. Is there a metro near Zenhom?
+13. I want to visit Karnak tomorrow.
+14. Is the Cairo Opera House crowded on Fridays?
+15. Where can I buy a SIM card?
+16. How do I get to the Sultan Hassan Mosque from here?
+17. How much is a taxi to New Cairo?
+18. Is there a metro near Aswan?
+19. We're staying close to Kitchener's Island.
+20. How do I get to Marsa Matruh from here?
+21. We're staying close to Quseir.
+22. Drop me at Deir el-Bahari, please.
+23. Is Gharb Soheil far from my hotel?
+24. How much is a taxi to Giza?
+25. We're staying close to Rosetta.
+26. Drop me at Talaat Harb, please.
+27. Drop me at Madinaty, please.
+28. Can you speak slowly, please?
+29. Let's meet at Pompey's Pillar at seven.
+30. Which bus goes to Asyut?

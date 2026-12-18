@@ -1,0 +1,32 @@
+Sheet 07  -  read each sentence once, naturally, then pause 2 seconds.
+
+ 1. Is the Nilometer crowded on Fridays?
+ 2. How much is a taxi to the Colossi of Memnon?
+ 3. How do I get to Cairo from here?
+ 4. What time does Sohag open?
+ 5. Drop me at Medinet Habu, please.
+ 6. How long from Hurghada to Pompey's Pillar?
+ 7. Is there a metro near Abbassia?
+ 8. Should we visit Naama Bay or Islamic Cairo first?
+ 9. Let's meet at Safaga at seven.
+10. Is Rehab crowded on Fridays?
+11. Is the Bibliotheca Alexandrina far from my hotel?
+12. Can you take me to Wekalet El Ghouri, please?
+13. Drop me at the City of the Dead, please.
+14. Is there a metro near Luxor?
+15. How much is this, please?
+16. What time does Wadi Natrun open?
+17. Is there a metro near Al-Gawhara Palace?
+18. Drop me at Al-Muizz Street, please.
+19. Let's meet at Deir el-Bahari at seven.
+20. Can you speak slowly, please?
+21. Can you take me to Montaza, please?
+22. Where is the nearest pharmacy?
+23. Is there a metro near Manial?
+24. We're staying close to Garden City.
+25. Drop me at the White Desert, please.
+26. Let's meet at Meidum at seven.
+27. What time does Tanta open?
+28. Is the Muhammad Ali Mosque crowded on Fridays?
+29. Can you take me to Oman Square, please?
+30. Is Hurghada far from my hotel?

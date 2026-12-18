@@ -1,0 +1,32 @@
+Sheet 03  -  read each sentence once, naturally, then pause 2 seconds.
+
+ 1. Should we visit Tahrir or Bab Zuweila first?
+ 2. Is Nasr City far from my hotel?
+ 3. Should we visit Kitchener's Island or Lake Nasser first?
+ 4. How do I get to Manial from here?
+ 5. Is there a metro near Saint Catherine?
+ 6. How much is a taxi to Manshiyat Naser?
+ 7. Can you speak slowly, please?
+ 8. How much is a taxi to Talaat Harb?
+ 9. Drop me at the Cairo Citadel, please.
+10. Drop me at the Cairo Airport, please.
+11. Drop me at Mokattam, please.
+12. Drop me at Ain Shams, please.
+13. Drop me at Dahshur, please.
+14. Let's meet at Ras Mohammed at seven.
+15. Is the Ibn Tulun Mosque far from my hotel?
+16. How much is a taxi to Hurghada?
+17. Is Damietta far from my hotel?
+18. Is breakfast included?
+19. Can you take me to Maadi, please?
+20. Is there a metro near Hurghada?
+21. Which bus goes to Kharga?
+22. Is Zamalek far from my hotel?
+23. Drop me at Heliopolis, please.
+24. Which bus goes to Tomb of Meresankh III?
+25. We're staying close to El Gouna.
+26. Is there a metro near Islamic Cairo?
+27. Let's meet at Sheikh Zayed at seven.
+28. How do I get to Zawiyya Al-Hamra from here?
+29. What time does Lake Nasser open?
+30. Please turn on the meter.

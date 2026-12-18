@@ -1,0 +1,32 @@
+Sheet 02  -  read each sentence once, naturally, then pause 2 seconds.
+
+ 1. Is there a metro near Farafra?
+ 2. Which bus goes to Karnak?
+ 3. Is Damietta crowded on Fridays?
+ 4. What time does Zamalek open?
+ 5. Is there a metro near the Aswan High Dam?
+ 6. How long from Dahshur to Tomb of Meresankh III?
+ 7. I want to visit the Cairo Opera House tomorrow.
+ 8. How do I get to 6th of October City from here?
+ 9. Is Suez crowded on Fridays?
+10. We're staying close to Hurghada.
+11. How much is this, please?
+12. I want to visit Saint Catherine tomorrow.
+13. We're staying close to Islamic Cairo.
+14. Is Sharm El Sheikh far from my hotel?
+15. How much is a taxi to Mohandessin?
+16. I want to visit the Muhammad Ali Mosque tomorrow.
+17. How much is a taxi to Mokattam?
+18. What time does New Cairo open?
+19. How do I get to Gezira from here?
+20. Drop me at Beshtak Palace, please.
+21. Which bus goes to El Gouna?
+22. Is there a metro near Aswan?
+23. What time does Zamalek open?
+24. Can you speak slowly, please?
+25. How much is a taxi to Imbaba?
+26. I want to visit Nuweiba tomorrow.
+27. Is there a metro near Kom El Shoqafa?
+28. Take me to Sahl Hasheesh, then to Ain Shams.
+29. Can you take me to Abbassia, please?
+30. Please turn on the meter.

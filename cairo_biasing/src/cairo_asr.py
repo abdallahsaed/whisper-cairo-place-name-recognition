@@ -21,11 +21,15 @@ MODEL, REV = "openai/whisper-small", "973afd24965f72e36ca33b3055d56a652f456b4d"
 
 class CairoASR:
     def __init__(self, gazetteer_csv, k=5, thr=0.65, conf=0.8, trie_bonus=3.0, plain_zipf=None, threads=4,
-                 task="transcribe", language="en"):
-        """task="translate", language="ar" turns Egyptian Arabic or code-switched speech into English text."""
+                 task="transcribe", language="en", adapter=None):
+        """task="translate", language="ar" turns Egyptian Arabic or code-switched speech into English text.
+        adapter: path to a LoRA adapter folder (e.g. lora_adapter/) to use the fine-tuned model."""
         torch.set_num_threads(threads)
         self.proc = WhisperProcessor.from_pretrained(MODEL, revision=REV)
         self.model = WhisperForConditionalGeneration.from_pretrained(MODEL, revision=REV).eval()
+        if adapter:  # optional LoRA adapter (folder saved with save_pretrained), merged for plain CPU inference
+            from peft import PeftModel
+            self.model = PeftModel.from_pretrained(self.model, adapter).merge_and_unload().eval()
         self.tok = self.proc.tokenizer
         self.gaz = M.Gazetteer(pd.read_csv(gazetteer_csv).name.tolist())
         self.k, self.thr, self.conf, self.bonus, self.plain_zipf = k, thr, conf, trie_bonus, plain_zipf

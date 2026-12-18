@@ -1,0 +1,32 @@
+Sheet 01  -  read each sentence once, naturally, then pause 2 seconds.
+
+ 1. Is Garden City far from my hotel?
+ 2. How much is a taxi to Cairo?
+ 3. Is there a metro near Bab El Nasr?
+ 4. Drop me at El Tor, please.
+ 5. I want to visit the Cairo Opera House tomorrow.
+ 6. Let's meet at Kharga at seven.
+ 7. Can you take me to Ataba, please?
+ 8. Drop me at Arab Al Tawila, please.
+ 9. Which bus goes to the Bibliotheca Alexandrina?
+10. Can you take me to the Luxor Temple, please?
+11. We need a table for four.
+12. Take me to Pompey's Pillar, then to Elephantine.
+13. What time does Zawiyya Al-Hamra open?
+14. Can you take me to Dakhla Oasis, please?
+15. Let's meet at Al Darrasa at seven.
+16. Let's meet at the Giza Plateau at seven.
+17. Where can I buy a SIM card?
+18. Is Zagazig far from my hotel?
+19. Drop me at Aswan, please.
+20. Can you take me to Manshiyat Naser, please?
+21. Which bus goes to Port Said?
+22. Is breakfast included?
+23. Can you take me to Alexandria, please?
+24. Is there a metro near Zamalek?
+25. How do I get to Kitchener's Island from here?
+26. How much is a taxi to Manial?
+27. Can you take me to 6th of October City, please?
+28. What time does Mokattam open?
+29. Take me to Tanta, then to Quseir.
+30. Can you take me to Abbassia, please?

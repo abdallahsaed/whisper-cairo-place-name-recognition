@@ -1,0 +1,3 @@
+speaker_id,sheet,split,gender,age_range,first_language,home_city,english_level,phone_model,place,date,notes
+S001,1,test,F,18-25,Egyptian Arabic,Cairo,intermediate,Samsung A52,indoor,2026-12-20,
+S002,2,test,M,26-35,Egyptian Arabic,Alexandria,good,iPhone 12,street,2026-12-20,repeated sentence 7

@@ -1,0 +1,32 @@
+Sheet 08  -  read each sentence once, naturally, then pause 2 seconds.
+
+ 1. Is Dahshur crowded on Fridays?
+ 2. Can I pay by card?
+ 3. Is there a metro near the Muhammad Ali Mosque?
+ 4. Which bus goes to Taht Al-Raba'?
+ 5. We're staying close to Alexandria.
+ 6. Is there a metro near Suez?
+ 7. Can you take me to Zagazig, please?
+ 8. Should we visit the Bibliotheca Alexandrina or the Nilometer first?
+ 9. Let's meet at Kitchener's Island at seven.
+10. How do I get to the Abdeen Palace from here?
+11. Drop me at Imbaba, please.
+12. How long from Wekalet El Ghouri to Al-Gawhara Palace?
+13. I want to visit Wadi El Hitan tomorrow.
+14. Where is the nearest pharmacy?
+15. We need a table for four.
+16. Is Rehab crowded on Fridays?
+17. Is there a metro near Ezbet El Nakhl?
+18. What time does Arab Al Tawila open?
+19. We're staying close to Pompey's Pillar.
+20. Is there a metro near Minya?
+21. What time does Qena open?
+22. Drop me at Abbassia, please.
+23. Is Hurghada crowded on Fridays?
+24. Is Quseir crowded on Fridays?
+25. Let's meet at Beit El Sehemy at seven.
+26. Is there a metro near Al Kawthar Mosque?
+27. Is Mansoura far from my hotel?
+28. Can you take me to Karnak, please?
+29. Is Maadi crowded on Fridays?
+30. What time does the Egyptian Museum open?

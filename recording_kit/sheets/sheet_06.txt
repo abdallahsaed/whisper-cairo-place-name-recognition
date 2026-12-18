@@ -1,0 +1,32 @@
+Sheet 06  -  read each sentence once, naturally, then pause 2 seconds.
+
+ 1. Drop me at Zawiyya Al-Hamra, please.
+ 2. Is Agouza crowded on Fridays?
+ 3. Is Ismailia crowded on Fridays?
+ 4. Where is the nearest pharmacy?
+ 5. I want to visit the Corniche tomorrow.
+ 6. Is there a metro near Cairo?
+ 7. Which bus goes to Al-Muizz Street?
+ 8. Which bus goes to Mansoura?
+ 9. Can you take me to the Cairo Citadel, please?
+10. Should we visit Ain Sokhna or Siwa first?
+11. How much is a taxi to Bulaq?
+12. Let's meet at the Ibn Tulun Mosque at seven.
+13. How do I get to Nasr City from here?
+14. Let's meet at Faiyum at seven.
+15. Is Zagazig crowded on Fridays?
+16. Which bus goes to the Hanging Church?
+17. Drop me at Dubara Palace, please.
+18. Which bus goes to Tanta?
+19. I want to visit the Ramesseum tomorrow.
+20. How much is a taxi to the Great Pyramid?
+21. How much is a taxi to Philae?
+22. We need a table for four.
+23. Drop me at Manshiyat Naser, please.
+24. Take me to Marsa Alam, then to Mount Sinai.
+25. Can you take me to Elephantine, please?
+26. Is there a metro near Sheikh Zayed?
+27. Which bus goes to Giza?
+28. Let's meet at Zenhom at seven.
+29. How much is this, please?
+30. How much is a taxi to Heliopolis?

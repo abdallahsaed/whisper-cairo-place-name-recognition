@@ -1,0 +1,32 @@
+Sheet 04  -  read each sentence once, naturally, then pause 2 seconds.
+
+ 1. Is Faiyum far from my hotel?
+ 2. Please turn on the meter.
+ 3. How do I get to Ataba from here?
+ 4. Is there a metro near Al-Muizz Street?
+ 5. Let's meet at Dakhla Oasis at seven.
+ 6. Can you take me to Rosetta, please?
+ 7. What time does the Cairo Citadel open?
+ 8. Drop me at Rosetta, please.
+ 9. Drop me at Safaga, please.
+10. Is the Corniche far from my hotel?
+11. Which bus goes to Safaga?
+12. How much is a taxi to Sheikh Zayed?
+13. Is Nasr City near Edfu?
+14. Let's meet at Nuweiba at seven.
+15. Let's meet at Medinet Habu at seven.
+16. Is Abu Simbel crowded on Fridays?
+17. What time does Hurghada open?
+18. We need a table for four.
+19. Is Stanley Bridge far from my hotel?
+20. Which bus goes to Port Said?
+21. Can you take me to Oman Square, please?
+22. Is 6th of October City far from my hotel?
+23. Drop me at Saint Catherine, please.
+24. How long from the Sultan Hassan Mosque to Ismailia?
+25. We're staying close to Omar Makram Mosque.
+26. Where can I buy a SIM card?
+27. Is Makadi far from my hotel?
+28. I want to visit Taba tomorrow.
+29. What time does Rehab open?
+30. Is the City of the Dead crowded on Fridays?
