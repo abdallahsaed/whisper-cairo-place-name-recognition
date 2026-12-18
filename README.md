@@ -140,7 +140,7 @@ Audio clips from third-party datasets keep their original licences. See `data_su
 ## 8. Next steps
 
 1. **Own recordings.** Record 20–50 consented Egyptian speakers reading Cairo place-name queries. This becomes the final test set (plan in `data_survey/REPORT.md`).
-2. **LoRA fine-tuning** of Whisper on place-name speech (in progress), compared against and combined with the training-free pipeline.
+2. **LoRA fine-tuning** of Whisper on place-name speech (done), compared against and combined with the training-free pipeline.
 3. **Audio-level retrieval.** Match candidates on Whisper encoder features (DTW, CB-Whisper style) rather than on pass-1 text, so names Whisper misspells badly can still be found.
 4. Gazetteer alias merging and TTS alias mining.
 5. Comparators: Whisper large-v3-turbo, Parakeet TDT v3; Cairo KenLM shallow fusion.
