@@ -148,3 +148,19 @@ Audio clips from third-party datasets keep their original licences. See `data_su
 ## Attribution
 
 Map data © OpenStreetMap contributors, available under the Open Database License (ODbL), via Overture Maps Foundation.
+
+## Git LFS and Audio Files
+
+This repository uses Git LFS to manage large audio files.
+
+When cloning the repository, make sure Git LFS is installed and run:
+
+```bash
+git lfs install
+git lfs pull
+git lfs fsck
+```
+
+Downloading the repository as a ZIP file may result in receiving LFS pointer files instead of the original audio recordings.
+
+Always verify that the audio files are readable before running the speech recognition pipeline.
