@@ -1,166 +1,227 @@
 # Whisper Cairo Place-Name Recognition
 
-Training-free biasing of **Whisper Small** so it gets **Cairo and Egyptian place names** right in English speech, including speech from Egyptian and other non-native speakers.
+Speech recognition models mishear Cairo and Egyptian place names. This project makes **Whisper Small** write them correctly in English speech, on an ordinary CPU, in two stages:
 
+1. **Look up and hint (no training).** Words that sound like a known place are matched against a list of place names, and Whisper listens again with the best matches as a hint.
+2. **Light fine-tuning (LoRA).** A small adapter teaches Whisper to handle short place-name queries better.
 
+| What was said | Whisper Small | This system |
+|---|---|---|
+| Let's meet in front of **El Khawas** at six. | Let's meet in front of **El Kawaz** at 6. | Let's meet in front of **El Khawas** at 6. |
+| How do I get to **Al Khalifa Al Qaher Street** from here? | How do I get to **alcohol for Alcahar Street** from here? | How do I get to **Al Khalifa Al Qaher Street** from here? |
+| Is there a bus from **Al Wehda Square** to Al Cornish Street? | is there a bus from **Alweida Square** to Al Cornish Street. | Is there a bus from **Al Wehda Square** to Al Cornish Street? |
 
-## 1. The problem
+*(Clips `cairo000`, `cairo006` and `cairo007` of the synthetic test set.)*
 
-General ASR models handle common English well but fail on local names. Ask Whisper Small about *"how do I get to El Tayaran Street"* or *"is Khan el-Khalili open"* and it often writes a plausible English word instead of the place. On our synthetic Cairo test set, plain Whisper Small spells only **17.5%** of place names correctly.
-
-Place names are exactly the words a navigation, tourism or booking app cannot afford to miss. The goal is to fix them **without retraining the model** (phase 1), on CPU, using only a list of known places (a gazetteer).
-
-## 2. Pipeline
-
-```
- audio ──► Pass 1: Whisper Small (greedy) + per-word confidence
-              │
-              ▼
-          Retrieval: phonetic (Metaphone) matching of low-confidence word windows
-                     against the gazetteer  →  up to 5 candidate names
-                     (names already spelled exactly as in the gazetteer are protected;
-                      confidence gate < 0.8, match threshold 0.65)
-              │  no candidates → return pass 1
-              ▼
-          Pass 2: Whisper again with the candidates in the prompt (best match last)
-                  + a trie logit bonus (+3.0) that only boosts those candidate names
-              │
-              ▼
-          Guard: if pass 2 loops or loses more than half the words → fall back to pass 1
-              │
-              ▼
-          final transcript (+ candidates, + confidence for "did you mean …?")
-```
-
-This is version **v4** of the method, the one we recommend. Earlier variants (plain prompt, full-gazetteer trie, IPA retrieval) are kept in `methods.py` for comparison. A full-gazetteer trie doubled WER, and IPA (espeak) retrieval was no better than Metaphone.
-
-## 3. Repository layout
-
-```
-cairo_biasing/
-  src/
-    cairo_asr.py          ← entry point (v4 pipeline, CairoASR class + CLI)
-    methods.py            retrieval v2/v3/v4, TrieBias logits processor, guard
-    run.py, evaluate.py   experiment runner and scorer (paths assume /home/user/cairo; edit ROOT)
-    queue*.sh             experiment queues
-    fetch_overture.py, build_gazetteer.py, *.parquet   Cairo gazetteer from Overture Maps (release 2026-12-16.0)
-    egypt_gazetteer.py    Egypt-wide gazetteer
-    make_devset.py        synthetic Piper TTS set generator (dev seed 20261217, test seed 20261218)
-    arzen_eval.py         ArzEn (real Egyptian speech) evaluation
-    ipa.py                IPA retrieval experiment
-  cairo_gazetteer.csv     2,241 Cairo names (streets, districts, landmarks)
-  egypt_gazetteer.csv     2,474 Egypt names
-  dev/, test/             150 synthetic clips each + devset.csv (no names shared between them)
-  real_cv_test/           Common Voice real-speech test: selection, gazetteer (2,579 names), scripts, outputs
-  runs/<set>/*.jsonl      raw per-clip outputs
-  results_<set>_*.csv     scores (summary, per clip, per name, paired)
-  arzen_v4.json           ArzEn per-clip results
-  data_survey.md          first real-speech dataset survey
-data_survey/
-  REPORT.md               survey of ~40 public speech datasets for Egyptian / place-name speech
-  ACQUISITION.md          paid / academic acquisition options and licences
-  arzen_place_mentions.csv, scripts/, ...
-```
-
-## 4. How to run
-
-Python 3.10+, CPU is enough (~2.5 s per clip on 4 cores).
+## Run with Docker
 
 ```bash
-pip install torch==2.15.0 transformers==5.27.0 jellyfish rapidfuzz wordfreq librosa soundfile pandas
-cd cairo_biasing/src
-python cairo_asr.py ../cairo_gazetteer.csv ../test/audio/cairo000.wav
+docker pull ghcr.io/abdallahsaed/proj-g01:submission
+docker run --rm ghcr.io/abdallahsaed/proj-g01:submission
 ```
 
-Output per file: the pass-1 text, the final text, the retrieved names and the time taken.
+Nothing else to install. After the download it runs offline on CPU. It evaluates the three systems on the first 20 test clips, then prints an error analysis, the LoRA training curve and the saved full results. It takes a few minutes.
 
-From Python:
+| Goal | Command |
+|---|---|
+| Transcribe your own recordings | `docker run --rm -v "$PWD/my_audio:/in" ghcr.io/abdallahsaed/proj-g01:submission` |
+| Save the results to a folder | `docker run --rm -v "$PWD/out:/out" ghcr.io/abdallahsaed/proj-g01:submission` |
+| Run the full 150-clip test (about 15 minutes) | `docker run --rm -e N_CLIPS=150 ghcr.io/abdallahsaed/proj-g01:submission` |
 
-```python
-from cairo_asr import CairoASR
+On Windows Command Prompt, write `%cd%` instead of `$PWD`. More details are in [`docker/README.md`](docker/README.md).
 
-asr = CairoASR("../cairo_gazetteer.csv")      # v4 defaults: k=5, thr=0.65, conf=0.8, trie_bonus=3.0
-out = asr.transcribe("question.wav")
-out["text"]          # final transcript
-out["first_pass"]    # plain Whisper output
-out["candidates"]    # retrieved gazetteer names
-out["fallback"]      # True if the guard returned pass 1
-```
+## Results
 
-For Egyptian Arabic or code-switched speech, translate to English text:
-`CairoASR(gaz, task="translate", language="ar")`.
-
-The model is pinned to `openai/whisper-small` revision `973afd2`. `cairo_asr.py` reproduces the experiment condition `RETTRIEv4` exactly (40/40 clips checked).
-
-## 5. Results
-
-Recall is **strict name recall**: the name must appear correctly spelled in the transcript. Each pair of numbers is plain Whisper Small → v4.
-
-| Test set | Speech | Name recall | WER | Notes |
+| Test set | Metric | Whisper Small | + Hint (v4) | + Hint + LoRA |
 |---|---|---|---|---|
-| Cairo test (150 clips, 160 names) | synthetic (Piper TTS, 9 voices incl. Arabic L2 speakers) | **17.5% → 68.1%** | 21.7% → 10.5% | 81 names fixed, 0 broken; 0/30 no-place clips got a false name |
-| Cairo test, 5 dB street noise (v2) | synthetic + noise | 16.2% → 59.4% | 23.1% → 13.0% | |
-| Common Voice 17 en (343 clips, 284 speakers) | **real**, mixed accents, Egyptian places | **72.2% → 84.5%** | 12.1% → 11.2% | 47 fixed, 2 broken; less-famous names 53.1% → 74.8% |
-| ArzEn (65 dev+test clips, 84 place mentions) | **real Egyptian** Arabic/English, translate mode | 20.2% → 25.0% | – | 4 fixed, 0 broken; pass 1 is the bottleneck |
-| 80 real benchmark clips, 32k world-city list | real | 89.6% → 90.9% | 10.8% → 10.7% | used to tune v4; 4/24 no-place clips got an obscure world name |
+| **Real speech**: Common Voice, 343 clips, 284 speakers, mixed accents | Place names correct | 72.2% | 84.5% | **86.9%** |
+| | Word error rate (WER) | 12.1% | 11.2% | **10.0%** |
+| **Synthetic speech**: Cairo test, 150 clips | Place names correct | 17.5% | 68.1% | **80.6%** |
+| | Word error rate (WER) | 21.7% | 10.5% | **6.7%** |
 
-Notes:
-- The Common Voice score matches each place with a list of accepted spellings (aliases). With exact spelling only, the same outputs give 60.2% → 76.0%.
-- The 80-clip benchmark set was used to tune v4, so it is not an independent test.
-- `ORACLE` rows in the results files feed the true names into the prompt. They are a ceiling (≈96% recall), not a result.
+How to read these numbers:
 
-### Caveats
+- **On real speech, most of the gain comes from the hint.** The extra gain from LoRA (84.5% to 86.9%) is not statistically significant: 17 names fixed, 8 broken, p = 0.11.
+- **LoRA makes long, general speech worse.** On conversational People's Speech clips, WER rises from 11.0% (hint only) to 14.5%. Use the adapter for short place-name queries only.
+- **The synthetic test is not the real target.** It uses text-to-speech voices. The real test uses real people, but with mixed accents and mostly well-known places. Egyptian speakers saying Cairo street and district names in English have not been measured at scale yet.
 
-- **Wrong real place.** On the Cairo test, 8 of 120 place clips got a *different real Cairo place* (e.g. "Tahrir" instead of "Tayaran"), plus 8 spelling twins. Fuzzy recall is 33.8% → 73.8%.
-- **Confidence for "did you mean".** A per-name confidence score (rank-0 match score plus its lead over the next candidate) is right **92%** of the time when high. Use it to decide when to ask the user to confirm instead of trusting the name silently.
-- Synthetic TTS results are optimistic. Real Egyptian-accented English is the true target and is not yet measured at scale.
+[Detailed results](#detailed-results) are below.
 
-## 6. Data sources and licences
+## Run with Python
 
-| Data | Use here | Licence / condition |
-|---|---|---|
-| [Overture Maps](https://overturemaps.org) places, divisions, roads (release 2026-12-16.0) | gazetteers | Roads include OpenStreetMap data: **© OpenStreetMap contributors, ODbL 1.0**, attribution required; other themes under CDLA-Permissive-2.0 / ODbL per Overture's per-theme terms |
-| [Piper TTS](https://github.com/rhasspy/piper) voices | synthetic dev/test audio | The L2-ARCTIC-based voice (Arabic speakers ABA, SKA, YBAA, ZHAA) is **CC BY-NC**: evaluation only, not for production training |
-| [Common Voice 17 English](https://commonvoice.mozilla.org) (via `fixie-ai` HF mirror) | real-speech test | **CC0** |
-| [ArzEn](https://huggingface.co/datasets/marioraafat10/arzen-clean) Egyptian Arabic-English | real Egyptian dev | HF copy says CC BY-SA, but the official page states no licence. **Ask the authors before any production use.** |
-| [OpenAI Whisper Small](https://huggingface.co/openai/whisper-small) | model | MIT |
-| [modulate/entity-transcription-benchmark](https://huggingface.co/datasets/modulate/entity-transcription-benchmark) | 80-clip pilot set | CC BY-SA 4.0 |
-
-Audio clips from third-party datasets keep their original licences. See `data_survey/REPORT.md` and `data_survey/ACQUISITION.md` for the full survey.
-
-## 7. Limitations
-
-- No public corpus of Egyptian-accented English with Cairo place names exists. The main test set is synthetic.
-- Retrieval works on the pass-1 *text*. If Whisper writes something far from the name, retrieval cannot find it (this is the ArzEn bottleneck).
-- Retrieval can pick a different real place that sounds similar (see caveats).
-- In translate mode, pass 2 sometimes rewords the sentence. A span-level merge of pass 1 and pass 2 is needed.
-- The gazetteer has no alias merging yet (e.g. "Midan Tahrir" / "Tahrir Square").
-- Two Whisper passes cost about 2× the time of one pass on clips where a name is retrieved.
-
-## 8. Next steps
-
-1. **Own recordings.** Record 20–50 consented Egyptian speakers reading Cairo place-name queries. This becomes the final test set (plan in `data_survey/REPORT.md`).
-2. **LoRA fine-tuning** of Whisper on place-name speech (done), compared against and combined with the training-free pipeline.
-3. **Audio-level retrieval.** Match candidates on Whisper encoder features (DTW, CB-Whisper style) rather than on pass-1 text, so names Whisper misspells badly can still be found.
-4. Gazetteer alias merging and TTS alias mining.
-5. Comparators: Whisper large-v3-turbo, Parakeet TDT v3; Cairo KenLM shallow fusion.
-
-## Attribution
-
-Map data © OpenStreetMap contributors, available under the Open Database License (ODbL), via Overture Maps Foundation.
-
-## Git LFS and Audio Files
-
-This repository uses Git LFS to manage large audio files.
-
-When cloning the repository, make sure Git LFS is installed and run:
+The audio files are stored with **Git LFS**, so install it before cloning:
 
 ```bash
 git lfs install
+git clone https://github.com/abdallahsaed/whisper-cairo-place-name-recognition.git
+cd whisper-cairo-place-name-recognition
 git lfs pull
 git lfs fsck
 ```
 
-Downloading the repository as a ZIP file may result in receiving LFS pointer files instead of the original audio recordings.
+> Downloading the repository as a ZIP file may give you small LFS pointer files instead of the audio. If a `.wav` file will not open, run `git lfs pull` in a proper clone.
 
-Always verify that the audio files are readable before running the speech recognition pipeline.
+Install the packages (the same versions as the Docker image, which uses Python 3.13):
+
+```bash
+pip install torch==2.15.0 transformers==5.27.0 peft==0.22.0 accelerate==1.16.0 \
+    librosa==1.1.0 soundfile==0.14.0 numpy==2.5.5 pandas==3.1.2 \
+    jellyfish==1.3.0 rapidfuzz==4.0.0 wordfreq==3.1.1
+```
+
+A Windows setup is described in [`ENVIRONMENT.md`](ENVIRONMENT.md).
+
+Transcribe a clip from the command line. This uses the hint only, without LoRA:
+
+```bash
+cd cairo_biasing/src
+python cairo_asr.py ../cairo_gazetteer.csv ../test/audio/cairo000.wav
+```
+
+Use the full system, with LoRA, from Python (also inside `cairo_biasing/src`):
+
+```python
+from cairo_asr import CairoASR
+
+asr = CairoASR("../cairo_gazetteer.csv", adapter="../lora/lora_adapter")  # leave out adapter= for hint only
+out = asr.transcribe("../test/audio/cairo000.wav")
+
+out["text"]          # final transcript
+out["first_pass"]    # transcript before the hint
+out["candidates"]    # place names that were looked up, with match scores
+out["fallback"]      # True if the safety check kept the first transcript
+```
+
+Expect about 2 to 2.5 seconds per short clip on 4 CPU cores. The first run downloads Whisper Small from Hugging Face.
+
+For Egyptian Arabic or mixed Arabic-English speech, `CairoASR(gazetteer, task="translate", language="ar")` writes English text. This mode is experimental (see the ArzEn row in the detailed results).
+
+## How it works
+
+```
+ audio ──► Pass 1: Whisper Small + a confidence score per word
+              │
+              ▼
+          Look-up: low-confidence words are compared by sound (Metaphone)
+                   with the place list  →  up to 5 candidate names
+              │  no candidates → return pass 1
+              ▼
+          Pass 2: Whisper again, with the candidates in its prompt
+                  and a small score bonus for writing those names
+              │
+              ▼
+          Safety check: if pass 2 loops or loses more than half the words → keep pass 1
+              │
+              ▼
+          final transcript
+```
+
+This is version **v4** of the method. Settings: 5 candidates, match threshold 0.65, confidence gate 0.8, score bonus 3.0. Names that pass 1 already spelled exactly as in the place list are protected.
+
+Earlier variants are kept in `methods.py` and `ipa.py` for comparison. Boosting the full place list instead of a few candidates doubled WER in its strongest setting, and matching on IPA was no better than Metaphone.
+
+### LoRA fine-tuning
+
+| | |
+|---|---|
+| Base model | `openai/whisper-small`, revision `973afd2` |
+| Adapter | rank 16 on the attention layers of encoder and decoder, 3.5 M trainable parameters (1.4%) |
+| Synthetic training data | 2,000 Piper TTS clips, part of them with street noise added |
+| Real training data | about 720 Common Voice clips with non-US accents |
+| Training | 680 steps, batch size 4, about 2 hours on CPU |
+
+- **Learning to use hints.** Many training examples include a prompt with the right name, similar-sounding wrong names, or only wrong names, so the model learns when to trust the hint.
+- **Kept separate from the tests.** Synthetic training names exclude the names in the dev, Cairo and Common Voice tests. The voices, sentence templates and Common Voice speakers also differ. One test name (Hadaiq el Qubbah) appears in training under other spellings; the hint-only system already gets it right, so it does not affect the LoRA gain.
+- **LoRA needs the hint.** The adapter without the look-up reaches only 25.0% on the synthetic test and 71.4% on real speech.
+
+## Detailed results
+
+A name counts as correct only if it is spelled correctly in the transcript.
+
+| Test set | Speech | Whisper Small → system | WER | Notes |
+|---|---|---|---|---|
+| Cairo test, hint | synthetic, 9 voices | 17.5% → 68.1% | 21.7% → 10.5% | 160 names: 81 fixed, 0 broken |
+| Cairo test, hint + LoRA | synthetic | 17.5% → 80.6% | 21.7% → 6.7% | 101 fixed, 0 broken; better than hint only (p = 0.003) |
+| Cairo test, 5 dB street noise, hint (v2) | synthetic + noise | 16.2% → 59.4% | 23.1% → 13.0% | measured with an earlier version |
+| Common Voice 17, hint | real, mixed accents | 72.2% → 84.5% | 12.1% → 11.2% | 367 names: 47 fixed, 2 broken |
+| Common Voice 17, hint + LoRA | real, mixed accents | 72.2% → 86.9% | 12.1% → 10.0% | 62 fixed, 8 broken |
+| Common Voice 17, less famous names only | real, mixed accents | 53.1% → 74.8% (hint) → 78.9% (+ LoRA) | – | 147 names |
+| ArzEn, translate mode, hint | real Egyptian, Arabic-English | 20.2% → 25.0% | – | 84 names in 65 clips; the first pass is the bottleneck |
+| General benchmark, hint | real, world place names | 89.6% → 90.9% | 10.8% → 10.7% | 80 clips, used to tune v4, so not an independent test |
+| General benchmark, hint + LoRA | real, world place names | 89.6% → 88.3% | 10.8% → 12.8% | LoRA does not help here |
+
+- The Common Voice score accepts several spellings of the same place. With one exact spelling only, the hint takes it from 60.2% to 76.0%.
+- On the synthetic test, none of the 30 clips without a place had a false name added. On the general benchmark, 4 of 24 did, using a list of 32,000 world cities.
+- `ORACLE` rows in the result files put the true names in the prompt. They show the ceiling (about 96%) and are not a result of the system.
+
+To re-score the saved Common Voice outputs without running any model:
+
+```bash
+pip install jiwer pyahocorasick
+cd cairo_biasing/real_cv_test
+PYTHONPATH=../../data_survey/real_speech_scout/code python cv_score.py cv_k5.jsonl     # hint only
+PYTHONPATH=../../data_survey/real_speech_scout/code python cv_score.py cv_LORA.jsonl   # hint + LoRA
+```
+
+In the output for `cv_LORA.jsonl`, the column `B0` is the LoRA model's own first pass, not plain Whisper.
+
+## Limitations
+
+- **30-second limit.** Longer audio is cut at 30 seconds without a warning. Split long recordings first.
+- **It can pick the wrong real place.** On the synthetic test, the hint-only system wrote a different Cairo place in 8 of 120 clips, for example "Tahrir" instead of "Tayaran". When the written name was the top match with a lead over the next candidate, it was right 92% of the time (72 of 78). In other cases, an application should ask "did you mean …?".
+- **Only listed names can be fixed.** Names missing from the place list get no hint.
+- **The first pass matters.** If Whisper writes something that sounds nothing like the name, the look-up cannot find it.
+- **Spelling variants are not merged.** "Midan Tahrir" and "Tahrir Square" are separate entries.
+- **Two passes take longer.** Clips where a name is looked up need about twice the time.
+- **Most experiment scripts need path edits.** Training, evaluation and data-building scripts contain paths from the original machine (`/home/user/...`). The general benchmark run also needs files that are not in this repository. `cairo_asr.py`, `methods.py`, the Docker image and `recording_kit/segment_and_eval.py` work without edits.
+
+## Repository layout
+
+```
+cairo_biasing/
+  src/
+    cairo_asr.py            ← start here: the full pipeline (CairoASR class + command line)
+    methods.py              look-up, score bonus and safety check
+    run.py, evaluate.py     experiment runner and scorer
+    make_devset.py          builds the synthetic dev and test sets
+    fetch_overture.py, build_gazetteer.py, egypt_gazetteer.py   build the place lists
+    arzen_eval.py, ipa.py, queue*.sh   ArzEn evaluation, IPA experiment, run scripts
+  lora/                     fine-tuning: training data lists, training and evaluation code, logs
+    lora_adapter/           the trained adapter
+  cairo_gazetteer.csv       2,241 Cairo place names
+  egypt_gazetteer.csv       2,474 names across Egypt
+  dev/, test/               150 synthetic clips each, with no shared names
+  real_cv_test/             real-speech test: 343 clips, 2,579-name list, scripts, outputs
+  runs/, results_*.csv      raw outputs and scores
+docker/, Dockerfile         the Docker image and its evaluation script
+.github/workflows/          builds and publishes the image
+recording_kit/              kit for recording real speakers: 10 reading sheets, consent form, scoring script
+data_survey/                survey of about 40 speech datasets, licences and acquisition options
+ENVIRONMENT.md              tested Windows setup
+```
+
+## Next steps
+
+1. **Record real speakers, mainly foreigners.** Visitors and foreign residents saying Cairo place names in English are the main target, alongside Egyptian speakers. Speakers will be split between training and testing, and recordings are made with consent and kept out of this public repository.
+2. **Test on those recordings** to get the first real measurement on Cairo streets and districts.
+3. **Train a second LoRA** that includes conversational speech, so general transcription does not get worse.
+4. **Merge spelling variants** in the place list.
+5. **Search in the audio itself**, not only in the first transcript, to find names that Whisper misspells badly.
+6. **Compare with other models**, such as Whisper large-v3-turbo and Parakeet TDT v3.
+
+## Data sources and licences
+
+| Data | Use here | Licence / condition |
+|---|---|---|
+| [Overture Maps](https://overturemaps.org) places, divisions, roads (release 2026-12-16.0) | place lists | Roads include OpenStreetMap data: **© OpenStreetMap contributors, ODbL 1.0**, attribution required; other themes under CDLA-Permissive-2.0 / ODbL per Overture's per-theme terms |
+| [Piper TTS](https://github.com/rhasspy/piper) voices, dev and test | synthetic dev/test audio | The L2-ARCTIC-based voice (Arabic speakers ABA, SKA, YBAA, ZHAA) is **CC BY-NC**: evaluation only, not for production training |
+| Piper TTS voices, LoRA training (LibriTTS-R, VCTK, joe) | synthetic training audio | Trained on CC BY 4.0 / CC0 data |
+| [Common Voice 17 English](https://commonvoice.mozilla.org) (via `fixie-ai` HF mirror) | real-speech test and LoRA training, with different speakers | **CC0** |
+| [DEMAND](https://zenodo.org/records/1227121) | street noise | CC BY 4.0 |
+| [ArzEn](https://huggingface.co/datasets/marioraafat10/arzen-clean) Egyptian Arabic-English | real Egyptian dev | HF copy says CC BY-SA, but the official page states no licence. **Ask the authors before any production use.** |
+| [OpenAI Whisper Small](https://huggingface.co/openai/whisper-small) | model | MIT |
+| [modulate/entity-transcription-benchmark](https://huggingface.co/datasets/modulate/entity-transcription-benchmark) | general benchmark (80 clips) | CC BY-SA 4.0 |
+
+Audio clips from third-party datasets keep their original licences. See [`data_survey/REPORT.md`](data_survey/REPORT.md) and [`data_survey/ACQUISITION.md`](data_survey/ACQUISITION.md) for the full survey.
+
+**Attribution:** Map data © OpenStreetMap contributors, available under the Open Database License (ODbL), via Overture Maps Foundation.
