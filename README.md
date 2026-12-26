@@ -13,6 +13,39 @@ Speech recognition models mishear Cairo and Egyptian place names. This project m
 
 *(Clips `cairo000`, `cairo006` and `cairo007` of the synthetic test set.)*
 
+## How it works
+
+One real clip from the test set, step by step:
+
+```mermaid
+%%{init: {"flowchart": {"wrappingWidth": 420, "rankSpacing": 30}}}%%
+flowchart TD
+    A["<b>Someone says</b><br/>Let's meet in front of El Khawas at six."]
+    B["<b>1. Whisper listens</b><br/>Let's meet in front of <b>El Kawaz</b> at 6."]
+    C["<b>2. Look up names that sound similar</b><br/>El Khawas, El Khasa, El Khazan, Al-Aguza"]
+    D["<b>3. Whisper listens again, with these names as a hint</b>"]
+    E["<b>4. Safety check</b><br/>Does the new text look right?"]
+    F["<b>Final text</b><br/>Let's meet in front of <b>El Khawas</b> at 6."]
+    G["Keep the first text"]
+    A --> B
+    B -->|"unsure about a word"| C
+    C --> D
+    D --> E
+    E -->|"yes"| F
+    E -->|"no"| G
+    C -.->|"no similar name"| G
+    class A,G plain
+    class B bad
+    class C,D,E step
+    class F good
+    classDef plain fill:#f3f4f6,stroke:#6b7280,color:#111827
+    classDef bad fill:#fee2e2,stroke:#dc2626,color:#111827
+    classDef step fill:#dbeafe,stroke:#2563eb,color:#111827
+    classDef good fill:#dcfce7,stroke:#16a34a,color:#111827
+```
+
+The LoRA adapter, when it is switched on, is used in both listening steps. Settings and training are in [Method details](#method-details).
+
 ## Run with Docker
 
 ```bash
@@ -46,6 +79,37 @@ How to read these numbers:
 - **The synthetic test is not the real target.** It uses text-to-speech voices. The real test uses real people, but with mixed accents and mostly well-known places. Egyptian speakers saying Cairo street and district names in English have not been measured at scale yet.
 
 [Detailed results](#detailed-results) are below.
+
+## Where the project stands
+
+```mermaid
+%%{init: {"flowchart": {"wrappingWidth": 300, "rankSpacing": 15}}}%%
+flowchart LR
+    subgraph S1["Done"]
+        direction TB
+        a1["Place lists<br/>for Cairo and Egypt"] ~~~ a2["Look-up and hint system"] ~~~ a3["LoRA fine-tuning"] ~~~ a4["Tests on real and<br/>synthetic speech"] ~~~ a5["Public Docker image"]
+    end
+    subgraph S2["In progress"]
+        direction TB
+        b1["Recording our own<br/>speakers (just started)"]
+    end
+    subgraph S3["Next"]
+        direction TB
+        c1["Record foreign speakers"] ~~~ c2["Test on real Cairo<br/>place-name speech"] ~~~ c3["Second LoRA with<br/>conversational speech"]
+    end
+    S1 --> S2 --> S3
+    style S1 fill:none,stroke:#16a34a
+    style S2 fill:none,stroke:#d97706
+    style S3 fill:none,stroke:#6b7280
+    class a1,a2,a3,a4,a5 good
+    class b1 prog
+    class c1,c2,c3 plain
+    classDef good fill:#dcfce7,stroke:#16a34a,color:#111827
+    classDef prog fill:#fef3c7,stroke:#d97706,color:#111827
+    classDef plain fill:#f3f4f6,stroke:#6b7280,color:#111827
+```
+
+The full list is in [Next steps](#next-steps).
 
 ## Run with Python
 
@@ -96,27 +160,9 @@ Expect about 2 to 2.5 seconds per short clip on 4 CPU cores. The first run downl
 
 For Egyptian Arabic or mixed Arabic-English speech, `CairoASR(gazetteer, task="translate", language="ar")` writes English text. This mode is experimental (see the ArzEn row in the detailed results).
 
-## How it works
+## Method details
 
-```
- audio ──► Pass 1: Whisper Small + a confidence score per word
-              │
-              ▼
-          Look-up: low-confidence words are compared by sound (Metaphone)
-                   with the place list  →  up to 5 candidate names
-              │  no candidates → return pass 1
-              ▼
-          Pass 2: Whisper again, with the candidates in its prompt
-                  and a small score bonus for writing those names
-              │
-              ▼
-          Safety check: if pass 2 loops or loses more than half the words → keep pass 1
-              │
-              ▼
-          final transcript
-```
-
-This is version **v4** of the method. Settings: 5 candidates, match threshold 0.65, confidence gate 0.8, score bonus 3.0. Names that pass 1 already spelled exactly as in the place list are protected.
+This is version **v4** of the method. Words are compared by sound with Metaphone, and only words Whisper is unsure about are looked up. The second pass also gives a small score bonus for writing the hinted names. The safety check keeps the first text if the second one loops or loses more than half the words. Settings: 5 candidates, match threshold 0.65, confidence gate 0.8, score bonus 3.0. Names that pass 1 already spelled exactly as in the place list are protected.
 
 Earlier variants are kept in `methods.py` and `ipa.py` for comparison. Boosting the full place list instead of a few candidates doubled WER in its strongest setting, and matching on IPA was no better than Metaphone.
 
